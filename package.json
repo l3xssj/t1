@@ -1,0 +1,13 @@
+{
+  "name": "roofyear",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Roofyear: reserve planner for small HOA and condo boards",
+  "scripts": {
+    "build": "node build.mjs",
+    "release": "node build.mjs && node tools/make-assets.mjs && node build.mjs site",
+    "test": "node --test \"app/tests/*.test.mjs\"",
+    "test:browser": "node app/tests/browser.mjs"
+  }
+}
