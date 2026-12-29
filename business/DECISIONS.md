@@ -20,4 +20,4 @@ Cada una con su motivo y con lo que haría cambiarla.
 ## Qué cambié por el camino
 
 - Tenía previsto calcular la puntuación con un programa y comprobar el Excel con una herramienta externa. El sistema de permisos bloqueó ese paso. La puntuación está sumada a mano en MARKET_RESEARCH.md, y el Excel se comprobó con LibreOffice y con los esquemas oficiales del formato.
-- El aviso del 15 % de la versión anterior calculaba mal cuánto falta: no contaba que, al subir las cuotas, también sube el total. Está corregido en el programa y en la web.
+- El programa publicado compara la aportación nueva con el presupuesto de hoy en la comprobación del 15 %. Si las cuotas suben, el porcentaje real es más bajo. Está corregido en la versión nueva, y la web explica los dos casos.
