@@ -29,7 +29,7 @@ export function Mejorar() {
 function Primero() {
   const p = pc.value, c = consejos(p), k = completo(p);
   return <div class="dos-col"><section><h2 class="oculto">Qué hacer primero</h2>
-    {k.hechos === 0 ? <Aviso>Tu ficha está vacía, así que esto es general. <a href="#/">Rellena tu PC</a> y te lo ajusto.</Aviso> : k.hechos < 6 && <Aviso tipo="nota">Afinaría más con: {k.faltan.slice(0, 4).join(', ').toLowerCase()}. <a href="#/">Completar la ficha</a></Aviso>}
+    {k.hechos === 0 ? <Aviso>Tu ficha está vacía, así que esto es general. <a href="#/">Rellena tu PC</a> y te lo ajusto.</Aviso> : k.hechos < 6 && <Aviso tipo="nota">Afinaría más con: {k.faltan.slice(0, 4).map((f) => f[0]!.toLowerCase() + f.slice(1)).join(', ')}. <a href="#/">Completar la ficha</a></Aviso>}
     <div class="consejos">{c.map((x, i) => <TarjetaConsejo c={x} n={i + 1} />)}</div></section>
     <aside class="lado"><h2>Cuéntame qué buscas</h2><Usos /><Texto etiqueta="Juegos o programas que te importan" valor={p.metas.juegos} poner={(v) => cambiarPc((q) => { q.metas.juegos = v; })} ph="iRacing, OBS…" ayuda="Mira sus requisitos en su página oficial y compáralos con tu ficha." /><Numero etiqueta="Lo que puedes gastar" unidad="€" valor={p.metas.presupuesto} max={100000} poner={(v) => cambiarPc((q) => { q.metas.presupuesto = v; })} /><Texto largo etiqueta="Qué te gustaría conseguir" valor={p.metas.objetivo} poner={(v) => cambiarPc((q) => { q.metas.objetivo = v; })} ph="Que encienda rápido, jugar a 1080p sin tirones…" /></aside></div>;
 }

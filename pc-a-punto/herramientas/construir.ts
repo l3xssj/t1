@@ -3,7 +3,9 @@ import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, write
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 import { build } from 'vite';
+import { MARCA } from '../src/marca/marca.ts';
 
 const raiz = fileURLToPath(new URL('..', import.meta.url)); const r = (...p: string[]) => join(raiz, ...p);
 process.chdir(raiz);
@@ -22,7 +24,7 @@ let g = readFileSync(r('dist/web/app/index.html'), 'utf8');
 g = g.replace('<!--CABECERA-->', `${csp("'self'", "connect-src 'self'; manifest-src 'self'; worker-src 'self'; ")}\n<meta name="robots" content="noindex">\n<link rel="manifest" href="manifest.webmanifest">\n<link rel="icon" href="icono.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="icono-192.png">\n<meta name="theme-color" content="#0e5a47">`).replaceAll(' crossorigin', '');
 writeFileSync(r('dist/web/app/index.html'), g);
 writeFileSync(r('dist/web/app/icono.svg'), decodeURIComponent(icono.slice('data:image/svg+xml,'.length)));
-writeFileSync(r('dist/web/app/manifest.webmanifest'), JSON.stringify({ name: 'PC a Punto', short_name: 'PC a Punto', description: 'Tu PC, explicado sin complicaciones.', lang: 'es', start_url: './', scope: './', display: 'standalone', background_color: '#f1f5f3', theme_color: '#0e5a47', icons: [{ src: 'icono-192.png', sizes: '192x192', type: 'image/png' }, { src: 'icono-512.png', sizes: '512x512', type: 'image/png' }, { src: 'icono-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }] }));
+writeFileSync(r('dist/web/app/manifest.webmanifest'), JSON.stringify({ name: MARCA.nombre, short_name: MARCA.nombre, description: MARCA.eslogan, lang: 'es', start_url: './', scope: './', display: 'standalone', background_color: '#f1f5f3', theme_color: '#0e5a47', icons: [{ src: 'icono-192.png', sizes: '192x192', type: 'image/png' }, { src: 'icono-512.png', sizes: '512x512', type: 'image/png' }, { src: 'icono-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }] }));
 for (const n of [192, 512]) if (existsSync(r(`publico/icono-${n}.png`))) cpSync(r(`publico/icono-${n}.png`), r(`dist/web/app/icono-${n}.png`));
 const archivos = ['./', ...readdirSync(r('dist/web/app'), { recursive: true, withFileTypes: true }).filter((f) => f.isFile() && f.name !== 'index.html').map((f) => join(f.parentPath, f.name).slice(r('dist/web/app').length + 1))];
 const version = createHash('sha256').update(g + archivos.join()).digest('hex').slice(0, 10);
@@ -39,7 +41,8 @@ let c = readFileSync(r('dist/.completa/index.html'), 'utf8').replace(/<script[\s
 c = c.replace('<!--CABECERA-->', () => `${csp(`'sha256-${hash}'`)}\n<link rel="icon" href="${icono}">\n<style>${css}</style>`).replace('</body>', () => `<script>${js}</script></body>`);
 mkdirSync(r('dist/producto'), { recursive: true });
 writeFileSync(r('dist/producto/PC-a-Punto.html'), c);
-if (existsSync(r('producto'))) cpSync(r('producto'), r('dist/producto'), { recursive: true });
+cpSync(r('producto'), r('dist/producto'), { recursive: true });
+execFileSync('zip', ['-qX9', 'PC-a-Punto.zip', 'PC-a-Punto.html', 'LEEME.txt', 'LICENCIA.txt'], { cwd: r('dist/producto') });
 rmSync(r('dist/.gratis'), { recursive: true }); rmSync(r('dist/.completa'), { recursive: true });
 if (existsSync(r('sitio/construir.ts'))) await import('../sitio/construir.ts');
 console.log('Listo: dist/web (publicar) y dist/producto (vender).');

@@ -29,7 +29,7 @@ export function SeccionesExtra({ v, venta }: { v: Record<string, boolean>; venta
     {v.historial && p.historial.length > 0 && <section><h2>Historial</h2><ul>{p.historial.map((h) => <li>{fecha(h.fecha)}. {h.texto}</li>)}</ul></section>}</>;
 }
 const NOMBRE: Record<string, string> = { 'ssd-nvme': 'SSD M.2 NVMe', 'ssd-m2sata': 'SSD M.2 SATA', 'ssd-sata': 'SSD de 2,5 pulgadas', hdd: 'Disco duro', ram: 'Memoria RAM', gpu: 'Tarjeta gráfica', cpu: 'Procesador' };
-export const ExtraVeredicto = ({ v, pieza }: { v: Veredicto; pieza: string }) => v.nivel === 'incompatible' ? null : <Boton icono="plan" onClick={() => { cambiarPlan((p) => { p.deseos.push({ id: nuevoId(), pieza: NOMBRE[pieza] ?? pieza, precio: null, enlace: '', prioridad: 2, motivo: `${NOMBRE_NIVEL[v.nivel]}: ${v.titulo.toLowerCase()}`, comprado: false }); }); avisar('Añadido a tu plan.'); }}>Añadir a mi plan</Boton>;
+export const ExtraVeredicto = ({ v, pieza }: { v: Veredicto; pieza: string }) => v.nivel === 'incompatible' ? null : <Boton icono="plan" onClick={() => { cambiarPlan((p) => { p.deseos.push({ id: nuevoId(), pieza: NOMBRE[pieza] ?? pieza, precio: null, enlace: '', prioridad: 2, motivo: `${NOMBRE_NIVEL[v.nivel]}. ${v.titulo}.`, comprado: false }); }); avisar('Añadido a tu plan.'); }}>Añadir a mi plan</Boton>;
 export const GuiasCerradas = () => <section class="bloque"><h2>Solo en tu versión completa</h2><ListaGuias gs={GUIAS_COMPLETA} /></section>;
 
 const anotar = (p: Plan, texto: string) => p.historial.unshift({ fecha: hoy(), texto });

@@ -1,0 +1,22 @@
+LICENCIA DE USO DE PC A PUNTO, VERSIÓN COMPLETA
+
+Puedes:
+- Usarla en todos los equipos que uses tú.
+- Usarla para trabajar con PC de clientes y entregarles los informes que hagas.
+- Guardar las copias de seguridad que necesites.
+
+No puedes:
+- Revender, regalar ni publicar el archivo de la aplicación.
+- Quitar esta licencia o hacer pasar la aplicación por tuya.
+
+Las correcciones de la versión 1 están incluidas. Esta licencia no limita los
+derechos que la ley te da como consumidor.
+
+MATERIAL DE TERCEROS
+- Archivo, letra de The Archivo Project Authors. SIL Open Font License 1.1.
+  https://openfontlicense.org
+- Preact y @preact/signals. Licencia MIT. Copyright (c) 2015-present Jason Miller
+  y colaboradores.
+- idb-keyval. Apache License 2.0. Copyright 2016 Jake Archibald.
+  https://www.apache.org/licenses/LICENSE-2.0
+Los dibujos, iconos y textos son propios.

@@ -1,0 +1,28 @@
+PC A PUNTO, VERSIÓN COMPLETA
+Tu PC, explicado sin complicaciones.
+
+EMPEZAR
+1. Guarda la carpeta en un sitio fijo, por ejemplo en Documentos.
+2. Haz doble clic en PC-a-Punto.html. Se abre en tu navegador.
+3. Pulsa "Leer un archivo de Windows" o "Escribirlo a mano".
+
+No hace falta internet ni crear una cuenta. Funciona en Chrome, Edge, Firefox
+y Safari de los dos últimos años.
+
+DÓNDE SE GUARDA LO QUE ESCRIBES
+En tu navegador, en este equipo. Si borras los datos de navegación o abres el
+archivo con otro navegador, no lo verás. Por eso conviene guardar una copia:
+"Copia y ajustes" > "Guardar una copia". Con ese archivo lo recuperas donde
+quieras.
+
+VENGO DE LA GRATUITA
+En la gratuita: "Copia y ajustes" > "Guardar una copia". En la completa:
+"Copia y ajustes" > "Recuperar una copia". Se traen todos tus datos.
+
+SI NO SE ABRE
+- Clic derecho en el archivo > Abrir con > tu navegador.
+- Si lo abres desde dentro del ZIP no guardará nada. Extrae antes la carpeta.
+
+LO QUE CONVIENE SABER
+Los diagnósticos ordenan causas posibles; la comprobación de cada una es la que
+decide. Antes de comprar una pieza, confirma la compatibilidad con el fabricante.
