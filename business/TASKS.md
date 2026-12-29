@@ -8,7 +8,7 @@ Actualizado el 29 de diciembre de 2026.
 - [ ] Crear el correo de Roofyear — paso 1
 - [ ] Abrir el Excel de ejemplo en Microsoft Excel — paso 2
 - [ ] Crear la tienda en Payhip y hacer la compra de prueba — pasos 3 y 4
-- [ ] Decidir si publico ya la web nueva, todavía sin botón de compra
+- [ ] Dar de alta la web en Google Search Console — paso 6. Ya se puede hacer, no depende de la venta
 
 ## Bloqueado
 
@@ -21,7 +21,6 @@ Actualizado el 29 de diciembre de 2026.
 
 ## Pendiente, por mi parte
 
-- [ ] Publicar la web nueva cuando des permiso
 - [ ] Abrir la ficha de Etsy, si se llega a la etapa 3
 - [ ] Corregir Cuadrantia, cuando toque la segunda línea
 
@@ -34,3 +33,4 @@ Actualizado el 29 de diciembre de 2026.
 - [x] Web con 13 páginas, calculadoras y artículos
 - [x] Pruebas automáticas del cálculo, del Excel, del programa y de la web
 - [x] Material de venta, correos y fichas
+- [x] Publicar la web nueva, sin botón de compra (29 de diciembre)

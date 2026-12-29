@@ -60,6 +60,8 @@ Estos datos **saldrán en la web pública**, porque la ley lo pide. Con eso acti
 
 ## Paso 6. Que Google la encuentre (15 min)
 
+Puedes hacerlo **ya**, sin esperar a los pasos anteriores. Cuanto antes, antes empieza a contar.
+
 1. Abre [search.google.com/search-console](https://search.google.com/search-console) y elige **Prefijo de la URL**.
 2. Pega `https://l3xssj.github.io/cuadrantia/roofyear/`.
 3. Elige **Archivo HTML**, descárgalo y pásamelo. Lo subo yo.

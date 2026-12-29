@@ -2,7 +2,7 @@
 
 ## Qué está publicado hoy
 
-En `https://l3xssj.github.io/cuadrantia/roofyear/` está la **versión anterior** de la web, con la versión gratis y el aviso de que la completa no está a la venta. **La versión nueva de este repositorio no está publicada.**
+En `https://l3xssj.github.io/cuadrantia/roofyear/` está la **web nueva**, publicada el 29 de diciembre de 2026 (cambio `dab5cff` de `cuadrantia`). Tiene la versión gratis y avisa de que la completa todavía no está a la venta.
 
 La web vive en la carpeta `roofyear/` del repositorio público `cuadrantia`. La portada de Cuadrantia está en ese mismo repositorio y no se toca.
 
