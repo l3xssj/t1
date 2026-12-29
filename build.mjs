@@ -9,6 +9,7 @@ const fail = m => { console.error('\nNo se ha generado nada: ' + m + '\n'); proc
 if (!/^https:\/\/.+\/$/.test(C.siteUrl)) fail('siteUrl tiene que empezar por https:// y acabar en /');
 if (sale && !/^https:\/\//.test(C.buyUrl)) fail('buyUrl tiene que ser un enlace https://');
 if (sale && (!C.seller.name || !C.seller.email)) fail('para activar la venta hay que rellenar seller.name y seller.email en config.json. Una web que vende tiene que decir quién vende.');
+if (sale && !/^[\w.+-]+@[\w-]+(\.[\w-]+)+$/.test(C.seller.email)) fail('seller.email no parece un correo válido.');
 if (sale && (!C.seller.address || !C.seller.taxId)) console.warn('Aviso: faltan seller.address o seller.taxId. Mira business/LEGAL_CHECKLIST.md antes de publicar.');
 const esc = s => String(s).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m])), attr = esc;
 const day = new Date(C.updated + 'T12:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
@@ -27,13 +28,16 @@ function app(full) {
 /* ---------- website ---------- */
 const NAV = [['reserve-study-yourself/', 'How to do your own reserve study'], ['how-much-in-reserves/', 'How much should be in reserves'], ['reserve-study-excel/', 'Reserve study formulas for Excel'], ['special-assessment-or-dues/', 'Special assessment or higher dues'], ['15-percent-reserve-rule/', 'The 15% reserve rule for 2027'], ['percent-funded-calculator/', 'Percent funded calculator'], ['reserve-study-rules-by-state/', 'Rules by state'], ['compare/', 'Compare your options'], ['help/', 'User guide'], ['privacy/', 'Privacy'], ['terms/', 'Terms and refunds']];
 const header = up => `<a class="skip" href="#main">Skip to the content</a><header class="bar"><div class="w"><a class="logo" href="${up || './'}">Roofyear</a><a class="hide" href="${up}reserve-study-yourself/">Guide</a><a class="hide" href="${up}compare/">Compare</a><a href="${up}#price">Price</a><a class="btn" href="${up}app/">Try it free</a></div></header>`;
-const footer = up => `<footer><div class="w"><nav aria-label="Footer">${NAV.map(([h, t]) => `<a href="${up}${h}">${t}</a>`).join('')}<a href="${attr(C.contactUrl)}" rel="noopener">Contact</a></nav><p>Roofyear is a planning tool made by an independent developer. It is not a professional reserve study or a structural integrity reserve study, and it is not legal, engineering, lending or financial advice. It has no connection with Fannie Mae, Freddie Mac, the Community Associations Institute or any company named on this site.</p></div></footer>`;
+const footer = up => `<footer><div class="w"><nav aria-label="Footer">${NAV.map(([h, t]) => `<a href="${up}${h}">${t}</a>`).join('')}<a href="${attr(C.contactUrl)}" rel="noopener">Contact</a>${sale ? `<a href="${up}terms/#withdraw">Withdraw from contract here</a>` : ''}</nav><p>Roofyear is a planning tool made by an independent developer. It is not a professional reserve study or a structural integrity reserve study, and it is not legal, engineering, lending or financial advice. It has no connection with Fannie Mae, Freddie Mac, the Community Associations Institute or any company named on this site.</p></div></footer>`;
 const counter = C.goatcounter ? `<script data-goatcounter="https://${C.goatcounter}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>` : '';
-const fill = (s, up) => s
+/* On phones the comparison tables become a list, so each cell needs its column name. */
+const label = s => s.replace(/<table class="cmp">[\s\S]*?<\/table>/g, t => { const heads = [...t.match(/<thead>[\s\S]*?<\/thead>/)[0].matchAll(/<t[hd][^>]*>([\s\S]*?)<\/t[hd]>/g)].map(m => m[1].replace(/<[^>]+>/g, '')); return t.replace(/<tbody>[\s\S]*<\/tbody>/, b => b.replace(/<tr[^>]*>[\s\S]*?<\/tr>/g, r => { let i = -1; return r.replace(/<(t[hd])/g, (m, tag) => { i++; return i && heads[i] ? `<${tag} data-l="${attr(heads[i])}"` : m; }); })); });
+const fill = (s, up) => label(s)
   .replace(/<!--sale-->([\s\S]*?)<!--else-->([\s\S]*?)<!--\/sale-->/g, (_, a, b) => sale ? a : b)
   .replace(/<!--stats-->([\s\S]*?)<!--else-->([\s\S]*?)<!--\/stats-->/g, (_, a, b) => C.goatcounter ? a : b)
   .replace(/\{\{HEADER\}\}/g, () => header(up)).replace(/\{\{FOOTER\}\}/g, () => footer(up)).replace(/\{\{SITE\}\}/g, C.siteUrl).replace(/\{\{CONTACT\}\}/g, attr(C.contactUrl)).replace(/\{\{BUY\}\}/g, attr(C.buyUrl))
   .replace(/\{\{PRICE\}\}/g, C.price).replace(/\{\{UPDATED\}\}/g, day).replace(/\{\{VERSION\}\}/g, C.version)
+  .replace(/\{\{SELLER_EMAIL\}\}/g, () => attr(C.seller.email))
   .replace(/\{\{SELLER\}\}/g, () => [C.seller.name, C.seller.address, C.seller.taxId && 'Tax ID ' + C.seller.taxId].filter(Boolean).map(esc).join('<br>') + (C.seller.email ? `<br><a href="mailto:${attr(C.seller.email)}">${esc(C.seller.email)}</a>` : ''))
   .replace('</body>', () => counter + '</body>');
 const cta = `<div class="box"><h2 style="margin-top:0">Do it in Roofyear</h2><p>The free version handles up to 8 components, with no account.</p><a class="btn" href="../app/">Start a plan for free</a></div>`;
