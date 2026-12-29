@@ -19,7 +19,7 @@
  "groups": [],
  "components": [
   {
-   "id": "cmy94uq220sl3",
+   "id": "cmy955z0ko6f9",
    "name": "Shingle roofs, buildings A to F",
    "cat": "roof",
    "qty": 260,
@@ -32,7 +32,7 @@
    "note": ""
   },
   {
-   "id": "cmy94uq224sft",
+   "id": "cmy955z0ktl2s",
    "name": "Asphalt overlay, main drive",
    "cat": "paving",
    "qty": 21000,
@@ -45,7 +45,7 @@
    "note": ""
   },
   {
-   "id": "cmy94uq22ove2",
+   "id": "cmy955z0kcrwn",
    "name": "Asphalt sealcoat",
    "cat": "paving",
    "qty": 21000,
@@ -58,7 +58,7 @@
    "note": ""
   },
   {
-   "id": "cmy94uq225hot",
+   "id": "cmy955z0k24t2",
    "name": "Siding painting",
    "cat": "paint",
    "qty": 26000,
@@ -71,7 +71,7 @@
    "note": ""
   },
   {
-   "id": "cmy94uq2218zi",
+   "id": "cmy955z0kadc4",
    "name": "Wood perimeter fence",
    "cat": "fence",
    "qty": 640,
@@ -84,7 +84,7 @@
    "note": ""
   },
   {
-   "id": "cmy94uq22emm1",
+   "id": "cmy955z0kyjyw",
    "name": "Cluster mailboxes",
    "cat": "grounds",
    "qty": 2,
@@ -97,7 +97,7 @@
    "note": ""
   },
   {
-   "id": "cmy94uq22x2tv",
+   "id": "cmy955z0kxh8s",
    "name": "Site light poles",
    "cat": "grounds",
    "qty": 6,
@@ -110,7 +110,7 @@
    "note": ""
   },
   {
-   "id": "cmy94uq22wo92",
+   "id": "cmy955z0ku89x",
    "name": "Entrance monument sign",
    "cat": "grounds",
    "qty": 1,
