@@ -31,6 +31,8 @@ export interface Comprobacion { fecha: string; tema: string; resultado: string; 
 export interface Datos { version: 1; activo: string; pcs: PC[]; planes: Record<string, Plan>; comprobaciones: Record<string, Comprobacion[]> }
 
 export const nuevoId = () => Math.random().toString(36).slice(2, 10);
+/** 1000 GB se lee «1 TB». Los tamaños que da Windows (953, 931) se dejan como están. */
+export const tam = (gb: number) => (gb >= 1000 && gb % 250 === 0 ? `${String(gb / 1000).replace('.', ',')} TB` : `${gb} GB`);
 export const hoy = () => new Date().toISOString().slice(0, 10);
 
 export function pcVacio(nombre = 'Mi PC'): PC {

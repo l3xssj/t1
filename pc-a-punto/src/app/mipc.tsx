@@ -7,7 +7,7 @@ import { completo, consejos, USOS } from '../nucleo/consejos.ts';
 import { aplicarHallazgos, decodificar, leer } from '../nucleo/importar.ts';
 import type { Lectura } from '../nucleo/importar.ts';
 import { buscarPlaca, esIntegrada, identificarCpu, tipoDisco } from '../nucleo/piezas.ts';
-import { nuevoId } from '../nucleo/tipos.ts';
+import { nuevoId, tam } from '../nucleo/tipos.ts';
 import type { PC, RanuraM2, SiNo, TipoDisco, TipoRam } from '../nucleo/tipos.ts';
 import { pcEjemplo } from '../nucleo/ejemplo.ts';
 import { termino } from '../contenido/glosario.ts';
@@ -43,7 +43,7 @@ function resumen(p: PC, z: Zona): string {
   switch (z) {
     case 'cpu': return p.cpu.modelo; case 'gpu': return [p.gpu.modelo, p.gpu.vram ? `${p.gpu.vram} GB` : ''].filter(Boolean).join(', ');
     case 'ram': return p.ram.gb === null ? '' : [`${p.ram.gb} GB`, p.ram.tipo, p.ram.modulos ? `${p.ram.modulos} ${p.ram.modulos === 1 ? 'módulo' : 'módulos'}` : ''].filter(Boolean).join(', ');
-    case 'placa': return p.placa.modelo; case 'discos': return p.discos.map((d) => `${d.modelo || d.tipo || 'Disco'}${d.gb ? ` ${d.gb} GB` : ''}`).join(', ');
+    case 'placa': return p.placa.modelo; case 'discos': return p.discos.map((d) => `${d.modelo || d.tipo || 'Disco'}${d.gb ? ` ${tam(d.gb)}` : ''}`).join(', ');
     case 'fuente': return [p.fuente.modelo, p.fuente.w ? `${p.fuente.w} W` : '', p.caja.modelo, p.refrigeracion.modelo].filter(Boolean).join(', ');
     case 'monitor': return [p.monitor.modelo, p.monitor.resolucion, p.monitor.hz ? `${p.monitor.hz} Hz` : ''].filter(Boolean).join(', ');
     case 'so': return p.so.nombre; case 'perifericos': return p.perifericos; default: return '';

@@ -42,4 +42,4 @@ function App() {
 }
 void iniciar();
 render(<App />, document.getElementById('app')!);
-if (!COMPLETA && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => { /* sin modo sin conexión */ });
+if (!COMPLETA && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) navigator.serviceWorker.register('sw.js').catch(() => { /* sin modo sin conexión */ });

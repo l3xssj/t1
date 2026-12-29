@@ -1,3 +1,4 @@
+import { tam } from '../nucleo/tipos.ts';
 import type { PC } from '../nucleo/tipos.ts';
 import { esc } from './marca.ts';
 
@@ -22,7 +23,7 @@ export function resumenZona(pc: PC, z: Zona): string {
     case 'gpu': return corto.gpu(pc.gpu.modelo) + (pc.gpu.modelo && pc.gpu.vram ? `, ${pc.gpu.vram} GB` : '');
     case 'ram': return pc.ram.gb === null ? '' : `${pc.ram.gb} GB ${pc.ram.tipo}`.trim();
     case 'placa': return corto.placa(pc.placa.modelo);
-    case 'm2': return nv.length ? nv.map((d) => (d.gb ? `${d.gb} GB` : 'SSD NVMe')).join(' + ') : '';
+    case 'm2': return nv.length ? nv.map((d) => (d.gb ? tam(d.gb) : 'SSD NVMe')).join(' + ') : '';
     case 'discos': { const o = pc.discos.filter((d) => d.tipo !== 'SSD NVMe'); return o.length ? `${o.length} ${o.length === 1 ? 'disco' : 'discos'}` : nv.length ? 'Solo M.2' : ''; }
     case 'fuente': return pc.fuente.w ? `${pc.fuente.w} W` : pc.fuente.modelo;
     case 'monitor': return pc.monitor.hz ? `${pc.monitor.hz} Hz` : pc.monitor.modelo || pc.monitor.resolucion;
