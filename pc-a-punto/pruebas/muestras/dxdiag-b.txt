@@ -1,0 +1,43 @@
+------------------
+System Information
+------------------
+         Operating System: Windows 11 Home 64-bit (10.0, Build 22631) (22621.ni_release.220506-1250)
+      System Manufacturer: ASUSTeK COMPUTER INC.
+             System Model: ASUS TUF Gaming F15 FX507VV_FX507VV
+                     BIOS: FX507VV.327 (type: UEFI)
+                Processor: 13th Gen Intel(R) Core(TM) i7-13620H (16 CPUs), ~2.4GHz
+                   Memory: 16384MB RAM
+      Available OS Memory: 16010MB RAM
+---------------
+Display Devices
+---------------
+           Card name: NVIDIA GeForce RTX 4060 Laptop GPU
+        Manufacturer: NVIDIA
+           Chip type: NVIDIA GeForce RTX 4060 Laptop GPU
+      Display Memory: 15962 MB
+    Dedicated Memory: 7957 MB
+       Shared Memory: 8005 MB
+        Current Mode: 1920 x 1080 (32 bit) (144Hz)
+       Monitor Model: N156HMA-GA1
+         Native Mode: 1920 x 1080(p) (60.004Hz)
+         Output Type: Displayport External
+           Card name: Intel(R) UHD Graphics
+        Manufacturer: Intel Corporation
+           Chip type: Intel(R) UHD Graphics Family
+      Display Memory: 8133 MB
+    Dedicated Memory: 128 MB
+       Shared Memory: 8005 MB
+        Current Mode: Unknown
+---------------
+Sound Devices
+---------------
+           Manufacturer: Microsoft
+---------------
+Disk & DVD/CD-ROM Drives
+---------------
+      Drive: C:
+ Free Space: 641.0 GB
+Total Space: 948.5 GB
+File System: NTFS
+      Model: NVMe WD PC SN560 SDDPNQE-1T00-1002
+---------------
