@@ -35,5 +35,16 @@ export const FUENTES = {
   'amd-fsr': { titulo: 'Tecnologías AMD FSR y requisitos', quien: 'AMD', url: 'https://www.amd.com/es/products/graphics/technologies/fidelityfx/super-resolution.html', consultado: D },
   'msi-z390': { titulo: 'MPG Z390 GAMING PLUS, especificaciones y manual', quien: 'MSI', url: 'https://www.msi.com/Motherboard/mpg-z390-gaming-plus/Specification', consultado: D },
   'msi-tpm': { titulo: 'Activar TPM en placas MSI', quien: 'MSI', url: 'https://www.msi.com/blog/How-to-Enable-TPM-on-MSI-Motherboards-Featuring-TPM-2-0', consultado: D },
+  'ms-instalacion': { titulo: 'Errores de actualización e instalación de Windows', quien: 'Microsoft', url: 'https://support.microsoft.com/es-es/windows/obtener-ayuda-con-los-errores-de-actualizaci%C3%B3n-e-instalaci%C3%B3n-de-windows-ea144c24-513d-a60e-40df-31ff78b3158a', consultado: D },
+  'ms-vender': { titulo: 'Antes de reciclar, vender o regalar tu PC con Windows', quien: 'Microsoft', url: 'https://support.microsoft.com/es-es/accounts-billing/security/before-you-recycle-sell-or-gift-your-xbox-or-windows-pc', consultado: D },
+  'ms-sombreadores': { titulo: 'Advanced Shader Delivery: tirones por compilar sombreadores (en inglés)', quien: 'Microsoft', url: 'https://learn.microsoft.com/en-us/windows/win32/direct3d12/advanced-shader-delivery', consultado: D },
+  'ea-seguro': { titulo: 'Arranque seguro en juegos de EA (en inglés)', quien: 'Electronic Arts', url: 'https://help.ea.com/en/articles/technical-issues/secure-boot', consultado: D },
+  'activision-seguro': { titulo: 'TPM 2.0 y Arranque seguro en Call of Duty', quien: 'Activision', url: 'https://support.activision.com/es/articles/trusted-platform-module-and-secure-boot', consultado: D },
+  'intel-cuello': { titulo: '¿Qué limita a mi PC? Equilibrar los componentes (en inglés)', quien: 'Intel', url: 'https://www.intel.com/content/www/us/en/gaming/resources/what-is-bottlenecking-my-pc.html', consultado: D },
+  'amd-fotogramas': { titulo: 'FSR 3: recomendaciones para generar fotogramas (en inglés)', quien: 'AMD GPUOpen', url: 'https://gpuopen.com/learn/amd_fsr_3_1_release', consultado: D },
+  'unity-fps': { titulo: 'Qué son los FPS y el tiempo de fotograma (en inglés)', quien: 'Unity', url: 'https://unity.com/blog/frame-rate-in-video-games-explained', consultado: D },
+  'epic-vram': { titulo: 'Introducción al análisis de rendimiento: CPU, GPU y memoria de vídeo (en inglés)', quien: 'Epic Games', url: 'https://dev.epicgames.com/documentation/unreal-engine/introduction-to-performance-profiling-and-configuration-in-unreal-engine', consultado: D },
+  'incibe-copias': { titulo: 'Definiendo mi estrategia de copias de seguridad', quien: 'INCIBE', url: 'https://www.incibe.es/ciudadania/blog/definiendo-mi-estrategia-de-copias-de-seguridad', consultado: D },
+  'nvidia-guia': { titulo: 'Guía rápida de una tarjeta gráfica: espacio, fuente y conectores', quien: 'NVIDIA', url: 'https://www.nvidia.com/content/geforce-gtx/GEFORCE_RTX_4080_SUPER_User_Guide_Rev1.pdf', consultado: D },
 } satisfies Record<string, Fuente>;
 export type IdFuente = keyof typeof FUENTES;
