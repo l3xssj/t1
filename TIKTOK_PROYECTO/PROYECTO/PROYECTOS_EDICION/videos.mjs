@@ -16,7 +16,7 @@ export const VIDEOS = [
   ] },
   { id: 'PCA-002', planos: [
     { capas: [LT(), D('espera', {}, { y: 1200, s: .92 })] },
-    { en: 'Cuando vaya', m: ['CPU', 'memoria', 'disco'], capas: [U('procesos', {}, { foco: [[1, '.c-cpu', 1.6], [2, '.c-mem', 1.6], [3, '.c-dis', 1.6]] })] },
+    { en: 'Cuando vaya', m: ['Administrador', 'CPU', 'memoria', 'disco'], capas: [U('procesos', {}, { foco: [[1, 'header', 1.06], [2, '.c-cpu', 1.6], [3, '.c-mem', 1.6], [4, '.c-dis', 1.6]] })] },
     { en: '¿El disco', m: ['cien'], capas: [D('columnas', { v: [18, 44, 100], on: 2 }, { s: .98 })] },
     { en: '¿La memoria', m: ['ochenta y cinco'], capas: [D('columnas', { v: [22, 91, 35], on: 1 }, { s: .98 })] },
     { en: '¿La CPU', m: ['disparada'], capas: [D('columnas', { v: [96, 51, 12], on: 0 }, { s: .98 })] },
@@ -66,7 +66,8 @@ export const VIDEOS = [
   { id: 'PCA-008', planos: [
     { capas: [LT(), D('hercios', { a: 60, b: 144 }, { y: 1200, s: .92 })] },
     { en: 'A sesenta, la', m: ['sesenta veces', 'más del'], capas: [D('hercios', { a: 60, b: 144, n: 1 })] },
-    { en: 'Clic derecho', m: ['Configuración', 'Pantalla avanzada'], capas: [U('ajustes', F('Sistema, Pantalla', [['Resolución', '1920 × 1080'], ['Varias pantallas', ''], ['Pantalla avanzada', '', 'avz'], ['Gráficos', '']]), { foco: [[2, '.avz', 1.08]], cursor: [[2, '.avz']] })] },
+    { en: 'Clic derecho', m: ['derecho', 'Configuración'], capas: [U('escritorio', {}, { foco: [[2, '.m-pan', 1.12]], cursor: [[1, '.punto'], [2, '.m-pan']] })] },
+    { en: 'y baja hasta', m: ['baja', 'Pantalla avanzada'], capas: [U('ajustes', F('Sistema, Pantalla', [['Resolución', '1920 × 1080'], ['Varias pantallas', ''], ['Pantalla avanzada', '', 'avz'], ['Gráficos', '']]), { foco: [[2, '.avz', 1.08]], cursor: [[2, '.avz']] })] },
     { en: 'En frecuencia', m: ['frecuencia', 'la más'], capas: [U('ajustes', F('Pantalla avanzada', [['Pantalla 1', 'Conectada'], ['Elige una frecuencia de actualización', '60 Hz', 'hz']], { menu: ['60 Hz', '120 Hz', '144 Hz'] }), { foco: [[1, '.hz', 1.08], [2, '.op2', 1.4]], cursor: [[1, '.hz', .92], [2, '.op2']] })] },
     { en: '¿No aparece', m: ['a la tarjeta', 'DisplayPort'], capas: [P('gpu', { y: 690, u: [0, .45] }), E(1, 'En la tarjeta gráfica', 560, 330, null), E(2, 'DisplayPort', 560, 440, null, { c: 'oro' })] },
     { en: 'Mueve el', capas: [LT(), D('raton', {}, { y: 1200, s: .98 })] },
@@ -74,15 +75,15 @@ export const VIDEOS = [
   { id: 'PCA-009', planos: [
     { capas: [LT({ alto: 560 }), P('sata', { y: abajo + 20 })] },
     { en: 'Un disco nuevo viene', m: ['vacío'], capas: [D('vacio', { n: 1 })] },
-    { en: 'Haz clic', m: ['Administración de discos'], capas: [U('menuinicio', {}, { foco: [[1, '.m-dis', 1.12]], cursor: [[1, '.m-dis', .8]] })] },
+    { en: 'Haz clic', m: ['botón', 'Administración de discos'], capas: [U('menuinicio', {}, { foco: [[2, '.m-dis', 1.12]], cursor: [[1, '.bini', .6], [2, '.m-dis', .6]] })] },
     { en: 'Busca el', m: ['No asignado', 'Clic derecho', 'Nuevo volumen'], capas: [U('discos', {}, { foco: [[1, '.na', 1.12], [3, '.m-vol', 1.3]], cursor: [[2, '.na'], [3, '.m-vol']] })] },
-    { en: 'Ojo', m: ['tenía archivos'], capas: [LT({ alto: 560 }), D('copias', { rota: 1 }, { y: 1230, s: .92 })] },
-    { en: '¿Tampoco', capas: [U('discos', {}, { giro: 10 })] },
+    { en: 'Ojo', m: ['los borra'], capas: [LT({ alto: 560 }), D('copias', { rota: 1, entera: 1 }, { y: 1230, s: .92 })] },
+    { en: '¿Tampoco', capas: [U('discos', { solo: 1 }, { giro: 10 })] },
     { en: 'apaga', m: ['apaga', 'desenchufa', 'revisa'], capas: [PI([['Apaga', 'apaga'], ['Desenchufa', 'desenchufa'], ['Revisa los cables', 'usb']])] },
   ] },
   { id: 'PCA-010', planos: [
     { capas: [LT(), D('linea', { v: 0 }, { y: 1200, s: .98 })] },
-    { en: 'El soporte', m: ['octubre', '12 de octubre'], capas: [D('linea', { v: 1 })] },
+    { en: 'El soporte', m: ['octubre', 'Los parches', '12 de octubre'], capas: [D('linea', { v: 1 })] },
     { en: 'En España', capas: [LC()] },
     { en: 'Está en', m: ['Windows Update', 'inscribirte'], capas: [U('update', { esu: 1 }, { foco: [[1, '.wu', 1.3], [2, '.esu', 1.08]], cursor: [[2, '.esu', .9]] })] },
     { en: 'Te pide', m: ['la versión', 'una cuenta'], capas: [PI([['La versión 22H2', 'v22'], ['Una cuenta de Microsoft', 'cuenta']])] },
@@ -112,7 +113,7 @@ export const VIDEOS = [
     { en: 'Los hercios', m: ['hercios'], capas: [D('monitor', {}, { y: 690, s: .9 }), E(1, 'Hercios', 540, 330, null)] },
     { en: 'Si prepara', m: ['ves sesenta'], capas: [D('tubo', { a: 200, b: 60, n: 1 })] },
     { en: 'Y al revés', m: ['enseña cincuenta'], capas: [D('tubo', { a: 50, b: 240, n: 1 })] },
-    { en: 'Antes de', capas: [LT({ alto: 560 }), D('monitor', {}, { y: 1230, s: .86 })] },
+    { en: 'Antes de', m: ['cuál', 'dos', 'Ese es'], capas: [LT({ alto: 560 }), D('dos', {}, { y: 1180, s: .98 })] },
   ] },
   { id: 'PCA-014', planos: [
     { m: ['pulsar', 'teclas', 'pegar', 'algo'], capas: [LT({ alto: 470 }), TE(['Win', 'R', 'Ctrl', 'V'], { w: 440, px: [330, 720, 330, 720], py: [980, 980, 1330, 1330] })] },
@@ -129,7 +130,7 @@ export const VIDEOS = [
     { en: 'Espera a', m: ['la barra', 'el procesador', 'la memoria', 'la placa'], capas: [U('dxdiag', { barra: 1 }, { foco: [[1, '.prog', 1.1], [2, '.cpu', 1.1], [3, '.mem', 1.1], [4, '.pla', 1.1]] })] },
     { en: 'Y en Pantalla', m: ['tarjeta gráfica', 'Guardar toda'], capas: [U('dxdiag', { pan: 1 }, { foco: [[1, '.gpu', 1.1], [2, '.gua', 1.3]], cursor: [[2, '.gua']] })] },
     { en: 'y te crea', capas: [D('ficha', {}, { s: .95 })] },
-    { en: 'Antes de', m: ['borra el'], capas: [D('fichab', {}, { s: .98 })] },
+    { en: 'Antes de', m: ['borra el', 'Lo demás'], capas: [D('fichab', {}, { s: .98 })] },
   ] },
   { id: 'PCA-016', planos: [
     { capas: [LT(), P('gpu', { y: abajo, u: [.2, .9] })] },
@@ -143,8 +144,8 @@ export const VIDEOS = [
   ] },
   { id: 'PCA-017', planos: [
     { capas: [LT(), D('lleno', {}, { y: 1200, s: .98 })] },
-    { en: 'En Configuración', m: ['Almacenamiento', 'Recomendaciones'], capas: [U('ajustes', F('Sistema, Almacenamiento', [['Aplicaciones', '96 GB'], ['Temporales', '14 GB'], ['Recomendaciones de limpieza', '', 'rec']]), { foco: [[2, '.rec', 1.08]], cursor: [[2, '.rec']] })] },
-    { en: 'Te enseña', m: ['archivos temporales', 'la papelera', 'las aplicaciones', 'Descargas'], capas: [U('limpieza', {}, { foco: [[1, '.l0', 1.08], [2, '.l1', 1.08], [3, '.l3', 1.08], [4, '.l2', 1.12]] })] },
+    { en: 'En Configuración', m: ['Sistema', 'Recomendaciones'], capas: [U('ajustes', F('Sistema, Almacenamiento', [['Aplicaciones', '96 GB'], ['Temporales', '14 GB'], ['Recomendaciones de limpieza', '', 'rec']]), { foco: [[1, '.ruta', 1.1], [2, '.rec', 1.08]], cursor: [[2, '.rec']] })] },
+    { en: 'Te enseña', m: ['archivos temporales', 'la papelera', 'las aplicaciones', 'lo que ocupa', 'Descargas'], capas: [U('limpieza', {}, { foco: [[1, '.l0', 1.08], [2, '.l1', 1.08], [3, '.l3', 1.08], [4, '.tam', 1.08], [5, '.l2', 1.12]] })] },
     { en: 'Y lo que', m: ['Windows', 'Archivos de'], capas: [D('carpetas')] },
     { en: 'Intenta', m: ['décima parte'], capas: [D('decima')] },
     { en: 'Windows la necesita', m: ['actualizarse'], capas: [U('update', {}, { foco: [[1, '.wu', 1.3]] })] },
@@ -184,7 +185,8 @@ export const VIDEOS = [
     { en: 'Cuando se', m: ['se llena'], capas: [D('cubo', { n: 1 })], tr: 'zoom' },
     { en: 'Y ahí llega', m: ['parón'], capas: [D('tiempos', { pico: 1, n: 1 })] },
     { en: 'Míralo', m: ['GPU', 'memoria de GPU'], capas: [U('tareas', { sel: 'gpu', graf: 'gpu' }, { foco: [[1, '.n-gpu'], [2, '.vram', 1.6]], cursor: [[1, '.n-gpu']] })] },
-    { en: '¿Está al', m: ['texturas'], capas: [D('ajuste', { n: 'Texturas', l: ['Baja', 'Media', 'Alta', 'Ultra'], de: 3, a: 1 })] },
+    { en: '¿Está al', m: ['un punto', 'dos'], capas: [D('ajuste', { n: 'Texturas', l: ['Baja', 'Media', 'Alta', 'Ultra'], de: 3, a: 2, b: 1 })] },
+    { en: 'Es lo que', m: ['más llena'], capas: [D('cubo')] },
     { en: 'Prueba eso', capas: [LT(), P('gpu', { y: abajo, u: [.8, .3] })] },
   ] },
   { id: 'PCA-022', planos: [
@@ -198,7 +200,7 @@ export const VIDEOS = [
   { id: 'PCA-023', planos: [
     { capas: [LT(), D('rejilla', {}, { y: 1200, s: .98 })] },
     { en: 'El juego dibuja', m: ['menos resolución', 'reconstruye'], capas: [D('rejilla', { n: 1 })] },
-    { en: 'DLSS es', m: ['DLSS', 'FSR', 'XeSS'], capas: [PI([['De NVIDIA, y pide una RTX', '<em style="font-size:44px">DLSS</em>'], ['De AMD, y casi en cualquiera', '<em style="font-size:56px">FSR</em>'], ['El de Intel', '<em style="font-size:44px">XeSS</em>']])] },
+    { en: 'DLSS es', m: ['DLSS', 'FSR', 'versiones', 'XeSS'], capas: [PI([['De NVIDIA, y pide una RTX', '<em style="font-size:44px">DLSS</em>'], ['De AMD', '<em style="font-size:56px">FSR</em>'], ['En casi cualquier gráfica', '<em style="font-size:44px">2 y 3</em>'], ['El de Intel', '<em style="font-size:44px">XeSS</em>']])] },
     { en: 'Empieza por', m: ['Calidad'], capas: [D('ajuste', { n: 'Empieza aquí', l: ['Calidad', 'Equilibrado', 'Rendimiento'], de: 2, a: 0 })] },
     { en: 'Rendimiento sube', m: ['sube'], capas: [D('ajuste', { n: 'Más FPS, peor imagen', l: ['Calidad', 'Equilibrado', 'Rendimiento'], de: 0, a: 2 })] },
     { en: 'Y no lo', m: ['generar fotogramas'], capas: [D('inventa')] },
@@ -215,7 +217,7 @@ export const VIDEOS = [
   ] },
   { id: 'PCA-025', planos: [
     { capas: [LT(), D('codigo', { c: '0x80070070', solo: 1 }, { y: 1300, s: .98 })] },
-    { en: 'El código', m: ['no hay'], capas: [D('codigo', { c: '0x80070070', tr: 'No hay espacio' })] },
+    { en: 'El código', m: ['Traducido', 'no hay'], capas: [D('codigo', { c: '0x80070070', tr: 'No hay espacio' })] },
     { en: 'Libera', m: ['20 gigas'], capas: [D('libera')] },
     { en: '¿Es otro', m: ['Reinicia', 'desconecta', 'solucionador'], capas: [PI([['Reinicia', 'reinicia'], ['Desconecta los USB que no uses', 'usb'], ['Solucionador de problemas', 'llave']])] },
     { en: 'Y busca', m: ['Microsoft'], capas: [U('web', { url: 'support.microsoft.com', t: 'Soporte de Microsoft', q: '0x80070070', d: .9 }, { foco: [[1, '.url', 1.05]] })] },
