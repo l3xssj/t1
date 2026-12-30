@@ -35,13 +35,13 @@ export const PUB = {
 // Qué se ha hecho con cada vídeo, en dos frases.
 export const NOTAS = {
   'PCA-001': 'La torre en 3D abre el vídeo. Las tres teclas se pulsan justo cuando se nombran y la pantalla del Administrador de tareas se acerca al dato del que se habla. Cierra con un M.2 entrando en su ranura.',
-  'PCA-002': 'Las tres columnas (CPU, memoria y disco) son el hilo: sube en rojo la que se nombra y se ve dónde está en el Administrador de tareas. Termina con las tres en verde y la torre.',
+  'PCA-002': 'Las tres columnas (CPU, memoria y disco) son el hilo: sube en rojo la que se nombra y se ve dónde está en el Administrador de tareas. El disco duro y los programas abiertos salen cuando se nombran. Termina con las tres en verde y la torre.',
   'PCA-003': 'Cada una de las tres comprobaciones tiene su escena: la ranura libre u ocupada en 3D, los dos tipos de disco y un esquema de los puertos SATA que se apagan.',
   'PCA-004': 'Primero la forma (el M.2 atornillándose), luego el idioma (los dos discos juntos) y después la velocidad, con unas barras que crecen a escala real.',
   'PCA-005': 'Los tres programas aparecen al nombrarlos, la ventana de Memoria se acerca al dato y un medidor marca las zonas de 80 % y 85 %. El precio sube en pantalla cuando se avisa.',
   'PCA-006': 'Un cronómetro corre en la pantalla de arranque. En la lista de inicio se señala la columna Impacto, se deshabilita un programa y se ve qué tres cosas hay que dejar.',
   'PCA-007': 'Se escribe tpm.msc en pantalla, se señala la versión y se ve también el caso en que no aparece. Dos procesadores enseñan los dos nombres, PTT y fTPM.',
-  'PCA-008': 'Dos pistas comparan 60 y 144 Hz con la misma bola, para que se note la diferencia. Después, el recorrido por los ajustes de Windows y dónde va enchufado el cable.',
+  'PCA-008': 'Dos pistas comparan 60 y 144 Hz con la misma bola, para que se note la diferencia. Después, el recorrido por los ajustes de Windows desde el escritorio y dónde va enchufado el cable.',
   'PCA-009': 'El disco en 3D, el Explorador sin él y el recorrido por Administración de discos. El aviso de que se borran los archivos ocupa la pantalla entera.',
   'PCA-010': 'Una línea de tiempo marca las dos fechas. Luego se señala el enlace para inscribirse y se cierra con el calendario.',
   'PCA-011': 'El disco duro abierto, con la aguja buscando de verdad mientras suena la frase. Después el SSD, sin nada que se mueva, para que se vea el contraste.',

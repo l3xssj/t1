@@ -32,7 +32,7 @@ export function prepara(id, dirVoz) {
     return { ini: p.ini, fin, m, capas, ...(p.tr && { tr: p.tr }), ...(p.clase && { clase: p.clase }) };
   });
   SUBS.forEach((g, i) => { g.fin = r3(Math.min(SUBS[i + 1]?.ini ?? 1e9, g.ult + .45, g.tope + .04)); delete g.ult; delete g.tope; });
-  T.pal = W; return { VIDEO: { id, cat: G.cat, titulo: G.titulo, planos }, SUBS, T };
+  T.pal = W; return { VIDEO: { id, cat: G.cat, titulo: G.titulo, pt: v.pt, planos }, SUBS, T };
 }
 function parte(f) { let m = 0, b = 1e9; for (let i = 3; i < f.length - 2; i++) { const c = Math.abs(i - f.length / 2) - corta(f[i - 1].w) * 2 + (FLOJAS.has(limpia(f[i - 1].w)) ? 4 : 0); if (c < b) { b = c; m = i; } } return [f.slice(0, m), f.slice(m)]; }
 /* Subtítulos en archivo aparte (SRT), con líneas algo más largas que en pantalla */

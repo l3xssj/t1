@@ -163,7 +163,7 @@ export const VIDEOS = [
   ] },
   { id: 'PCA-019', planos: [
     { capas: [LT(), P('placa', { y: abajo })] },
-    { en: 'Porque decide', m: ['procesador', 'memoria', 'discos'], capas: [P('vuelo', { clave: [[0, 0], [2, .5, 1], [3, 1, 1]] }), E(1, 'Procesador', 560, 320, [520, 600], { va: 2 }), E(2, 'Memoria', 420, 320, [560, 600], { va: 3 }), E(3, 'Discos', 420, 320, [560, 600])] },
+    { en: 'Porque decide', m: ['procesador', 'memoria', 'discos'], capas: [P('vuelo', { clave: [[0, 0], [2, .5, .9, .6], [3, 1, .95, .6]] }), E(1, 'Procesador', 560, 320, [520, 600], { va: 2, ya: .5 }), E(2, 'Memoria', 420, 320, [560, 600], { va: 3, ya: .5 }), E(3, 'Discos', 420, 320, [560, 600])] },
     { en: 'Abre Inicio', m: ['msinfo32', 'Intro'], capas: buscar('msinfo32', 'Información del sistema') },
     { en: 'Busca Fabricante', m: ['Fabricante', 'Producto', 'Apunta'], capas: [U('msinfo', {}, { foco: [[1, '.fab', 1.08], [2, '.pro', 1.08]] })] },
     { en: 'Con eso', capas: [U('web', { url: 'La web de la marca', t: 'Manuales', q: 'MPG Z390 GAMING PLUS' }, { giro: -8 })] },
@@ -212,10 +212,10 @@ export const VIDEOS = [
   ] },
   { id: 'PCA-024', planos: [
     { capas: [LT(), P('gpu', { y: abajo, u: [0, .6] })] },
-    { en: 'Una', m: ['el largo', 'milímetros'], capas: [P('gpulargo', { y: 520 }), D('regla', {}, { y: 880, s: .96 })] },
-    { en: 'Dos', m: ['vatios', 'recomienda'], capas: [P('fuente', { y: 690 }), E(1, 'Vatios', 830, 340, [640, 700])] },
-    { en: 'Tres', m: ['seis', 'ocho', 'dieciséis'], capas: [P('enchufes', { y: 680, u: [.2, .8] }), E(1, '6', 180, 380, null), E(2, '8', 440, 380, null), E(3, '16', 810, 380, null)] },
-    { en: 'Y nunca', m: ['nunca'], capas: [P('enchufes', { y: 640, u: [.8, .5] }), D('equis', {}, { y: 640, s: .86 })] },
+    { en: 'Una', m: ['el largo', 'milímetros'], capas: [P('gpulargo', { y: 530, s: .92 }), D('regla', {}, { x: 538, y: 870, s: .992 })] },
+    { en: 'Dos', m: ['vatios', 'recomienda'], capas: [P('fuente', { y: 635, s: .9 }), E(1, 'Vatios', 840, 300, [640, 645])] },
+    { en: 'Tres', m: ['seis', 'ocho', 'dieciséis'], capas: [P('enchufes', { y: 680, u: [.2, .8] }), E(1, '6', 205, 890, null), E(2, '8', 498, 890, null), E(3, '16', 850, 890, null)] },
+    { en: 'Y nunca', m: ['nunca'], capas: [P('enchufes', { y: 640, u: [.8, .5] }), D('equis', {}, { y: 700, s: .62 })] },
     { en: 'Apunta', capas: [LT(), P('gpu', { y: abajo, u: [1, .4] })] },
   ] },
   { id: 'PCA-025', planos: [
@@ -230,12 +230,12 @@ export const VIDEOS = [
   { id: 'PCA-026', planos: [
     { capas: [LT(), P('modulos', { y: abajo })] },
     { en: 'Con uno', m: ['un carril', 'dos a la'], capas: [D('carriles', { n: 1 })] },
-    { en: 'Pero hay', m: ['la segunda', 'la cuarta'], capas: [P('ranuras', { clave: [[0, .04], [1, .4, 1], [2, .86, 1]] }), E(1, 'La segunda', 300, 330, [560, 700], { va: 2 }), E(2, 'La cuarta', 300, 330, [640, 700])] },
+    { en: 'Pero hay', m: ['la segunda', 'la cuarta'], capas: [P('ranuras', { clave: [[0, .04], [1, .4, .9, .6], [2, .86, .8, .5]] }), E(1, 'La segunda', 300, 330, [560, 700], { va: 2, ya: .45 }), E(2, 'La cuarta', 300, 330, [640, 700])] },
     { en: '¿Cuántos', m: ['Memoria', 'Ranuras usadas'], capas: [U('tareas', { sel: 'memoria', graf: 'memoria' }, { foco: [[1, '.n-memoria'], [2, '.ran', 1.6]], cursor: [[1, '.n-memoria']] })] },
     { en: 'Antes de', m: ['confírmalo', 'apaga', 'toca metal'], capas: [PI([['Confírmalo en el manual', 'manual'], ['Apaga y desenchufa', 'desenchufa'], ['Toca metal', 'metal']])] },
     { en: 'Si ya', capas: [LT(), P('modulos', { y: abajo, u: [1, .4] })] },
   ] },
-  { id: 'PCA-027', planos: [
+  { id: 'PCA-027', pt: .13, planos: [
     { capas: [LT(), D('copias', { rota: 1 }, { y: 1210, s: .95 })] },
     { en: 'La regla', m: ['tres copias', 'dos soportes', 'una fuera'], capas: [D('copias', { n: 1 })] },
     { en: 'En la práctica', m: ['tu PC', 'un disco', 'la nube'], capas: [PI([['Tu PC', 'pc'], ['Un disco externo', 'externo'], ['La nube', 'nube']])] },
