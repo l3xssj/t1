@@ -38,7 +38,7 @@ Los vídeos 13 y 30 dicen «tienes el enlace en el perfil». Antes de publicarlo
 
 - Las pantallas de Windows son recreaciones simplificadas. En tu versión, algún botón puede estar un poco distinto.
 - La escena del captcha falso (vídeo 02) lleva la etiqueta «Recreación» para que nadie la confunda con una web real.
-- Confirma que el servicio donde generaste la voz te permite usarla en vídeos comerciales.
+- La voz es de ElevenLabs. Solo se puede usar en vídeos comerciales si los audios se crearon con un plan de pago. Está explicado en el paso 1 de [MIS_TAREAS.md](../pc-a-punto/docs/MIS_TAREAS.md).
 
 ## Cambiar algo
 

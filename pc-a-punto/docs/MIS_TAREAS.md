@@ -7,7 +7,11 @@ Por orden. Lo primero desbloquea lo demás. Todo cuesta 0 €, salvo lo que diga
 Los 30 vídeos están rehechos con los audios que me pasaste. Están en [TIKTOK_PROYECTO](../../TIKTOK_PROYECTO/LEEME.md).
 
 1. Míralos en el móvil, en el orden de los números. Si algo no te convence, dime el número y el segundo.
-2. Comprueba que la herramienta con la que hiciste los audios **permite usarlos en contenido comercial** con tu plan. Yo no puedo verlo desde los archivos.
+2. Mira en ElevenLabs qué plan tenías **el día que creaste los audios**:
+   - **De pago:** puedes usarlos en estos vídeos, también más adelante si te das de baja.
+   - **Gratuito:** no valen para uso comercial, y pagar después no arregla los audios ya hechos. No publiques los vídeos: pásame audios nuevos y los cambio.
+
+   Lo explica ElevenLabs en [su página de ayuda](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform) (consultada el 30 de diciembre de 2026).
 
 ## 2. Comprueba el nombre (10 minutos, antes de abrir ninguna cuenta)
 
