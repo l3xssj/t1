@@ -27,7 +27,7 @@ Los vídeos 13 y 30 dicen «tienes el enlace en el perfil». Antes de publicarlo
 
 ## Cómo están hechos
 
-- **Voz:** es la de tus audios, con las mismas palabras. No se ha clonado, generado ni acelerado. Solo se han recortado silencios que sobraban y se ha igualado el volumen entre vídeos.
+- **Voz:** es la de tus audios, con las mismas palabras. No se ha clonado, generado ni acelerado. Solo se han recortado silencios que sobraban, se ha igualado el volumen entre vídeos y, en 14 de ellos, se han bajado carraspeos y respiraciones que sonaban tan altos como las palabras.
 - **Imagen:** los 30 están montados desde cero. No se ha reutilizado ningún plano de los vídeos anteriores. Las piezas del PC se han modelado y animado en 3D para este proyecto, y las pantallas de Windows están redibujadas para que se lean en el móvil.
 - **Ritmo:** cada cambio de imagen cae en la palabra que lo provoca.
 - **Subtítulos:** transcripción exacta, sincronizada palabra a palabra, con las palabras clave en color. Van por encima de la descripción de TikTok y lejos de los botones de la derecha.
