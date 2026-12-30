@@ -1,0 +1,71 @@
+1
+00:00:00,050 --> 00:00:02,000
+Tu PC puede ir lento por algo
+
+2
+00:00:02,010 --> 00:00:04,341
+mucho más sencillo de lo que crees.
+
+3
+00:00:04,453 --> 00:00:05,723
+Cuando vaya lento,
+
+4
+00:00:05,733 --> 00:00:07,484
+abre el Administrador de tareas
+
+5
+00:00:07,494 --> 00:00:09,164
+y mira tres columnas:
+
+6
+00:00:09,261 --> 00:00:11,852
+CPU, memoria y disco.
+
+7
+00:00:12,015 --> 00:00:13,725
+¿El disco pegado al cien?
+
+8
+00:00:14,397 --> 00:00:15,367
+Suele ser un disco
+
+9
+00:00:15,377 --> 00:00:17,148
+duro que no da abasto.
+
+10
+00:00:17,369 --> 00:00:18,459
+¿La memoria por encima
+
+11
+00:00:18,469 --> 00:00:19,799
+del ochenta y cinco?
+
+12
+00:00:20,490 --> 00:00:22,860
+Tienes demasiadas cosas abiertas.
+
+13
+00:00:23,037 --> 00:00:24,670
+¿La CPU disparada?
+
+14
+00:00:24,680 --> 00:00:26,230
+Pulsa en su columna y verás
+
+15
+00:00:26,240 --> 00:00:27,730
+qué programa la gasta.
+
+16
+00:00:27,883 --> 00:00:29,293
+¿Las tres tranquilas?
+
+17
+00:00:29,390 --> 00:00:31,380
+Entonces el problema es otro.
+
+18
+00:00:31,530 --> 00:00:33,420
+No compres nada todavía.

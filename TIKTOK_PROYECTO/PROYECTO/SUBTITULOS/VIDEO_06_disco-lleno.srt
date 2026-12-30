@@ -1,0 +1,71 @@
+1
+00:00:00,070 --> 00:00:01,240
+¿El disco lleno?
+
+2
+00:00:01,393 --> 00:00:03,263
+No borres carpetas al azar.
+
+3
+00:00:03,438 --> 00:00:04,589
+En Configuración,
+
+4
+00:00:04,599 --> 00:00:05,429
+Sistema,
+
+5
+00:00:05,439 --> 00:00:06,598
+Almacenamiento,
+
+6
+00:00:06,608 --> 00:00:08,938
+entra en Recomendaciones de limpieza.
+
+7
+00:00:09,068 --> 00:00:10,979
+Te enseña los archivos temporales,
+
+8
+00:00:10,989 --> 00:00:11,879
+la papelera
+
+9
+00:00:11,889 --> 00:00:13,780
+y las aplicaciones que no usas,
+
+10
+00:00:13,790 --> 00:00:15,661
+con lo que ocupa cada cosa.
+
+11
+00:00:15,868 --> 00:00:17,318
+Ojo con Descargas:
+
+12
+00:00:17,328 --> 00:00:19,319
+mira dentro antes de marcarla.
+
+13
+00:00:19,418 --> 00:00:21,549
+Y lo que nunca se borra a mano:
+
+14
+00:00:21,559 --> 00:00:22,769
+la carpeta Windows
+
+15
+00:00:22,779 --> 00:00:24,350
+y Archivos de programa.
+
+16
+00:00:24,520 --> 00:00:25,530
+Intenta dejar libre
+
+17
+00:00:25,540 --> 00:00:27,471
+una décima parte del disco.
+
+18
+00:00:27,874 --> 00:00:30,225
+Windows la necesita para actualizarse.

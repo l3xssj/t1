@@ -1,0 +1,75 @@
+1
+00:00:00,070 --> 00:00:01,861
+¿Sigues con Windows 10?
+
+2
+00:00:02,764 --> 00:00:03,731
+No pasa nada,
+
+3
+00:00:03,741 --> 00:00:04,652
+pero hay una fecha
+
+4
+00:00:04,662 --> 00:00:06,112
+que tienes que apuntar.
+
+5
+00:00:06,197 --> 00:00:07,588
+El soporte normal terminó
+
+6
+00:00:07,598 --> 00:00:09,748
+en octubre de 2025.
+
+7
+00:00:09,778 --> 00:00:10,968
+Los parches de seguridad
+
+8
+00:00:10,978 --> 00:00:12,268
+para particulares llegan
+
+9
+00:00:12,278 --> 00:00:15,249
+hasta el 12 de octubre de 2027.
+
+10
+00:00:15,259 --> 00:00:16,750
+En España es gratis.
+
+11
+00:00:16,760 --> 00:00:18,150
+Pero no viene solo:
+
+12
+00:00:18,160 --> 00:00:19,551
+hay que apuntarse.
+
+13
+00:00:19,621 --> 00:00:21,051
+Está en Configuración,
+
+14
+00:00:21,061 --> 00:00:22,332
+Windows Update:
+
+15
+00:00:22,342 --> 00:00:24,332
+busca el enlace para inscribirte.
+
+16
+00:00:24,342 --> 00:00:26,673
+Te pide la versión 22H2
+
+17
+00:00:26,683 --> 00:00:28,574
+y una cuenta de Microsoft.
+
+18
+00:00:28,584 --> 00:00:31,155
+Y usa ese tiempo para decidir con calma,
+
+19
+00:00:31,165 --> 00:00:32,535
+no el último día.

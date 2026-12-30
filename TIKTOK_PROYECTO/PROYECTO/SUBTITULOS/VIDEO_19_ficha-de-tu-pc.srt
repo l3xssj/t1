@@ -1,0 +1,59 @@
+1
+00:00:00,010 --> 00:00:02,180
+Toda la ficha de tu PC en un archivo,
+
+2
+00:00:02,190 --> 00:00:03,821
+y sin instalar nada.
+
+3
+00:00:03,977 --> 00:00:04,947
+Abre Inicio,
+
+4
+00:00:04,957 --> 00:00:08,208
+escribe dxdiag y pulsa Intro.
+
+5
+00:00:08,293 --> 00:00:10,063
+Espera a que termine la barra.
+
+6
+00:00:10,075 --> 00:00:12,126
+En Sistema tienes el procesador,
+
+7
+00:00:12,136 --> 00:00:13,866
+la memoria y la placa.
+
+8
+00:00:13,936 --> 00:00:14,866
+Y en Pantalla,
+
+9
+00:00:14,876 --> 00:00:16,266
+la tarjeta gráfica.
+
+10
+00:00:16,357 --> 00:00:19,227
+Abajo, pulsa Guardar toda la información
+
+11
+00:00:19,237 --> 00:00:21,167
+y te crea un archivo de texto.
+
+12
+00:00:21,266 --> 00:00:22,776
+Antes de mandarlo a un foro,
+
+13
+00:00:22,786 --> 00:00:24,336
+borra el nombre del equipo.
+
+14
+00:00:24,346 --> 00:00:25,757
+Lo demás no te identifica
+
+15
+00:00:25,767 --> 00:00:26,877
+a simple vista.

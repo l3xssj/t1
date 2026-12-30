@@ -1,0 +1,71 @@
+1
+00:00:00,070 --> 00:00:01,721
+Este error es bastante común
+
+2
+00:00:01,731 --> 00:00:03,482
+cuando actualizas Windows.
+
+3
+00:00:03,639 --> 00:00:05,110
+El código asusta.
+
+4
+00:00:05,721 --> 00:00:07,192
+Traducido, dice:
+
+5
+00:00:07,242 --> 00:00:08,913
+no hay espacio en el disco.
+
+6
+00:00:09,032 --> 00:00:11,104
+Libera al menos 20 gigas en la unidad
+
+7
+00:00:11,114 --> 00:00:13,346
+de Windows y vuelve a intentarlo.
+
+8
+00:00:13,496 --> 00:00:14,647
+¿Es otro código?
+
+9
+00:00:14,695 --> 00:00:15,566
+Reinicia,
+
+10
+00:00:15,576 --> 00:00:17,728
+desconecta los USB que no uses
+
+11
+00:00:17,738 --> 00:00:18,909
+y pasa el solucionador
+
+12
+00:00:18,919 --> 00:00:20,910
+de problemas de Windows Update.
+
+13
+00:00:21,541 --> 00:00:22,491
+Y busca el código
+
+14
+00:00:22,501 --> 00:00:24,092
+en la web de Microsoft.
+
+15
+00:00:24,103 --> 00:00:25,234
+Hay páginas que te venden
+
+16
+00:00:25,244 --> 00:00:27,255
+un reparador para cada número.
+
+17
+00:00:27,265 --> 00:00:28,616
+Casi siempre es más simple
+
+18
+00:00:28,626 --> 00:00:29,717
+de lo que parece.

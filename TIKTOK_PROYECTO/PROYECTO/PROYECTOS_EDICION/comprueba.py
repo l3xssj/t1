@@ -1,0 +1,17 @@
+"""Revisión de cada vídeo exportado: formato, volumen, pico, silencios, negros, imagen congelada y transcripción de lo que de verdad se oye. Uso: comprueba.py carpeta textos.json salida.json PCA-001 …"""
+import sys, json, re, subprocess, difflib, unicodedata
+import numpy as np
+from faster_whisper import WhisperModel
+D, TX, SAL, ids = sys.argv[1], {x['id']: x['texto'] for x in json.load(open(sys.argv[2]))}, sys.argv[3], sys.argv[4:]
+W = WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=2); out = {}
+NUM = {'16': 'dieciseis', '80': 'ochenta', '550': 'quinientoscincuenta', '2000': 'dosmil', '144': 'cientocuarentaycuatro', '60': 'sesenta', '200': 'doscientos', '120': 'cientoveinte', '20': 'veinte', '12': 'doce', '240': 'doscientoscuarenta', '50': 'cincuenta', '85': 'ochentaycinco', '15': 'quince', '100': 'cien', '90': 'noventa', '8': 'ocho', '6': 'seis', '300': 'trescientos', '10': 'diez', '5': 'cinco', '14': 'catorce', '2': 'dos', '3': 'tres', '1': 'uno'}
+def n(s): s = re.sub(r'(\d)[.,](\d{3})\b', r'\1\2', s.lower()); s = ''.join(NUM.get(p, p) for p in re.findall(r'\d+|[^\d]+', s)); return re.sub('[^a-zñ0-9]', '', ''.join(c for c in unicodedata.normalize('NFD', s) if not unicodedata.combining(c)))
+def ff(*a): return subprocess.run(['ffmpeg', '-hide_banner', '-nostats', *a, '-f', 'null', '-'], capture_output=True, text=True).stderr
+for i in ids:
+    f = f'{D}/{i}.mp4'; p = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', f], capture_output=True, text=True).stdout); v, a = p['streams']; r = {}
+    r['formato'] = f"{v['codec_name']} {v['width']}x{v['height']} {v['r_frame_rate']} {v['pix_fmt']} {a['codec_name']} {a['sample_rate']} {a['channels']}c"; r['dur'] = round(float(p['format']['duration']), 2); r['desfase'] = round(float(v['duration']) - float(a['duration']), 3); r['MB'] = round(int(p['format']['size']) / 1e6, 1)
+    e = ff('-i', f, '-vn', '-af', 'silencedetect=n=-45dB:d=0.8,ebur128=peak=true:framelog=quiet'); r['lufs'] = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', e)[-1]); r['pico'] = float(re.findall(r'Peak:\s+(-?[\d.]+)', e)[-1]); r['silencios'] = [(round(float(x), 2), round(float(y), 2)) for x, y in zip(re.findall(r'silence_start: ([\d.]+)', e), re.findall(r'silence_duration: ([\d.]+)', e))]
+    e = ff('-i', f, '-an', '-vf', 'fps=10,scale=270:-1,blackdetect=d=0.1:pix_th=0.06,freezedetect=n=0.0004:d=1.2'); r['negro'] = re.findall(r'black_start:([\d.]+)', e); r['congelado'] = re.findall(r'freeze_start: ([\d.]+)', e)
+    onda = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout, np.float32); s, _ = W.transcribe(onda, language='es', beam_size=3, condition_on_previous_text=False, initial_prompt='PC, SSD, NVMe, SATA, M.2, Windows, BIOS, TPM, FPS, GPU, VRAM, DLSS, FSR, XeSS, dxdiag, msinfo32, Patilla Uno.'); t = ' '.join(x.text.strip() for x in s); A, B = n(TX[i]), n(t); m = difflib.SequenceMatcher(None, A, B, autojunk=False); r['parecido'] = round(m.ratio(), 4); r['oido'] = t; r['dif'] = [(A[max(0, a0 - 6):a1 + 4], B[max(0, b0 - 6):b1 + 4]) for o, a0, a1, b0, b1 in m.get_opcodes() if o != 'equal' and max(a1 - a0, b1 - b0) > 3]
+    out[i] = r; print(i, r['formato'], r['dur'], 's', r['MB'], 'MB', r['lufs'], 'LUFS', r['pico'], 'dBTP desfase', r['desfase'], 'silencios', r['silencios'], 'negro', r['negro'], 'congelado', r['congelado'], 'texto', r['parecido'], r['dif'], flush=True)
+json.dump(out, open(SAL, 'w'), ensure_ascii=False, indent=1)

@@ -1,0 +1,75 @@
+1
+00:00:00,070 --> 00:00:03,121
+Si tu disco muere hoy… ¿qué pierdes?
+
+2
+00:00:03,254 --> 00:00:04,425
+La regla fácil:
+
+3
+00:00:04,435 --> 00:00:05,385
+tres copias,
+
+4
+00:00:05,395 --> 00:00:07,046
+en dos soportes distintos,
+
+5
+00:00:07,056 --> 00:00:08,606
+y una fuera de casa.
+
+6
+00:00:08,696 --> 00:00:09,807
+En la práctica:
+
+7
+00:00:09,817 --> 00:00:10,627
+tu PC,
+
+8
+00:00:10,637 --> 00:00:11,828
+un disco externo
+
+9
+00:00:11,838 --> 00:00:14,008
+y la nube para lo que más te importa.
+
+10
+00:00:14,038 --> 00:00:14,989
+Cuando acabes,
+
+11
+00:00:14,999 --> 00:00:16,949
+desenchufa el disco externo.
+
+12
+00:00:16,959 --> 00:00:18,850
+Un virus que cifra archivos también
+
+13
+00:00:18,860 --> 00:00:20,711
+cifra lo que esté conectado.
+
+14
+00:00:20,721 --> 00:00:21,711
+Y abre dos o tres
+
+15
+00:00:21,721 --> 00:00:23,172
+archivos desde la copia.
+
+16
+00:00:23,182 --> 00:00:24,752
+Una copia que no has probado,
+
+17
+00:00:24,762 --> 00:00:26,013
+no es una copia.
+
+18
+00:00:26,023 --> 00:00:27,513
+Empieza por las fotos.
+
+19
+00:00:27,523 --> 00:00:28,154
+Hoy.

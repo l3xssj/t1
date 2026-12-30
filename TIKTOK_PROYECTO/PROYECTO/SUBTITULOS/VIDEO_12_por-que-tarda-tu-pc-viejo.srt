@@ -1,0 +1,79 @@
+1
+00:00:00,050 --> 00:00:01,521
+Por esto tu ordenador viejo
+
+2
+00:00:01,531 --> 00:00:03,321
+tarda tanto en encender.
+
+3
+00:00:03,437 --> 00:00:04,827
+Dentro de un disco duro hay
+
+4
+00:00:04,837 --> 00:00:06,648
+platos que giran y una aguja
+
+5
+00:00:06,658 --> 00:00:08,689
+que va buscando cada archivo.
+
+6
+00:00:08,799 --> 00:00:09,669
+Al encender,
+
+7
+00:00:09,679 --> 00:00:10,950
+Windows le pide miles
+
+8
+00:00:10,960 --> 00:00:12,311
+de archivos pequeños.
+
+9
+00:00:12,321 --> 00:00:13,911
+Uno aquí, otro allí,
+
+10
+00:00:13,921 --> 00:00:15,532
+y la aguja corriendo.
+
+11
+00:00:15,642 --> 00:00:17,973
+En un SSD nada se mueve.
+
+12
+00:00:17,983 --> 00:00:18,854
+Son chips,
+
+13
+00:00:18,864 --> 00:00:20,814
+y va directo a cada dato.
+
+14
+00:00:20,844 --> 00:00:21,555
+Por eso,
+
+15
+00:00:21,565 --> 00:00:22,795
+Windows y los juegos,
+
+16
+00:00:22,805 --> 00:00:24,076
+en el SSD.
+
+17
+00:00:24,096 --> 00:00:25,787
+El disco viejo no lo tires:
+
+18
+00:00:25,797 --> 00:00:27,187
+sirve para copias.
+
+19
+00:00:27,237 --> 00:00:29,428
+En un PC que todavía usa disco duro,
+
+20
+00:00:29,438 --> 00:00:31,509
+es el cambio que más se nota.
