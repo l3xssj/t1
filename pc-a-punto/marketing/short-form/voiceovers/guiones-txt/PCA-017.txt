@@ -1,0 +1,11 @@
+¿El disco lleno? No borres carpetas al azar.
+
+En Configuración, Sistema, Almacenamiento, entra en Recomendaciones de limpieza.
+
+Te enseña los archivos temporales, la papelera y las aplicaciones que no usas, con lo que ocupa cada cosa.
+
+Ojo con Descargas: mira dentro antes de marcarla.
+
+Y lo que nunca se borra a mano: la carpeta Windows y Archivos de programa.
+
+Intenta dejar libre una décima parte del disco. Windows la necesita para actualizarse.

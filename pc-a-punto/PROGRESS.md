@@ -9,7 +9,7 @@
 | 3. Página de venta | Hecha y subida. Falta activar GitHub Pages |
 | 4. Sistema comercial | Preparado, con la venta apagada |
 | 5. Sistema de vídeo | Hecho |
-| 6. Primeros 30 vídeos | Hechos |
+| 6. Primeros 30 vídeos | Hechos, pero la voz se va a cambiar |
 | 7. Pruebas | Hechas; abajo están los resultados |
 | 8. Calendario | Del 10 de enero al 8 de febrero de 2027 |
 | 9. Medición | Hojas y plantilla vacías, a la espera de datos reales |
@@ -37,7 +37,7 @@
 
 ## Lo que no está comprobado
 
-Está en [BLOCKERS.md](BLOCKERS.md#sin-comprobar). Lo principal: nadie ha escuchado la voz con sus oídos. Hay una [lista de puntos para escuchar](marketing/short-form/reports/2027-01-voz-para-escuchar.md).
+Está en [BLOCKERS.md](BLOCKERS.md#sin-comprobar). Lo principal: si alguien pagaría la versión completa.
 
 ## Lo que no ha pasado
 

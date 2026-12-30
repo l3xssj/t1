@@ -1,0 +1,9 @@
+¿Sirve de algo ir a doscientos FPS con un monitor de sesenta hercios?
+
+Los FPS son las imágenes que prepara la gráfica. Los hercios, las que enseña el monitor.
+
+Si prepara doscientas y el monitor enseña sesenta, tú ves sesenta. El juego responde algo antes, pero no ves más.
+
+Y al revés: un monitor de doscientos cuarenta con un juego a cincuenta enseña cincuenta.
+
+Antes de comprar, mira cuál de los dos se queda corto. Ese es el que hay que cambiar.

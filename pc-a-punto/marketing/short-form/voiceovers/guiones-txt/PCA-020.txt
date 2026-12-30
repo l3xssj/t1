@@ -1,0 +1,11 @@
+No pagues por un programa que actualiza controladores.
+
+Un controlador es el traductor entre Windows y cada pieza de tu PC.
+
+La mayoría los pone Windows Update. Mira también en opciones avanzadas, actualizaciones opcionales.
+
+El de la gráfica, siempre de NVIDIA, AMD o Intel. El de un portátil, de su marca. Y el resto, de tu placa.
+
+¿Algo falla justo después de actualizar? En el Administrador de dispositivos puedes revertir.
+
+Y si todo funciona, no hace falta tocar nada.

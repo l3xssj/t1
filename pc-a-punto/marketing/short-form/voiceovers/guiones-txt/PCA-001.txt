@@ -1,0 +1,11 @@
+¿Sabes qué SSD tiene tu ordenador? Se mira en quince segundos y sin abrirlo.
+
+Pulsa a la vez Control, Mayúsculas y Escape.
+
+Entra en Rendimiento y mira la columna de la izquierda. Debajo de cada disco pone SSD o HDD.
+
+Haz clic en el disco y arriba a la derecha sale el modelo exacto.
+
+Búscalo en la web del fabricante y sabrás si es SATA o ene uve eme e.
+
+Guárdalo. Te hará falta el día que quieras ampliar.

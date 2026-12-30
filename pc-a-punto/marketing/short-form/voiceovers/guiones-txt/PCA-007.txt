@@ -1,0 +1,11 @@
+¿Windows once dice que tu PC no es compatible? Puede que solo falte activar una cosa.
+
+Abre Inicio, escribe te pe eme punto eme ese ce y pulsa Intro.
+
+Si pone que está listo para usarse, mira abajo la versión: tiene que ser dos punto cero.
+
+¿Te dice que no lo encuentra? Muchas veces está, pero apagado en la BIOS.
+
+En Intel se llama pe te te y en AMD, efe te pe eme. Búscalo en la web de tu placa.
+
+Antes de tocar la BIOS, copia de seguridad y la clave de BitLocker a mano. Con prisas, no.

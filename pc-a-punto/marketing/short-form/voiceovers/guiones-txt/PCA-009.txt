@@ -1,0 +1,11 @@
+¿Has puesto un disco nuevo y no aparece? Tranquilidad: lo más probable es que no esté roto.
+
+Un disco nuevo viene vacío y sin preparar. Por eso el Explorador no lo enseña.
+
+Haz clic derecho en el botón Inicio y entra en Administración de discos.
+
+Busca el que pone No asignado. Clic derecho, Nuevo volumen simple, y siguiente hasta el final.
+
+Ojo: comprueba dos veces que es el nuevo. Si ese disco ya tenía archivos, para, porque esto los borra.
+
+¿Tampoco sale ahí? Entonces apaga, desenchufa y revisa los cables.

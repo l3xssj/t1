@@ -2,9 +2,13 @@
 
 Por orden. Lo primero desbloquea lo demás. Todo cuesta 0 €, salvo lo que diga el gestor.
 
-## 1. Mira tres vídeos (5 minutos, hoy)
+## 1. Elige la voz nueva (30 minutos para probar)
 
-Abre `PCA-001`, `PCA-014` y `PCA-022` con sonido. Yo he comprobado la voz con un programa que la transcribe, pero **no puedo oírla como una persona**. Si algo suena raro, dime el vídeo y la palabra. La [lista de puntos dudosos](../marketing/short-form/reports/2027-01-voz-para-escuchar.md) te dice en qué segundo mirar.
+La voz actual no te gusta, así que los vídeos se quedan parados hasta cambiarla.
+
+1. Abre [los guiones](../marketing/short-form/voiceovers/GUIONES.md). Arriba dice cómo pasarme los audios y qué herramientas permiten uso comercial gratis.
+2. Haz solo el `PCA-001` y pásamelo. Te devuelvo el vídeo con esa voz.
+3. Si te convence, haz los otros 29.
 
 ## 2. Comprueba el nombre (10 minutos, antes de abrir ninguna cuenta)
 

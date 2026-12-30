@@ -1,0 +1,11 @@
+Por esto tu ordenador viejo tarda tanto en encender.
+
+Dentro de un disco duro hay platos que giran y una aguja que va buscando cada archivo.
+
+Al encender, Windows le pide miles de archivos pequeños. Uno aquí, otro allí, y la aguja corriendo.
+
+En un SSD nada se mueve. Son chips, y va directo a cada dato.
+
+Por eso, Windows y los juegos, en el SSD. El disco viejo no lo tires: sirve para copias.
+
+En un PC que todavía usa disco duro, es el cambio que más se nota.

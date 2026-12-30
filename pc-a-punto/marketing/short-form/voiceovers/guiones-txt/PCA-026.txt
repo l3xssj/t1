@@ -1,0 +1,11 @@
+Dos módulos de ocho gigas suelen rendir más que uno de dieciséis.
+
+Con uno, el procesador tiene un carril hacia la memoria. Con dos, usa dos a la vez. Se llama doble canal.
+
+Pero hay que ponerlos bien. Con cuatro ranuras, suele ser la segunda y la cuarta contando desde el procesador.
+
+¿Cuántos tienes? Administrador de tareas, Memoria, Ranuras usadas.
+
+Antes de moverlos: confírmalo en el manual, apaga y desenchufa, y toca metal.
+
+Si ya tienes dos y están mal puestos, moverlos es gratis.

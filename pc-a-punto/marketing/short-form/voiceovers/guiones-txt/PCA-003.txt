@@ -1,0 +1,11 @@
+No compres otro disco sin comprobar estas tres cosas.
+
+Primera: que tu placa tenga una ranura eme punto dos libre. Si ya hay un SSD puesto, puede que no quepa otro.
+
+Segunda: qué admite. Unas aceptan ene uve eme e, otras SATA y otras las dos.
+
+Tercera: la letra pequeña. En muchas placas, al usar una ranura eme punto dos se apagan uno o dos puertos SATA.
+
+Si tenías un disco ahí, desaparece. No está roto. La placa funciona así.
+
+Cinco minutos de manual te ahorran una devolución.

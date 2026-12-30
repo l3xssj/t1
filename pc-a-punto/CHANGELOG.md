@@ -5,6 +5,7 @@
 - Estudio de mercado corregido: hay competencia directa que no había visto.
 - Titular de la web cambiado, porque se parecía demasiado al de otra herramienta.
 - Nombres alternativos comprobados.
+- Guiones preparados para cambiar la voz.
 - Roofyear sale del repositorio, que pasa a ser público.
 - Web subida a `l3xssj/patilla-uno` y enlaces añadidos a los textos de los 30 vídeos.
 - **El proyecto pasa a llamarse Patilla Uno** en la aplicación, la web, los documentos y los 30 vídeos.

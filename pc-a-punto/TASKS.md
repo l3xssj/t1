@@ -15,10 +15,11 @@
 
 ## Te toca a ti
 
-En orden y paso a paso en [docs/MIS_TAREAS.md](docs/MIS_TAREAS.md): escuchar tres vídeos, comprobar el nombre, gestor, cuentas, programar, activar la web y tienda.
+En orden y paso a paso en [docs/MIS_TAREAS.md](docs/MIS_TAREAS.md): elegir la voz, comprobar el nombre, gestor, cuentas, programar, activar la web y tienda.
 
 ## Siguiente trabajo para Claude Code
 
+- [ ] Poner la voz nueva en los 30 vídeos cuando Lex pase los audios. Probado con 4 vídeos: un audio de fuera se puede sincronizar con un error medio de 0,1 s
 - [ ] Comprobar la web publicada cuando actives GitHub Pages
 - [ ] Activar la venta cuando tengas gestor, tienda y datos
 - [ ] Probar el lector con archivos reales de otros PC

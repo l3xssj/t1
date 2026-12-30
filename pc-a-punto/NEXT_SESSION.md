@@ -10,6 +10,8 @@ Abre este repositorio y copia la frase que toque:
 
 > Estos son los datos de mis vídeos: ___. ¿Qué cambiamos? Prepara el lote de febrero.
 
+> Aquí tienes el audio de PCA-001 con otra voz. Ponlo en el vídeo.
+
 > En el vídeo PCA-___ la palabra «___» suena mal. Corrígela y vuelve a generarlo.
 
 ## Cómo está todo (30 de diciembre de 2026)
@@ -19,7 +21,7 @@ Abre este repositorio y copia la frase que toque:
 | Aplicación gratis y completa | Hecha y probada |
 | Web | Subida a `l3xssj/patilla-uno`. Falta activar GitHub Pages |
 | Venta | Preparada y apagada |
-| 30 vídeos | Hechos y revisados, sin publicar |
+| 30 vídeos | Hechos y revisados. Falta cambiar la voz, con los audios que pase Lex |
 | Documentos | Hechos |
 | Nombre | Patilla Uno. Falta mirar el registro de marcas |
 

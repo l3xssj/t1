@@ -1,0 +1,11 @@
+Ciento veinte FPS y aun así va a saltos. Te explico por qué.
+
+El contador enseña la media. Pero si una sola imagen tarda mucho más que las demás, tú notas un parón.
+
+Causas típicas: el juego preparando sombreadores, la uve ram llena, programas de fondo o demasiado calor.
+
+Prueba en este orden: déjalo terminar de cargar, cierra lo de fondo, baja texturas y limita los FPS un poco por debajo de tu media.
+
+Mejor noventa estables que ciento veinte con parones.
+
+Si juegas a algo que va a saltos, prueba esto hoy.

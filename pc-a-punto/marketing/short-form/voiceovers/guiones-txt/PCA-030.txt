@@ -1,0 +1,11 @@
+Una aplicación gratis que te dice qué lleva tu PC y qué le pasa. Sin instalar nada.
+
+Se llama Patilla Uno. Te hace un mapa del PC, y lo que falta por saber sale a trazos.
+
+¿Va lento? Respondes a unas preguntas y te ordena las causas, con cómo comprobar cada una.
+
+Tiene catorce guías paso a paso y un glosario para las siglas raras.
+
+Y saca un informe en PDF para mandárselo a quien te ayude.
+
+Lo que escribes se queda en tu navegador. Tienes el enlace en el perfil.

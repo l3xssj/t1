@@ -1,0 +1,11 @@
+Hay juegos que ya no abren si no tienes activado el arranque seguro.
+
+Al encender, comprueba que lo que se carga está firmado y que nadie lo ha cambiado.
+
+Para mirarlo, abre Inicio, escribe eme ese info treinta y dos y pulsa Intro.
+
+Busca Estado de arranque seguro. Si pone activado, listo. Si no, mira Modo de BIOS.
+
+Si pone UEFI, sigue la guía de tu fabricante. Si pone Heredado, no lo actives, porque Windows podría no arrancar.
+
+Mirar no rompe nada. Cambiarlo sin saber, sí.
