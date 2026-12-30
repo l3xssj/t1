@@ -62,6 +62,6 @@ export const NOTAS = {
   'PCA-026': 'Uno y dos carriles entre memoria y procesador, con los datos circulando. En 3D se ve en qué ranuras van los módulos.',
   'PCA-027': 'La regla 3, 2, 1 se construye al nombrarla. El disco externo se desenchufa en 3D y un candado enseña qué pasa si se queda conectado.',
   'PCA-028': 'La torre encendida con cada comprobación al lado, la ventana donde coinciden las piezas y un cronómetro de diez minutos con el juego en marcha.',
-  'PCA-029': 'Se usa la aplicación de verdad: el mapa, los consejos por orden y la comprobación de un SSD, con capturas reales de Patilla Uno.',
-  'PCA-030': 'Recorrido por la aplicación real: el mapa con lo que falta a trazos, el diagnóstico, las guías con el glosario y el informe en PDF.',
+  'PCA-029': 'Se usa la aplicación de verdad, con capturas reales de Patilla Uno: la ficha al decir «escribes tus piezas», la pantalla de importar al nombrar DxDiag, el mapa, los consejos por orden y la comprobación de un SSD.',
+  'PCA-030': 'Recorrido por la aplicación real: el mapa con lo que falta a trazos, el diagnóstico, las guías, el glosario y el informe en PDF. Cada pantalla sale al nombrarla.',
 };

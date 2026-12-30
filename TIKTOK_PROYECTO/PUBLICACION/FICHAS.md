@@ -27,7 +27,7 @@ Orden recomendado, frase de apertura (la primera del audio, sin cambiarla), dura
 - **Audio original:** `PCA-002.mp3`
 - **Fecha propuesta:** martes 12/01/2027
 - **Frase de apertura:** Tu PC puede ir lento por algo mucho más sencillo de lo que crees.
-- **Qué se ha hecho:** Las tres columnas (CPU, memoria y disco) son el hilo: sube en rojo la que se nombra y se ve dónde está en el Administrador de tareas. Termina con las tres en verde y la torre.
+- **Qué se ha hecho:** Las tres columnas (CPU, memoria y disco) son el hilo: sube en rojo la que se nombra y se ve dónde está en el Administrador de tareas. El disco duro y los programas abiertos salen cuando se nombran. Termina con las tres en verde y la torre.
 
 ## 04. ¿144 Hz? Igual vas a 60
 
@@ -36,7 +36,7 @@ Orden recomendado, frase de apertura (la primera del audio, sin cambiarla), dura
 - **Audio original:** `PCA-008.mp3`
 - **Fecha propuesta:** miércoles 13/01/2027
 - **Frase de apertura:** ¿Monitor de 144 hercios? Puede que lleve meses a sesenta.
-- **Qué se ha hecho:** Dos pistas comparan 60 y 144 Hz con la misma bola, para que se note la diferencia. Después, el recorrido por los ajustes de Windows y dónde va enchufado el cable.
+- **Qué se ha hecho:** Dos pistas comparan 60 y 144 Hz con la misma bola, para que se note la diferencia. Después, el recorrido por los ajustes de Windows desde el escritorio y dónde va enchufado el cable.
 
 ## 05. ¿Qué SSD tienes?
 
@@ -117,7 +117,7 @@ Orden recomendado, frase de apertura (la primera del audio, sin cambiarla), dura
 - **Audio original:** `PCA-030.mp3`
 - **Fecha propuesta:** viernes 22/01/2027
 - **Frase de apertura:** Una aplicación gratis que te dice qué lleva tu PC y qué le pasa.
-- **Qué se ha hecho:** Recorrido por la aplicación real: el mapa con lo que falta a trazos, el diagnóstico, las guías con el glosario y el informe en PDF.
+- **Qué se ha hecho:** Recorrido por la aplicación real: el mapa con lo que falta a trazos, el diagnóstico, las guías, el glosario y el informe en PDF. Cada pantalla sale al nombrarla.
 
 ## 14. ¿Windows 11 dice que no?
 
@@ -270,4 +270,4 @@ Orden recomendado, frase de apertura (la primera del audio, sin cambiarla), dura
 - **Audio original:** `PCA-029.mp3`
 - **Fecha propuesta:** lunes 08/02/2027
 - **Frase de apertura:** ¿Qué mejoro primero en mi PC? Vamos a verlo con un ejemplo.
-- **Qué se ha hecho:** Se usa la aplicación de verdad: el mapa, los consejos por orden y la comprobación de un SSD, con capturas reales de Patilla Uno.
+- **Qué se ha hecho:** Se usa la aplicación de verdad, con capturas reales de Patilla Uno: la ficha al decir «escribes tus piezas», la pantalla de importar al nombrar DxDiag, el mapa, los consejos por orden y la comprobación de un SSD.

@@ -12,6 +12,7 @@ Los vídeos se montan con código: cada plano empieza en una palabra del audio, 
 | `motor.js`, `escenas.js`, `dibujos.js`, `estilo.css` | La cámara, las pantallas, los dibujos y el estilo |
 | `monta.mjs` | Genera la imagen |
 | `mezcla.py` | Une la imagen, la voz y los efectos |
+| `capturas.mjs` | Saca las capturas de la aplicación que se ven en los vídeos 13 y 30 |
 | `publica.mjs` | Escribe subtítulos, descripciones y fichas |
 | `comprueba.py` | Revisa cada vídeo terminado y transcribe lo que se oye |
 | `voz/` | Limpieza de la voz y tiempos de cada palabra |
