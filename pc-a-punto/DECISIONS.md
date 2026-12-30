@@ -25,3 +25,4 @@ Tomadas sin preguntar, como pediste. Todas se pueden cambiar.
 | 19 | No tocar Cuadrantia | Es otro negocio | Publicar dentro de su web sin permiso |
 | 20 | `t1` es público y solo tiene Patilla Uno (lo decidió Lex) | Roofyear no se va a usar | Mantenerlo privado con los dos proyectos |
 | 21 | Cambiar la voz de los vídeos (lo decidió Lex) | La de Piper no le gusta | Publicar con la actual |
+| 22 | No publicar con la voz de ElevenLabs | Se hizo con el plan gratuito, que no permite el uso comercial | Pagar el plan y crear los audios otra vez |

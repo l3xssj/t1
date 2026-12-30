@@ -19,7 +19,7 @@ Abre este repositorio y copia la frase que toque:
 | Aplicación gratis y completa | Hecha y probada |
 | Web | Publicada en https://l3xssj.github.io/patilla-uno/ |
 | Venta | Preparada y apagada |
-| 30 vídeos | Rehechos para TikTok con los audios de Lex, en [TIKTOK_PROYECTO](../TIKTOK_PROYECTO/LEEME.md). Falta que Lex los vea |
+| 30 vídeos | Montados en [TIKTOK_PROYECTO](../TIKTOK_PROYECTO/LEEME.md). **No se pueden publicar aún:** la voz es del plan gratuito de ElevenLabs, sin uso comercial. Falta que Lex elija voz nueva |
 | Documentos | Hechos |
 | Nombre | Patilla Uno. Falta mirar el registro de marcas |
 

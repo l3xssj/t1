@@ -16,7 +16,18 @@ Los vídeos se montan con código: cada plano empieza en una palabra del audio, 
 | `publica.mjs` | Escribe subtítulos, descripciones y fichas |
 | `comprueba.py` | Revisa cada vídeo terminado y transcribe lo que se oye |
 | `voz/` | Limpieza de la voz y tiempos de cada palabra |
+| `voz/nueva/` | Creación de voces libres y lectura de los guiones |
 | `piezas_3d/` | Modelos y animaciones de las piezas (Blender 5.0) |
+
+## Crear los audios con una voz nueva
+
+Hace falta Python 3 con `qwen-tts` y PyTorch, y unos 9 GB libres para descargar los modelos. Con la voz 1:
+
+```bash
+python3 voz/nueva/lee.py ../RECURSOS/voces_nuevas/1-narrador.flac audios_nuevos ../../../pc-a-punto/marketing/short-form/voiceovers/guiones-txt/*.txt
+```
+
+Después hay que sacar los tiempos de cada palabra (`voz/alinea.py`), limpiar la voz (`voz/voz_final.py`) y volver a exportar.
 
 ## Volver a exportar un vídeo
 

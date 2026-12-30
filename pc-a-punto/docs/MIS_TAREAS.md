@@ -2,16 +2,18 @@
 
 Por orden. Lo primero desbloquea lo demás. Todo cuesta 0 €, salvo lo que diga el gestor.
 
-## 1. Mira los vídeos y confirma la voz (45 minutos)
+## 1. Elige la voz nueva (15 minutos)
 
-Los 30 vídeos están rehechos con los audios que me pasaste. Están en [TIKTOK_PROYECTO](../../TIKTOK_PROYECTO/LEEME.md).
+Los 30 vídeos están montados en [TIKTOK_PROYECTO](../../TIKTOK_PROYECTO/LEEME.md), pero **no los publiques todavía**. Los audios se hicieron con el plan gratuito de ElevenLabs y [ese plan no permite el uso comercial](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform). Pagar después no arregla los audios ya hechos.
 
-1. Míralos en el móvil, en el orden de los números. Si algo no te convence, dime el número y el segundo.
-2. Mira en ElevenLabs qué plan tenías **el día que creaste los audios**:
-   - **De pago:** puedes usarlos en estos vídeos, también más adelante si te das de baja.
-   - **Gratuito:** no valen para uso comercial, y pagar después no arregla los audios ya hechos. No publiques los vídeos: pásame audios nuevos y los cambio.
+La imagen, los textos y las portadas valen. Solo cambia la voz, y los vídeos se ajustan a ella. Elige una opción:
 
-   Lo explica ElevenLabs en [su página de ayuda](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform) (consultada el 30 de diciembre de 2026).
+1. **Una voz libre hecha en el proyecto (0 €).** Escucha las [muestras](../../TIKTOK_PROYECTO/MUESTRAS_DE_VOZ/LEEME.md) y dime cuál te gusta. No tienes que hacer nada más.
+2. **TTSMaker (0 €).** Creas tú los 30 audios. Sus [condiciones](https://ttsmaker.com/terms-of-service) permiten el uso comercial. Los textos están en [GUIONES.md](../marketing/short-form/voiceovers/GUIONES.md). Haz primero uno y pásamelo.
+3. **Tu propia voz (0 €).** Grábate con el móvil en una habitación sin eco, con los mismos textos.
+4. **ElevenLabs de pago.** Es la única forma de conservar la misma voz. El plan más barato con uso comercial cuesta [6 $ al mes](https://elevenlabs.io/pricing), y hay que crear los audios otra vez con ese plan activo.
+
+Mientras tanto, mira los vídeos en el móvil. Si algo de la imagen no te convence, dime el número y el segundo.
 
 ## 2. Comprueba el nombre (10 minutos, antes de abrir ninguna cuenta)
 

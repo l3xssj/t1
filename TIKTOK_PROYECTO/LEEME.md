@@ -1,6 +1,8 @@
 # Los 30 vídeos para TikTok
 
-Todo lo que necesitas para revisar y subir los vídeos está en esta carpeta. No se ha publicado nada en ninguna cuenta.
+> **No publiques estos vídeos todavía.** La voz se hizo con el plan gratuito de ElevenLabs, que no permite el uso comercial. La imagen, los textos y las portadas valen; falta cambiar la voz. Qué hacer: paso 1 de [MIS_TAREAS.md](../pc-a-punto/docs/MIS_TAREAS.md).
+
+Todo lo que necesitas para revisar los vídeos está en esta carpeta. No se ha publicado nada en ninguna cuenta.
 
 ## Cómo usarla
 
@@ -18,12 +20,13 @@ Los vídeos 13 y 30 dicen «tienes el enlace en el perfil». Antes de publicarlo
 | `ORIGINALES/VIDEOS` | Copia de los 30 vídeos anteriores, sin tocar |
 | `ORIGINALES/AUDIOS` | Tus 30 audios, sin tocar |
 | `ORIGINALES/VOZ_REFERENCIA` | Nota sobre la voz |
-| `EXPORTACIONES` | Los 30 vídeos terminados |
+| `MUESTRAS_DE_VOZ` | Tres voces nuevas para elegir |
+| `EXPORTACIONES` | Los 30 vídeos montados con la voz actual |
 | `PORTADAS` | Las 30 portadas verticales |
 | `PUBLICACION` | Descripciones, etiquetas, transcripciones, calendario y ficha de cada vídeo |
 | `PROYECTO/SUBTITULOS` | Los subtítulos sueltos en formato SRT |
 | `PROYECTO/PROYECTOS_EDICION` | El proyecto editable |
-| `PROYECTO/RECURSOS` | Voz limpia, piezas en 3D, capturas de la aplicación y tipografía |
+| `PROYECTO/RECURSOS` | Voz limpia, voces nuevas, piezas en 3D, capturas de la aplicación y tipografía |
 
 ## Cómo están hechos
 
@@ -38,7 +41,7 @@ Los vídeos 13 y 30 dicen «tienes el enlace en el perfil». Antes de publicarlo
 
 - Las pantallas de Windows son recreaciones simplificadas. En tu versión, algún botón puede estar un poco distinto.
 - La escena del captcha falso (vídeo 02) lleva la etiqueta «Recreación» para que nadie la confunda con una web real.
-- La voz es de ElevenLabs. Solo se puede usar en vídeos comerciales si los audios se crearon con un plan de pago. Está explicado en el paso 1 de [MIS_TAREAS.md](../pc-a-punto/docs/MIS_TAREAS.md).
+- La voz actual es de ElevenLabs con el plan gratuito y no vale para vídeos comerciales. Hay que cambiarla antes de publicar.
 
 ## Cambiar algo
 
