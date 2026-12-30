@@ -255,7 +255,9 @@ export const VIDEOS = [
   ] },
   { id: 'PCA-029', planos: [
     { capas: [LT(), P('placa', { y: abajo })] },
-    { en: 'Esto es', m: ['abres el', 'el mapa'], capas: [M('mipc', [[0, 0], [2, .42]])] },
+    { en: 'Esto es', m: ['Escribes'], capas: [M('ficha', [[0, 0], [1, .46, 1.3]])] },
+    { en: 'o abres', m: ['archivo'], capas: [M('importar', [[0, 0], [1, .16, 1.6]])] },
+    { en: 'y te hace', m: ['el mapa'], capas: [M('mipc', [[0, .1], [1, .16, 1.2]])] },
     { en: 'En Mejorar', m: ['por orden', 'delante'], capas: [M('mejorar', [[0, 0], [2, .4, 1.4]])] },
     { en: '¿Y si', m: ['es compatible'], capas: [M('compatible', [[0, 0], [1, .5, 1.2]])] },
     { en: 'No vende', capas: [LC({ alto: 600 })] },
@@ -263,9 +265,10 @@ export const VIDEOS = [
   ] },
   { id: 'PCA-030', planos: [
     { capas: [LT({ alto: 560 }), P('torre', { y: abajo + 70, s: .88, u: [0, .7] })] },
-    { en: 'Se llama', m: ['a trazos'], capas: [M('mipc', [[0, 0], [1, .42, 1.2]])] },
+    { en: 'Se llama', m: ['mapa', 'a trazos'], capas: [M('mipc', [[0, 0], [1, .16, 1.2], [2, .27, 1.1]])] },
     { en: '¿Va lento', m: ['ordena', 'cada una'], capas: [M('diagnostico', [[0, 0], [1, .3, 1.2], [2, .6, 1.4]])] },
-    { en: 'Tiene catorce', m: ['catorce'], capas: [M('guias', [[0, 0], [1, .45, 2.6]])] },
+    { en: 'Tiene catorce', m: ['catorce'], capas: [M('guias', [[0, 0], [1, .4, 2]])] },
+    { en: 'y un glosario', m: ['para las'], capas: [M('glosario', [[0, 0], [1, .12, 1.8]])] },
     { en: 'Y saca', m: ['informe en'], capas: [M('informe', [[0, 0], [1, .4, 2]])] },
     { en: 'Lo que', capas: [LT(), P('placa', { y: abajo, u: [.1, .7] })] },
   ] },
