@@ -60,7 +60,7 @@ export const VIDEOS = [
     { en: 'Abre Inicio', m: ['tpm.msc', 'Intro'], capas: buscar('tpm.msc') },
     { en: 'Si pone', m: ['listo para', 'la versión'], capas: [U('tpm', {}, { foco: [[1, '.estado', 1.1], [2, '.version', 1.15]] })] },
     { en: '¿Te dice', m: ['no lo encuentra'], capas: [U('tpmno', {}, { foco: [[1, '.estado', 1.12]] })] },
-    { en: 'Muchas veces', m: ['apagado'], capas: [P('tpm'), E(1, 'Apagado en la BIOS', 560, 330, [500, 600], { c: 'mal' })] },
+    { en: 'Muchas veces', m: ['apagado'], capas: [P('tpm'), E(1, 'Apagado en la BIOS', 560, 330, [500, 552], { c: 'mal' })] },
     { en: 'En Intel', m: ['PTT', 'fTPM'], capas: [P('cpu', { x: 310, y: 560, s: .55, u: [.1, .6] }), P('cpu', { x: 765, y: 735, s: .55, u: [.5, 1] }), E(1, 'Intel: PTT', 310, 345), E(2, 'AMD: fTPM', 765, 965)] },
     { en: 'Antes de', m: ['copia de', 'la clave'], capas: [PI([['Copia de seguridad', 'externo'], ['La clave de BitLocker', 'clave']])] },
     { en: 'Con prisas', capas: [LC()] },
