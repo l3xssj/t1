@@ -18,7 +18,9 @@ export const VIDEOS = [
     { capas: [LT(), D('espera', {}, { y: 1200, s: .92 })] },
     { en: 'Cuando vaya', m: ['Administrador', 'CPU', 'memoria', 'disco'], capas: [U('procesos', {}, { foco: [[1, 'header', 1.06], [2, '.c-cpu', 1.6], [3, '.c-mem', 1.6], [4, '.c-dis', 1.6]] })] },
     { en: '¿El disco', m: ['cien'], capas: [D('columnas', { v: [18, 44, 100], on: 2 }, { s: .98 })] },
+    { en: 'Suele ser', m: ['disco duro'], capas: [P('hdd', { y: 700, u: [.05, .6] }), E(1, 'Disco duro', 540, 360, null)] },
     { en: '¿La memoria', m: ['ochenta y cinco'], capas: [D('columnas', { v: [22, 91, 35], on: 1 }, { s: .98 })] },
+    { en: 'Tienes demasiadas', m: ['Tienes', 'demasiadas', 'cosas', 'abiertas'], capas: [D('abiertas', {}, { s: .98 })] },
     { en: '¿La CPU', m: ['disparada'], capas: [D('columnas', { v: [96, 51, 12], on: 0 }, { s: .98 })] },
     { en: 'Pulsa', m: ['su columna', 'qué programa'], capas: [U('procesos', { cpu: 1 }, { foco: [[1, '.c-cpu', 1.6], [2, '.f0', 1.12]], cursor: [[1, '.c-cpu']] })] },
     { en: '¿Las tres', capas: [D('columnas', { v: [12, 38, 6], on: -1, calma: 1 }, { s: .98 })] },
@@ -66,6 +68,7 @@ export const VIDEOS = [
   { id: 'PCA-008', planos: [
     { capas: [LT(), D('hercios', { a: 60, b: 144 }, { y: 1200, s: .92 })] },
     { en: 'A sesenta, la', m: ['sesenta veces', 'más del'], capas: [D('hercios', { a: 60, b: 144, n: 1 })] },
+    { en: 'Y Windows no', m: ['no siempre'], capas: [D('mon60', {}, { s: .94 })] },
     { en: 'Clic derecho', m: ['derecho', 'Configuración'], capas: [U('escritorio', {}, { foco: [[2, '.m-pan', 1.12]], cursor: [[1, '.punto'], [2, '.m-pan']] })] },
     { en: 'y baja hasta', m: ['baja', 'Pantalla avanzada'], capas: [U('ajustes', F('Sistema, Pantalla', [['Resolución', '1920 × 1080'], ['Varias pantallas', ''], ['Pantalla avanzada', '', 'avz'], ['Gráficos', '']]), { foco: [[2, '.avz', 1.08]], cursor: [[2, '.avz']] })] },
     { en: 'En frecuencia', m: ['frecuencia', 'la más'], capas: [U('ajustes', F('Pantalla avanzada', [['Pantalla 1', 'Conectada'], ['Elige una frecuencia de actualización', '60 Hz', 'hz']], { menu: ['60 Hz', '120 Hz', '144 Hz'] }), { foco: [[1, '.hz', 1.08], [2, '.op2', 1.4]], cursor: [[1, '.hz', .92], [2, '.op2']] })] },
@@ -191,7 +194,7 @@ export const VIDEOS = [
   ] },
   { id: 'PCA-022', planos: [
     { capas: [LT(), D('tiempos', { pico: 3 }, { y: 1200, s: .98 })] },
-    { en: 'El contador', m: ['mucho más', 'un parón'], capas: [D('tiempos', { pico: 1, n: 1 })] },
+    { en: 'El contador', m: ['media', 'una sola', 'mucho más', 'un parón'], capas: [D('tiempos', { pico: 1, n: 1 })] },
     { en: 'el juego preparando', m: ['el juego', 'VRAM', 'programas', 'demasiado'], capas: [CA([['El juego preparando sombreadores', 'cubos'], ['La VRAM llena', 'vram'], ['Programas de fondo', 'ventanas'], ['Demasiado calor', 'calor']])] },
     { en: 'Prueba en', m: ['déjalo', 'cierra', 'baja texturas', 'limita'], capas: [PI([['Déjalo terminar de cargar', 'espera'], ['Cierra lo de fondo', 'ventanas'], ['Baja texturas', 'textura'], ['Limita los FPS', 'limite']])] },
     { en: 'Mejor noventa', m: ['noventa'], capas: [D('tiempos', { pico: 0 })] },
