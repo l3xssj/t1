@@ -7,7 +7,7 @@ const intro = TE(['Intro'], { k0: 1, y: 850, w: 400 }), buscar = (q, r = q) => [
 const F = (ruta, filas, o = {}) => ({ ruta, filas, ...o });
 export const VIDEOS = [
   { id: 'PCA-001', planos: [
-    { capas: [LT(), P('torre', { y: abajo, u: [0, .7] })] },
+    { capas: [LT(), P('torre', { y: abajo + 45, s: .9, u: [0, .7] })] },
     { en: 'Pulsa', m: ['Control', 'Mayúsculas', 'Escape'], capas: [TE(['Ctrl', 'Mayús', 'Esc'])] },
     { en: 'Entra', m: ['Rendimiento', 'la columna', 'SSD', 'HDD', 'clic', 'modelo exacto'], capas: [U('tareas', { sel: 'disco0', graf: 'disco' }, { foco: [[1, '.pest'], [2, '.iz', 1.12], [3, '.n-disco0'], [4, '.n-disco1'], [5, '.n-disco0'], [6, '.modelo', 1.55]], cursor: [[1, '.pest'], [5, '.n-disco0']] })] },
     { en: 'Búscalo', capas: [U('web', { url: 'La web del fabricante', t: 'Productos', q: 'EXCERIA G2' }, { giro: -8 })] },
@@ -24,7 +24,7 @@ export const VIDEOS = [
     { en: '¿La CPU', m: ['disparada'], capas: [D('columnas', { v: [96, 51, 12], on: 0 }, { s: .98 })] },
     { en: 'Pulsa', m: ['su columna', 'qué programa'], capas: [U('procesos', { cpu: 1 }, { foco: [[1, '.c-cpu', 1.6], [2, '.f0', 1.12]], cursor: [[1, '.c-cpu']] })] },
     { en: '¿Las tres', capas: [D('columnas', { v: [12, 38, 6], on: -1, calma: 1 }, { s: .98 })] },
-    { en: 'Entonces', capas: [LT(), P('torre', { y: abajo, u: [.55, 1] })] },
+    { en: 'Entonces', capas: [LT(), P('torre', { y: abajo + 45, s: .9, u: [.55, 1] })] },
   ] },
   { id: 'PCA-003', planos: [
     { capas: [LT(), P('m2', { y: abajo })] },
@@ -53,7 +53,7 @@ export const VIDEOS = [
     { capas: [LT(), D('arranque', {}, { y: 1200, s: .95 })] },
     { en: 'Abre el', m: ['Aplicaciones de inicio', 'Todo lo', 'impacto', 'alto', '¿La tienda', '¿La música', 'Clic derecho', 'Deshabilitar'], capas: [U('inicio', { menu: 7 }, { foco: [[1, '.pest'], [2, '.t', 1.0], [3, '.c-imp', 1.5], [4, '.alto', 1.5], [5, '.f0', 1.1], [6, '.f1', 1.1], [8, '.m-des', 1.4]], cursor: [[1, '.pest'], [7, '.f1', .4], [8, '.m-des']] })] },
     { en: 'Eso sí', m: ['el antivirus', 'el sonido', 'lo de la'], capas: [PI([['El antivirus', 'escudo'], ['El sonido', 'altavoz'], ['Lo de la marca de tu portátil', 'portatil']])] },
-    { en: 'Reinicia', capas: [LT(), P('torre', { y: abajo, u: [.5, 1] })] },
+    { en: 'Reinicia', capas: [LT(), P('torre', { y: abajo + 45, s: .9, u: [.5, 1] })] },
   ] },
   { id: 'PCA-007', planos: [
     { capas: [LT({ alto: 560 }), D('veto', {}, { y: 1210, s: .98 })] },
@@ -179,7 +179,7 @@ export const VIDEOS = [
     { en: 'Y el resto', m: ['de tu placa'], capas: [P('placa', { y: 700, u: [.2, .5] }), E(1, 'De tu placa', 540, 320, null)] },
     { en: '¿Algo falla', capas: [LC()] },
     { en: 'En el Administrador', m: ['revertir'], capas: [U('revertir', {}, { foco: [[1, '.rev', 1.4]], cursor: [[1, '.rev']] })] },
-    { en: 'Y si todo', capas: [LT(), P('torre', { y: abajo, u: [.4, 1] })] },
+    { en: 'Y si todo', capas: [LT(), P('torre', { y: abajo + 45, s: .9, u: [.4, 1] })] },
   ] },
   { id: 'PCA-021', planos: [
     { capas: [LT(), D('tiempos', { pico: 1 }, { y: 1200, s: .98 })] },
@@ -198,7 +198,7 @@ export const VIDEOS = [
     { en: 'el juego preparando', m: ['el juego', 'VRAM', 'programas', 'demasiado'], capas: [CA([['El juego preparando sombreadores', 'cubos'], ['La VRAM llena', 'vram'], ['Programas de fondo', 'ventanas'], ['Demasiado calor', 'calor']])] },
     { en: 'Prueba en', m: ['déjalo', 'cierra', 'baja texturas', 'limita'], capas: [PI([['Déjalo terminar de cargar', 'espera'], ['Cierra lo de fondo', 'ventanas'], ['Baja texturas', 'textura'], ['Limita los FPS', 'limite']])] },
     { en: 'Mejor noventa', m: ['noventa'], capas: [D('tiempos', { pico: 0 })] },
-    { en: 'Si juegas', capas: [LT(), P('torre', { y: abajo, u: [0, .6] })] },
+    { en: 'Si juegas', capas: [LT(), P('torre', { y: abajo + 45, s: .9, u: [0, .6] })] },
   ] },
   { id: 'PCA-023', planos: [
     { capas: [LT(), D('rejilla', {}, { y: 1200, s: .98 })] },
@@ -225,7 +225,7 @@ export const VIDEOS = [
     { en: '¿Es otro', m: ['Reinicia', 'desconecta', 'solucionador'], capas: [PI([['Reinicia', 'reinicia'], ['Desconecta los USB que no uses', 'usb'], ['Solucionador de problemas', 'llave']])] },
     { en: 'Y busca', m: ['Microsoft'], capas: [U('web', { url: 'support.microsoft.com', t: 'Soporte de Microsoft', q: '0x80070070', d: .9 }, { foco: [[1, '.url', 1.05]] })] },
     { en: 'Hay páginas', m: ['un reparador'], capas: [D('pagar', { t: 'Reparador 0x80070070' })] },
-    { en: 'Casi siempre', capas: [LT(), P('torre', { y: abajo, u: [.3, 1] })] },
+    { en: 'Casi siempre', capas: [LT(), P('torre', { y: abajo + 45, s: .9, u: [.3, 1] })] },
   ] },
   { id: 'PCA-026', planos: [
     { capas: [LT(), P('modulos', { y: abajo })] },
@@ -246,12 +246,12 @@ export const VIDEOS = [
     { en: 'Empieza', capas: [LT(), D('album', {}, { y: 1200, s: .92 })] },
   ] },
   { id: 'PCA-028', planos: [
-    { capas: [LT(), P('torre', { y: abajo, u: [0, .6] })] },
-    { en: 'Pide que', m: ['encendido', 'un rato', 'probarlo'], capas: [P('torre', { x: 540, y: 690, s: .84, u: [.5, 1] }), E(1, 'Encendido', 250, 300, null), E(2, 'Un rato en marcha', 750, 410, null), E(3, 'Pruébalo tú', 540, 1010, null, { c: 'oro' })] },
+    { capas: [LT(), P('torre', { y: abajo + 45, s: .9, u: [0, .6] })] },
+    { en: 'Pide que', m: ['encendido', 'un rato', 'probarlo'], capas: [P('torre', { x: 540, y: 690, s: .8, u: [.5, 1] }), E(1, 'Encendido', 540, 290, null, { va: 2 }), E(2, 'Un rato en marcha', 540, 290, null, { va: 3 }), E(3, 'Pruébalo tú', 540, 290, null, { c: 'oro' })] },
     { en: 'Abre el', m: ['procesador', 'memoria', 'gráfica'], capas: [U('tareas', { sel: 'cpu', graf: 'cpu' }, { foco: [[1, '.n-cpu'], [2, '.n-memoria'], [3, '.n-gpu']] })] },
     { en: 'Ponle un', m: ['diez minutos', 'cortes'], capas: [D('termo')] },
     { en: 'Y que el', m: ['quite su', 'restablecido'], capas: [PI([['Quite su cuenta de Microsoft', 'quitacuenta'], ['Te lo dé restablecido', 'restablece']])] },
-    { en: '¿No te', capas: [LT(), P('torre', { y: abajo, u: [1, .4] })] },
+    { en: '¿No te', capas: [LT(), P('torre', { y: abajo + 45, s: .9, u: [1, .4] })] },
   ] },
   { id: 'PCA-029', planos: [
     { capas: [LT(), P('placa', { y: abajo })] },
@@ -259,10 +259,10 @@ export const VIDEOS = [
     { en: 'En Mejorar', m: ['por orden', 'delante'], capas: [M('mejorar', [[0, 0], [2, .4, 1.4]])] },
     { en: '¿Y si', m: ['es compatible'], capas: [M('compatible', [[0, 0], [1, .5, 1.2]])] },
     { en: 'No vende', capas: [LC({ alto: 600 })] },
-    { en: 'Es gratis', capas: [LT(), P('torre', { y: abajo, u: [.2, .9] })] },
+    { en: 'Es gratis', capas: [LT(), P('torre', { y: abajo + 45, s: .9, u: [.2, .9] })] },
   ] },
   { id: 'PCA-030', planos: [
-    { capas: [LT({ alto: 560 }), P('torre', { y: abajo + 30, u: [0, .7] })] },
+    { capas: [LT({ alto: 560 }), P('torre', { y: abajo + 70, s: .88, u: [0, .7] })] },
     { en: 'Se llama', m: ['a trazos'], capas: [M('mipc', [[0, 0], [1, .42, 1.2]])] },
     { en: '¿Va lento', m: ['ordena', 'cada una'], capas: [M('diagnostico', [[0, 0], [1, .3, 1.2], [2, .6, 1.4]])] },
     { en: 'Tiene catorce', m: ['catorce'], capas: [M('guias', [[0, 0], [1, .45, 2.6]])] },
