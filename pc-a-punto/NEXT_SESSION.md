@@ -6,8 +6,6 @@ Abre este repositorio y copia la frase que toque:
 
 > Lee `pc-a-punto/NEXT_SESSION.md` y sigue con la primera tarea pendiente de `pc-a-punto/TASKS.md`.
 
-> Ya he activado GitHub Pages en patilla-uno. Comprueba que la web funciona.
-
 > Estos son los datos de mis vídeos: ___. ¿Qué cambiamos? Prepara el lote de febrero.
 
 > Aquí tienes el audio de PCA-001 con otra voz. Ponlo en el vídeo.
@@ -19,7 +17,7 @@ Abre este repositorio y copia la frase que toque:
 | Parte | Estado |
 |---|---|
 | Aplicación gratis y completa | Hecha y probada |
-| Web | Subida a `l3xssj/patilla-uno`. Falta activar GitHub Pages |
+| Web | Publicada en https://l3xssj.github.io/patilla-uno/ |
 | Venta | Preparada y apagada |
 | 30 vídeos | Hechos y revisados. Falta cambiar la voz, con los audios que pase Lex |
 | Documentos | Hechos |

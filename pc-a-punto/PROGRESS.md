@@ -6,7 +6,7 @@
 |---|---|
 | 1. Investigación | Hecha, con fuentes y fechas |
 | 2. Primera versión de la aplicación | Hecha y probada |
-| 3. Página de venta | Hecha y subida. Falta activar GitHub Pages |
+| 3. Página de venta | Publicada, con la venta apagada |
 | 4. Sistema comercial | Preparado, con la venta apagada |
 | 5. Sistema de vídeo | Hecho |
 | 6. Primeros 30 vídeos | Hechos, pero la voz se va a cambiar |
@@ -25,6 +25,7 @@
 | Web: páginas, enlaces y ancho de móvil pequeño | 37 páginas sin errores, 646 enlaces internos correctos |
 | Revisión técnica de los 30 MP4 terminados | 30 de 30 ([detalle](marketing/short-form/reports/2027-01-revision-tecnica.md)) |
 | Fotogramas de los 30 MP4 terminados | Vistos uno por vídeo y todas las portadas con el nombre nuevo; antes, uno de cada escena |
+| Web publicada (30/12) | Los 58 archivos son idénticos a los probados. Portada, aplicación, guardado, guías y uso sin conexión funcionan en móvil y ordenador (Chromium). Sin errores ni llamadas a otras webs |
 | Nombre anterior | No queda en la aplicación, la web, los textos ni los vídeos |
 | Ortografía en español de guiones, rótulos y documentos | Sin faltas |
 
@@ -41,4 +42,4 @@ Está en [BLOCKERS.md](BLOCKERS.md#sin-comprobar). Lo principal: si alguien paga
 
 ## Lo que no ha pasado
 
-La web está subida, pero aún no abre. No se ha publicado ningún vídeo, no hay visitas, no hay seguidores y no hay ventas. No se ha gastado dinero ni se ha abierto ninguna cuenta.
+No se ha publicado ningún vídeo, no hay datos de visitas, no hay seguidores y no hay ventas. No se ha gastado dinero ni se ha abierto ninguna cuenta.

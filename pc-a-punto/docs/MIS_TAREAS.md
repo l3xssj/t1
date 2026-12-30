@@ -37,15 +37,9 @@ Los pasos y los límites de cada red están en [EDITORIAL_CALENDAR.md](EDITORIAL
 - En Instagram, activa la **etiqueta de IA** en cada vídeo. La voz es sintética y, sin la etiqueta, Instagram deja de recomendarlos.
 - No publiques el 29 ni el 30 hasta que la web esté en marcha.
 
-## 6. Activa la web (1 minuto)
+## 6. Pon el enlace en los perfiles (2 minutos)
 
-Los archivos ya están subidos. Falta encender GitHub Pages:
-
-1. Entra en [Settings → Pages](https://github.com/l3xssj/patilla-uno/settings/pages).
-2. En *Source*, deja **Deploy from a branch**.
-3. En *Branch*, elige **main** y **/ (root)**. Pulsa **Save**.
-4. Espera un par de minutos y abre [la web](https://l3xssj.github.io/patilla-uno/).
-5. Pon esa dirección como enlace del perfil en TikTok, Instagram y YouTube.
+La web ya está publicada. Pon `https://l3xssj.github.io/patilla-uno/` como enlace del perfil en TikTok, Instagram y YouTube.
 
 ## 7. Abre la tienda (30 minutos, después del gestor)
 
