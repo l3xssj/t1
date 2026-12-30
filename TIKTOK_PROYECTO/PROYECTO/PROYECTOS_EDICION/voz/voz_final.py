@@ -1,20 +1,20 @@
 """Prepara la voz: quita silencios que sobran (sin acelerar), iguala el timbre y el volumen entre vídeos y recalcula los tiempos.
-Uso: voz_final.py k n   -> salida/PCA-xxx.wav (48 kHz) + salida/PCA-xxx.json"""
+Uso: voz_final.py -1 1 (calcula el timbre medio) y después voz_final.py k n [ID…]   -> salida/PCA-xxx.wav (48 kHz) + salida/PCA-xxx.json"""
 import sys, json, re, subprocess, glob, os, numpy as np
 from scipy.signal import firwin2, fftconvolve, welch
 from scipy.io import wavfile
-A = os.path.dirname(os.path.abspath(__file__)) + '/'; S = A + '../../../ORIGINALES/AUDIOS/'; O = A + '../../RECURSOS/voz/'; os.makedirs(O, exist_ok=True); SR = 48000; k, n = int(sys.argv[1]), int(sys.argv[2])
+A = os.path.dirname(os.path.abspath(__file__)) + '/'; S = os.environ.get('AUDIOS', A + '../../../ORIGINALES/AUDIOS_VOZ_1') + '/'; O = os.environ.get('VOZ', A + '../../RECURSOS/voz') + '/'; audio = lambda i: next(S + i + e for e in ('.wav', '.flac', '.mp3') if os.path.exists(S + i + e)); os.makedirs(O, exist_ok=True); SR = 48000; k, n = int(sys.argv[1]), int(sys.argv[2])
 def lee(f): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', str(SR), '-af', 'aresample=resampler=soxr', '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).astype(float)
-IDS = sorted(json.load(open(A + 'guion.json')))
+IDS = sys.argv[3:] or sorted(json.load(open(A + 'guion.json')))
 BAN = np.geomspace(90, 12000, 30)
 def espectro(x): # nivel medio por tercios de octava, solo donde hay voz
     e = np.sqrt(np.convolve(x ** 2, np.ones(2400) / 2400, 'same')); w, p = welch(x[e > .02], SR, nperseg=4096); q = np.array([10 * np.log10(p[(w > b / 1.16) & (w < b * 1.16)].mean() + 1e-14) for b in BAN]); return q - q[(BAN > 200) & (BAN < 4000)].mean()
 if not os.path.exists(O + 'media.npy') and k == -1: # curva media de los 30
-    M = np.array([espectro(lee(S + i + '.mp3')) for i in IDS]); np.save(O + 'media.npy', np.median(M, 0)); np.save(O + 'todas.npy', M); print('curva media lista', np.round(np.abs(M - np.median(M, 0)).mean(1), 1)); sys.exit()
+    M = np.array([espectro(lee(audio(i))) for i in IDS]); np.save(O + 'media.npy', np.median(M, 0)); np.save(O + 'todas.npy', M); print('curva media lista', np.round(np.abs(M - np.median(M, 0)).mean(1), 1)); sys.exit()
 MED = np.load(O + 'media.npy')
 TOPE = {'escena': .42, 'frase': .36, 'coma': .27, 'nada': .2}
 for i in IDS[k::n]:
-    x = lee(S + i + '.mp3'); P = json.load(open(S + i + '.tiempos.json'))['pal']; e = 20 * np.log10(np.sqrt(np.convolve(x ** 2, np.ones(480) / 480, 'same')) + 1e-9)
+    x = lee(audio(i)); P = json.load(open(S + i + '.tiempos.json'))['pal']; e = 20 * np.log10(np.sqrt(np.convolve(x ** 2, np.ones(480) / 480, 'same')) + 1e-9)
     voz = np.percentile(e, 80); mudo = e < voz - 34 # silencio de verdad: 34 dB por debajo de la voz
     cortes = [] # (desde, hasta) en muestras que se quitan
     ini0 = P[0]['ini']; a = max(0, int((ini0 - .12) * SR)); z = np.flatnonzero(~mudo)[0]; a = max(0, min(a, z - int(.03 * SR))); cortes.append((0, a))

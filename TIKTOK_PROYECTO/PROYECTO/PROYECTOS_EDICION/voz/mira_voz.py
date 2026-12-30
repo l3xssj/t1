@@ -1,8 +1,8 @@
 import json,glob,subprocess,numpy as np
 from scipy.signal import welch
-import os; S=os.path.dirname(os.path.abspath(__file__))+'/../../../ORIGINALES/AUDIOS/'; gap={'coma':[],'frase':[],'escena':[],'nada':[]}
-for f in sorted(glob.glob(S+'PCA-*.mp3')):
-    i=f[-11:-4]; x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True).stdout,np.float32); P=json.load(open(S+i+'.tiempos.json'))['pal']
+import os; S=os.environ.get('AUDIOS', os.path.dirname(os.path.abspath(__file__)) + '/../../../ORIGINALES/AUDIOS_VOZ_1') + '/'; gap={'coma':[],'frase':[],'escena':[],'nada':[]}
+for f in sorted(glob.glob(S+'PCA-*.wav')+glob.glob(S+'PCA-*.flac')+glob.glob(S+'PCA-*.mp3')):
+    i=os.path.basename(f)[:7]; x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True).stdout,np.float32); P=json.load(open(S+i+'.tiempos.json'))['pal']
     F=[]
     for t in np.arange(.2,len(x)/16000-.1,.05):
         s=x[int(t*16000):int(t*16000)+800]; 

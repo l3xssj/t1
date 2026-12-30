@@ -1,11 +1,12 @@
 """Alineación forzada: a qué milésima empieza cada palabra del guion en el audio nuevo. Uso: alinea.py k n"""
 import sys,json,re,subprocess,unicodedata,torch,torchaudio,numpy as np
 from transformers import Wav2Vec2ForCTC,Wav2Vec2Processor
-torch.set_num_threads(2); import os; S=os.path.dirname(os.path.abspath(__file__))+'/../../../ORIGINALES/AUDIOS/'; k,n=int(sys.argv[1]),int(sys.argv[2])
+torch.set_num_threads(2); import os; S=os.environ.get('AUDIOS', os.path.dirname(os.path.abspath(__file__)) + '/../../../ORIGINALES/AUDIOS_VOZ_1') + '/'; audio=lambda i: next(S+i+e for e in ('.wav','.flac','.mp3') if os.path.exists(S+i+e)); k,n=int(sys.argv[1]),int(sys.argv[2])
 M='jonatasgrosman/wav2vec2-large-xlsr-53-spanish'; P=Wav2Vec2Processor.from_pretrained(M); W=Wav2Vec2ForCTC.from_pretrained(M).eval(); voc=P.tokenizer.get_vocab(); bl=P.tokenizer.pad_token_id
 G=json.load(open('guion.json'))
-for i in sorted(G)[k::n]:
-    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',S+i+'.mp3','-ac','1','-ar','16000','-f','f32le','-'],capture_output=True).stdout,np.float32); 
+nuevo=lambda i: any(os.path.exists(S+i+e) and not (os.path.exists(S+i+'.tiempos.json') and os.path.getmtime(S+i+'.tiempos.json')>os.path.getmtime(S+i+e)) for e in ('.wav','.flac','.mp3'))
+for i in [i for i in sorted(G) if nuevo(i)][k::n]:
+    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',audio(i),'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True).stdout,np.float32); 
     with torch.inference_mode(): em=torch.log_softmax(W(P(x,sampling_rate=16000,return_tensors='pt').input_values).logits,-1)
     toks,wi=[],[]; pal=G[i]['pal']
     for j,p in enumerate(pal):
