@@ -27,7 +27,7 @@ Orden recomendado, frase de apertura (la primera del audio, sin cambiarla), dura
 - **Audio original:** `PCA-002.mp3`
 - **Fecha propuesta:** martes 12/01/2027
 - **Frase de apertura:** Tu PC puede ir lento por algo mucho más sencillo de lo que crees.
-- **Qué se ha hecho:** Las tres columnas (CPU, memoria y disco) son el hilo: sube en rojo la que se nombra y se ve en la ventana real dónde está. Termina con las tres en verde y la torre.
+- **Qué se ha hecho:** Las tres columnas (CPU, memoria y disco) son el hilo: sube en rojo la que se nombra y se ve dónde está en el Administrador de tareas. Termina con las tres en verde y la torre.
 
 ## 04. ¿144 Hz? Igual vas a 60
 
