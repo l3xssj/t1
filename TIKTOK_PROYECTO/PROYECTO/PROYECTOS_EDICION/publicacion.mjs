@@ -35,7 +35,7 @@ export const PUB = {
 // Qué se ha hecho con cada vídeo, en dos frases.
 export const NOTAS = {
   'PCA-001': 'La torre en 3D abre el vídeo. Las tres teclas se pulsan justo cuando se nombran y la pantalla del Administrador de tareas se acerca al dato del que se habla. Cierra con un M.2 entrando en su ranura.',
-  'PCA-002': 'Las tres columnas (CPU, memoria y disco) son el hilo: sube en rojo la que se nombra y se ve en la ventana real dónde está. Termina con las tres en verde y la torre.',
+  'PCA-002': 'Las tres columnas (CPU, memoria y disco) son el hilo: sube en rojo la que se nombra y se ve dónde está en el Administrador de tareas. Termina con las tres en verde y la torre.',
   'PCA-003': 'Cada una de las tres comprobaciones tiene su escena: la ranura libre u ocupada en 3D, los dos tipos de disco y un esquema de los puertos SATA que se apagan.',
   'PCA-004': 'Primero la forma (el M.2 atornillándose), luego el idioma (los dos discos juntos) y después la velocidad, con unas barras que crecen a escala real.',
   'PCA-005': 'Los tres programas aparecen al nombrarlos, la ventana de Memoria se acerca al dato y un medidor marca las zonas de 80 % y 85 %. El precio sube en pantalla cuando se avisa.',

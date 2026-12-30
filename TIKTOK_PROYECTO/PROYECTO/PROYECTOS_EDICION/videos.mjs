@@ -127,8 +127,8 @@ export const VIDEOS = [
   { id: 'PCA-015', planos: [
     { capas: [LT(), D('ficha', {}, { y: 1220, s: .92 })] },
     { en: 'Abre Inicio', m: ['dxdiag', 'Intro'], capas: buscar('dxdiag') },
-    { en: 'Espera a', m: ['la barra', 'el procesador', 'la memoria', 'la placa'], capas: [U('dxdiag', { barra: 1 }, { foco: [[1, '.prog', 1.1], [2, '.cpu', 1.1], [3, '.mem', 1.1], [4, '.pla', 1.1]] })] },
-    { en: 'Y en Pantalla', m: ['tarjeta gráfica', 'Guardar toda'], capas: [U('dxdiag', { pan: 1 }, { foco: [[1, '.gpu', 1.1], [2, '.gua', 1.3]], cursor: [[2, '.gua']] })] },
+    { en: 'Espera a', m: ['la barra', 'Sistema', 'el procesador', 'la memoria', 'la placa'], capas: [U('dxdiag', { barra: 1 }, { foco: [[1, '.prog', 1.1], [2, '.tabs .s', 1.25], [3, '.cpu', 1.1], [4, '.mem', 1.1], [5, '.pla', 1.1]] })] },
+    { en: 'Y en Pantalla', m: ['Pantalla', 'tarjeta gráfica', 'Guardar toda'], capas: [U('dxdiag', { pan: 1 }, { foco: [[1, '.tabs .s', 1.25], [2, '.gpu', 1.1], [3, '.gua', 1.3]], cursor: [[3, '.gua']] })] },
     { en: 'y te crea', capas: [D('ficha', {}, { s: .95 })] },
     { en: 'Antes de', m: ['borra el', 'Lo demás'], capas: [D('fichab', {}, { s: .98 })] },
   ] },
