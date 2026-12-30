@@ -1,0 +1,6 @@
+¿Monitor de 144 hercios? Puede que lleve meses a sesenta.
+A sesenta, la imagen cambia sesenta veces por segundo. A ciento cuarenta y cuatro, más del doble. Y Windows no siempre lo pone solo.
+Clic derecho en el escritorio, Configuración de pantalla, y baja hasta Pantalla avanzada.
+En frecuencia de actualización, elige la más alta.
+¿No aparece? Mira que el cable vaya a la tarjeta gráfica, y prueba con DisplayPort.
+Mueve el ratón. Se nota a la primera.

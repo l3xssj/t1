@@ -1,0 +1,6 @@
+DDR4 y DDR5 no se pueden mezclar. Ni aunque quieras.
+Fíjate en la muesca. Está en un sitio distinto, así que la otra no entra.
+Quien decide es tu placa base: casi todas admiten un solo tipo.
+¿Cuál tienes? En el Administrador de tareas, Memoria, mira la velocidad.
+Hasta 3600 suele ser DDR4. De 4800 para arriba, DDR5.
+Y si vas a ampliar, lo más seguro es un módulo igual al que ya tienes.

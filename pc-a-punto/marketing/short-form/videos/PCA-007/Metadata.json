@@ -1,0 +1,38 @@
+{
+  "id": "PCA-007",
+  "titulo": "¿Windows 11 dice que tu PC no vale? Mira el TPM",
+  "categoria": "Windows",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-01-16",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 27.86,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 4359238,
+  "sha256": "50f375c0fb09062f1a9ac7393e97fdfe1a57388b5a860b368fcdc61adc227b04",
+  "etiquetas": [
+    "#Windows11",
+    "#TPM",
+    "#BIOS",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "guias/tpm.html",
+  "fuentes": [
+    "ms-tpm",
+    "ms-w11",
+    "msi-tpm"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

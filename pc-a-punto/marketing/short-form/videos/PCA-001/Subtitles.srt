@@ -1,0 +1,59 @@
+1
+00:00:00,112 --> 00:00:02,267
+¿Sabes qué SSD tiene tu ordenador?
+
+2
+00:00:02,267 --> 00:00:03,102
+Se mira en quince
+
+3
+00:00:03,102 --> 00:00:04,639
+segundos y sin abrirlo.
+
+4
+00:00:04,639 --> 00:00:05,766
+Pulsa a la vez Control,
+
+5
+00:00:05,766 --> 00:00:07,304
+Mayúsculas y Escape.
+
+6
+00:00:07,304 --> 00:00:08,303
+Entra en Rendimiento
+
+7
+00:00:08,303 --> 00:00:09,995
+y mira la columna de la izquierda.
+
+8
+00:00:09,995 --> 00:00:12,950
+Debajo de cada disco pone SSD o HDD.
+
+9
+00:00:12,950 --> 00:00:14,413
+Haz clic en el disco y arriba
+
+10
+00:00:14,413 --> 00:00:16,524
+a la derecha sale el modelo exacto.
+
+11
+00:00:16,524 --> 00:00:17,894
+Búscalo en la web del fabricante
+
+12
+00:00:17,894 --> 00:00:20,281
+y sabrás si es SATA o NVMe.
+
+13
+00:00:20,281 --> 00:00:21,050
+Guárdalo.
+
+14
+00:00:21,050 --> 00:00:22,012
+Te hará falta el día
+
+15
+00:00:22,012 --> 00:00:23,464
+que quieras ampliar.

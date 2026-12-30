@@ -1,0 +1,67 @@
+1
+00:00:00,100 --> 00:00:01,006
+¿Windows 11 dice
+
+2
+00:00:01,006 --> 00:00:02,609
+que tu PC no es compatible?
+
+3
+00:00:02,609 --> 00:00:04,608
+Puede que solo falte activar una cosa.
+
+4
+00:00:04,608 --> 00:00:05,571
+Abre Inicio,
+
+5
+00:00:05,571 --> 00:00:08,817
+escribe tpm.msc y pulsa Intro.
+
+6
+00:00:08,817 --> 00:00:10,500
+Si pone que está listo para usarse,
+
+7
+00:00:10,500 --> 00:00:11,847
+mira abajo la versión:
+
+8
+00:00:11,847 --> 00:00:13,595
+tiene que ser 2.0.
+
+9
+00:00:13,595 --> 00:00:14,991
+¿Te dice que no lo encuentra?
+
+10
+00:00:14,991 --> 00:00:15,869
+Muchas veces está,
+
+11
+00:00:15,869 --> 00:00:17,387
+pero apagado en la BIOS.
+
+12
+00:00:17,387 --> 00:00:20,214
+En Intel se llama PTT y en AMD, fTPM.
+
+13
+00:00:20,214 --> 00:00:21,955
+Búscalo en la web de tu placa.
+
+14
+00:00:21,955 --> 00:00:23,245
+Antes de tocar la BIOS,
+
+15
+00:00:23,245 --> 00:00:24,371
+copia de seguridad
+
+16
+00:00:24,371 --> 00:00:25,947
+y la clave de BitLocker a mano.
+
+17
+00:00:25,947 --> 00:00:27,360
+Con prisas, no.

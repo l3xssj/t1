@@ -1,0 +1,37 @@
+{
+  "id": "PCA-011",
+  "titulo": "Por esto tu PC viejo tarda tanto en encender",
+  "categoria": "Educativo",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-01-20",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 27.18,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 4089408,
+  "sha256": "4b9f748548ac6ef052002a1961f5b2c512eeb6377e43a97e189b5dc91f0cfa5f",
+  "etiquetas": [
+    "#SSD",
+    "#HDD",
+    "#hardware",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "guias/diferencia-ssd-y-hdd.html",
+  "fuentes": [
+    "ms-rendimiento",
+    "kingston-m2"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

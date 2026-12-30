@@ -1,0 +1,6 @@
+M.2 no significa rápido. Y por esta confusión se devuelven muchos discos.
+M.2 es la forma: una tarjeta alargada que se atornilla a la placa.
+SATA y NVMe son los idiomas que habla. Por fuera, casi iguales.
+Un SATA llega a unos 550 megas por segundo. Uno NVMe sencillo pasa de los 2000.
+En el día a día se nota menos. Pero si tu ranura no habla ese idioma, no funciona, aunque entre.
+Así que mira primero el idioma, y después la velocidad.

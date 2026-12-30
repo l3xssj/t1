@@ -1,0 +1,37 @@
+{
+  "id": "PCA-002",
+  "titulo": "Tu PC va lento: mira estas tres columnas",
+  "categoria": "Solución de problemas",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-01-11",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 27.52,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 4550441,
+  "sha256": "088b128819fc417a6e707cded7c83d7ecdf8b2e521da5bb76bbe0d97d3b7717a",
+  "etiquetas": [
+    "#PClento",
+    "#Windows11",
+    "#trucosPC",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "problemas/pc-lento.html",
+  "fuentes": [
+    "ms-rendimiento",
+    "ms-inicio"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

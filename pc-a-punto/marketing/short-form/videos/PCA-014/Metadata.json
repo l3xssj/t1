@@ -1,0 +1,36 @@
+{
+  "id": "PCA-014",
+  "titulo": "Si una web te pide pegar esto, ciérrala",
+  "categoria": "Errores habituales",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-01-23",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 27.2,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 4316106,
+  "sha256": "4cf11bc62beac6b0cf9011f3be4d00851e225beea40ee1e454ddae3131fb4c33",
+  "etiquetas": [
+    "#ciberseguridad",
+    "#estafa",
+    "#Windows11",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "glosario.html#clickfix",
+  "fuentes": [
+    "ms-clickfix"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

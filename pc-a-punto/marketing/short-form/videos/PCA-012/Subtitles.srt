@@ -1,0 +1,59 @@
+1
+00:00:00,114 --> 00:00:03,082
+DDR4 y DDR5 no se pueden mezclar.
+
+2
+00:00:03,082 --> 00:00:04,436
+Ni aunque quieras.
+
+3
+00:00:04,436 --> 00:00:05,701
+Fíjate en la muesca.
+
+4
+00:00:05,701 --> 00:00:06,897
+Está en un sitio distinto,
+
+5
+00:00:06,897 --> 00:00:08,312
+así que la otra no entra.
+
+6
+00:00:08,312 --> 00:00:09,774
+Quien decide es tu placa base:
+
+7
+00:00:09,774 --> 00:00:11,800
+casi todas admiten un solo tipo.
+
+8
+00:00:11,800 --> 00:00:12,721
+¿Cuál tienes?
+
+9
+00:00:12,721 --> 00:00:14,253
+En el Administrador de tareas,
+
+10
+00:00:14,253 --> 00:00:16,047
+Memoria, mira la velocidad.
+
+11
+00:00:16,047 --> 00:00:19,007
+Hasta 3600 suele ser DDR4.
+
+12
+00:00:19,007 --> 00:00:22,173
+De 4800 para arriba, DDR5.
+
+13
+00:00:22,173 --> 00:00:23,102
+Y si vas a ampliar,
+
+14
+00:00:23,102 --> 00:00:24,147
+lo más seguro es un módulo
+
+15
+00:00:24,147 --> 00:00:25,645
+igual al que ya tienes.

@@ -1,0 +1,6 @@
+Tu PC puede ir lento por algo mucho más sencillo de lo que crees.
+Cuando vaya lento, abre el Administrador de tareas y mira tres columnas: CPU, memoria y disco.
+¿El disco pegado al cien? Suele ser un disco duro que no da abasto.
+¿La memoria por encima del ochenta y cinco? Tienes demasiadas cosas abiertas.
+¿La CPU disparada? Pulsa en su columna y verás qué programa la gasta.
+¿Las tres tranquilas? Entonces el problema es otro. No compres nada todavía.

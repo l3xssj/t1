@@ -1,0 +1,6 @@
+¿Windows 11 dice que tu PC no es compatible? Puede que solo falte activar una cosa.
+Abre Inicio, escribe tpm.msc y pulsa Intro.
+Si pone que está listo para usarse, mira abajo la versión: tiene que ser 2.0.
+¿Te dice que no lo encuentra? Muchas veces está, pero apagado en la BIOS.
+En Intel se llama PTT y en AMD, fTPM. Búscalo en la web de tu placa.
+Antes de tocar la BIOS, copia de seguridad y la clave de BitLocker a mano. Con prisas, no.

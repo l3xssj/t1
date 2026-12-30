@@ -1,0 +1,71 @@
+1
+00:00:00,108 --> 00:00:02,109
+¿Has puesto un disco nuevo y no aparece?
+
+2
+00:00:02,109 --> 00:00:03,048
+Tranquilidad:
+
+3
+00:00:03,048 --> 00:00:05,190
+lo más probable es que no esté roto.
+
+4
+00:00:05,190 --> 00:00:06,072
+Un disco nuevo viene
+
+5
+00:00:06,072 --> 00:00:07,410
+vacío y sin preparar.
+
+6
+00:00:07,410 --> 00:00:09,632
+Por eso el Explorador no lo enseña.
+
+7
+00:00:09,632 --> 00:00:11,629
+Haz clic derecho en el botón Inicio
+
+8
+00:00:11,629 --> 00:00:13,868
+y entra en Administración de discos.
+
+9
+00:00:13,868 --> 00:00:15,677
+Busca el que pone No asignado.
+
+10
+00:00:15,677 --> 00:00:17,602
+Clic derecho, Nuevo volumen simple,
+
+11
+00:00:17,602 --> 00:00:19,052
+y siguiente hasta el final.
+
+12
+00:00:19,052 --> 00:00:20,085
+Ojo: comprueba
+
+13
+00:00:20,085 --> 00:00:21,578
+dos veces que es el nuevo.
+
+14
+00:00:21,578 --> 00:00:22,879
+Si ese disco ya tenía archivos,
+
+15
+00:00:22,879 --> 00:00:24,396
+para, porque esto los borra.
+
+16
+00:00:24,396 --> 00:00:25,575
+¿Tampoco sale ahí?
+
+17
+00:00:25,575 --> 00:00:26,469
+Entonces apaga,
+
+18
+00:00:26,469 --> 00:00:28,548
+desenchufa y revisa los cables.

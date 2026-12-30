@@ -1,0 +1,71 @@
+1
+00:00:00,100 --> 00:00:00,920
+No compres otro
+
+2
+00:00:00,920 --> 00:00:03,238
+disco sin comprobar estas tres cosas.
+
+3
+00:00:03,238 --> 00:00:04,430
+Primera: que tu placa
+
+4
+00:00:04,430 --> 00:00:06,550
+tenga una ranura M.2 libre.
+
+5
+00:00:06,550 --> 00:00:07,804
+Si ya hay un SSD puesto,
+
+6
+00:00:07,804 --> 00:00:09,255
+puede que no quepa otro.
+
+7
+00:00:09,255 --> 00:00:10,645
+Segunda: qué admite.
+
+8
+00:00:10,645 --> 00:00:12,131
+Unas aceptan NVMe,
+
+9
+00:00:12,131 --> 00:00:13,981
+otras SATA y otras las dos.
+
+10
+00:00:13,981 --> 00:00:15,558
+Tercera: la letra pequeña.
+
+11
+00:00:15,558 --> 00:00:16,684
+En muchas placas,
+
+12
+00:00:16,684 --> 00:00:17,694
+al usar una ranura
+
+13
+00:00:17,694 --> 00:00:20,647
+M.2 se apagan uno o dos puertos SATA.
+
+14
+00:00:20,647 --> 00:00:22,607
+Si tenías un disco ahí, desaparece.
+
+15
+00:00:22,607 --> 00:00:23,614
+No está roto.
+
+16
+00:00:23,614 --> 00:00:25,332
+La placa funciona así.
+
+17
+00:00:25,332 --> 00:00:26,544
+Cinco minutos de manual
+
+18
+00:00:26,544 --> 00:00:28,240
+te ahorran una devolución.

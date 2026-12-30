@@ -1,0 +1,67 @@
+1
+00:00:00,100 --> 00:00:01,137
+¿Tienes 16 gigas
+
+2
+00:00:01,137 --> 00:00:02,997
+de RAM y no sabes si necesitas más?
+
+3
+00:00:02,997 --> 00:00:04,741
+No preguntes: mídelo.
+
+4
+00:00:04,741 --> 00:00:06,157
+Abre lo que usas siempre:
+
+5
+00:00:06,157 --> 00:00:08,568
+el navegador, tu juego y el chat de voz.
+
+6
+00:00:08,568 --> 00:00:10,461
+En el Administrador de tareas entra
+
+7
+00:00:10,461 --> 00:00:12,924
+en Memoria y mira cuánta está en uso.
+
+8
+00:00:12,924 --> 00:00:15,439
+Por debajo del 80 %, te sobra.
+
+9
+00:00:15,439 --> 00:00:16,751
+Entre ochenta y ochenta
+
+10
+00:00:16,751 --> 00:00:18,060
+y cinco, vas bien.
+
+11
+00:00:18,060 --> 00:00:19,965
+Si se queda por encima, ahí sí.
+
+12
+00:00:19,965 --> 00:00:21,195
+Y ojo al precio:
+
+13
+00:00:21,195 --> 00:00:23,201
+la memoria se ha puesto muy cara.
+
+14
+00:00:23,201 --> 00:00:24,925
+No la compres por si acaso.
+
+15
+00:00:24,925 --> 00:00:25,947
+Si no la llenas,
+
+16
+00:00:25,947 --> 00:00:27,015
+tu PC no va a ir
+
+17
+00:00:27,015 --> 00:00:28,943
+más rápido por tener el doble.
