@@ -2,7 +2,7 @@
 import { createRequire } from 'node:module'; import { createServer } from 'node:http'; import { existsSync, mkdtempSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path';
 import assert from 'node:assert/strict';
 const { chromium } = createRequire(import.meta.url)('playwright');
-const raiz = new URL('..', import.meta.url).pathname, WEB = raiz + 'dist/web', PROD = 'file://' + raiz + 'dist/producto/PC-a-Punto.html', tmp = mkdtempSync(join(tmpdir(), 'pcap-'));
+const raiz = new URL('..', import.meta.url).pathname, WEB = raiz + 'dist/web', PROD = 'file://' + raiz + 'dist/producto/Patilla-Uno.html', tmp = mkdtempSync(join(tmpdir(), 'pcap-'));
 const tipos = { html: 'text/html', js: 'text/javascript', css: 'text/css', svg: 'image/svg+xml', woff2: 'font/woff2', png: 'image/png', webmanifest: 'application/manifest+json', xml: 'application/xml', txt: 'text/plain' };
 const srv = createServer((q, s) => { let p = WEB + decodeURIComponent(q.url.split('?')[0]); if (existsSync(p) && statSync(p).isDirectory()) p = join(p, 'index.html'); if (!existsSync(p)) { s.writeHead(404); return s.end(); } s.writeHead(200, { 'content-type': tipos[p.split('.').pop()] ?? 'application/octet-stream' }); s.end(readFileSync(p)); }).listen(0);
 const APP = `http://localhost:${srv.address().port}/app/`; const nav = await chromium.launch(); const errores = [], hecho = [];

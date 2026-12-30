@@ -1,15 +1,15 @@
-# PC a Punto: empieza aquí
+# Patilla Uno: empieza aquí
 
 Una aplicación que te dice **qué lleva tu PC, qué le pasa y qué te conviene hacer**, con palabras normales. Gratis para la duda de hoy; 14,90 € la versión completa.
 
-**Estado a 30 de diciembre de 2026:** la aplicación, la web y los 30 vídeos están hechos y probados. **Nada está publicado ni a la venta.** «PC a Punto» es un nombre provisional.
+**Estado a 30 de diciembre de 2026:** la aplicación, la web y los 30 vídeos están hechos y probados. **Nada está publicado ni a la venta.** Antes se llamaba «PC a Punto»; la carpeta conserva ese nombre.
 
 | Quiero… | Abre |
 |---|---|
 | **Saber qué tengo que hacer yo** | [docs/MIS_TAREAS.md](docs/MIS_TAREAS.md) |
 | Ver un vídeo | [marketing/short-form/videos/PCA-001/Final.mp4](marketing/short-form/videos/PCA-001/Final.mp4) |
 | Ver el calendario | [marketing/short-form/calendar/2027-01-lanzamiento.md](marketing/short-form/calendar/2027-01-lanzamiento.md) |
-| Usar la aplicación completa | [entrega/PC-a-Punto.zip](entrega/PC-a-Punto.zip): descarga, extrae y doble clic en el archivo `.html` |
+| Usar la aplicación completa | [entrega/Patilla-Uno.zip](entrega/Patilla-Uno.zip): descarga, extrae y doble clic en el archivo `.html` |
 | Hacer cuentas | [herramientas/planificador-economico.html](herramientas/planificador-economico.html): descarga y doble clic |
 | Seguir con Claude Code | [NEXT_SESSION.md](NEXT_SESSION.md) |
 

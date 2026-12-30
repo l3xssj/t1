@@ -31,7 +31,7 @@ Precio: **14,90 € con IVA**, una vez. Quedan 11,10 € por venta después de I
 
 ## Lo que no existe
 
-Público, ventas, cuentas en redes, tienda, alta fiscal y nombre definitivo. Todo eso depende de Lex.
+Público, ventas, cuentas en redes, tienda, alta fiscal y comprobación del nombre en el registro de marcas. Todo eso depende de Lex.
 
 ## Costes
 
@@ -50,7 +50,7 @@ El último es el que manda: con 80 € de cuota hacen falta **8 ventas al mes** 
 | Riesgo | Qué hacemos |
 |---|---|
 | La gente no paga por entender su PC | Medir 60 días y probar la edición Taller |
-| El nombre ya lo usan otros negocios | Comprobar y cambiar antes de abrir cuentas |
+| Que «Patilla Uno» esté registrado como marca | Mirarlo en TMview antes de abrir cuentas |
 | Los vídeos no arrancan | Cambiar ganchos cada semana con los datos |
 | Un consejo hace daño | Pasos reversibles, avisos y «pide ayuda» |
 | Las plataformas limitan el contenido repetido | Cada vídeo resuelve una duda distinta, con dibujos propios |

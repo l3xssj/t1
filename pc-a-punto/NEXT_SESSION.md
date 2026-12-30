@@ -6,9 +6,7 @@ Abre este repositorio y copia la frase que toque:
 
 > Lee `pc-a-punto/NEXT_SESSION.md` y sigue con la primera tarea pendiente de `pc-a-punto/TASKS.md`.
 
-> El nombre definitivo es «___». Cámbialo en la aplicación, la web y los vídeos, y vuelve a generarlo y revisarlo todo.
-
-> Publica PC a Punto en un repositorio nuevo llamado ___ y añade los enlaces a los textos de los vídeos.
+> Publica Patilla Uno en un repositorio nuevo llamado patilla-uno y añade los enlaces a los textos de los vídeos.
 
 > Estos son los datos de mis vídeos: ___. ¿Qué cambiamos? Prepara el lote de febrero.
 
@@ -23,13 +21,13 @@ Abre este repositorio y copia la frase que toque:
 | Venta | Preparada y apagada |
 | 30 vídeos | Hechos y revisados, sin publicar |
 | Documentos | Hechos |
-| Nombre | Provisional. Riesgo alto de confusión |
+| Nombre | Patilla Uno. Falta mirar el registro de marcas |
 
 Los detalles de las pruebas están en [PROGRESS.md](PROGRESS.md) y lo que no se ha podido comprobar, en [BLOCKERS.md](BLOCKERS.md).
 
 ## Rama
 
-Todo está en `claude/nifty-johnson-12u1mu`, carpeta `pc-a-punto/`.
+Todo está en `claude/nifty-johnson-12u1mu`, carpeta `pc-a-punto/`. Es el nombre antiguo del proyecto: se conserva para no romper enlaces.
 
 ## Para quien programe
 

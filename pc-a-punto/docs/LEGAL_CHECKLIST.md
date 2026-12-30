@@ -25,7 +25,7 @@ La web debe mostrar nombre, NIF, domicilio y correo ([LSSI, artículo 10](https:
 
 ### 3. El nombre
 
-Ya lo usan negocios de informática en España ([detalle](MARKET_RESEARCH.md#el-nombre)). Mira [TMview](https://tmdn.org/tmview/) y el localizador de la OEPM. Si hay una marca registrada en la clase 9 o 42, cambia el nombre **antes** de abrir las cuentas.
+Se llama **Patilla Uno**. No encontré a nadie que lo use ([detalle](MARKET_RESEARCH.md#el-nombre)), pero **no he podido consultar el registro de marcas**. Mira [TMview](https://tmdn.org/tmview/) y el localizador de la OEPM antes de vender. Si hay una marca igual o parecida en las clases 9, 35, 37 o 42, hay que cambiarlo.
 
 ## Qué está preparado
 

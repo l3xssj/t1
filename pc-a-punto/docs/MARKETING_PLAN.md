@@ -59,7 +59,7 @@ Dónde: Forocoches (informática), ForoHardware, El Chapuzas Informático, Banda
 
 ## Directorios
 
-Cuando la web esté publicada y el nombre decidido: AlternativeTo, Product Hunt, Uneed y las listas de aplicaciones web progresivas. Necesitan cuenta y descripción: están pendientes de ti.
+Cuando la web esté publicada y el nombre comprobado: AlternativeTo, Product Hunt, Uneed y las listas de aplicaciones web progresivas. Necesitan cuenta y descripción: están pendientes de ti.
 
 ## Lo que no se hace
 

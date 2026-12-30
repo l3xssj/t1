@@ -9,7 +9,7 @@ export const GUIAS_COMPLETA: Guia[] = [
     pasos: [
       { t: 'Antes de quedar, pide tres capturas: el Administrador de tareas en CPU, en Memoria y en GPU. Quien tiene el equipo delante tarda un minuto en hacerlas.' },
       { t: 'Pide también la primera pantalla de **msinfo32**. Te dice la placa y si arranca en UEFI. Que tape el nombre de usuario si quiere.' },
-      { t: 'Mete esos datos en PC a Punto como un PC nuevo y mira qué sale en «Qué mejorar primero» y en Windows 11. Es lo que tendrías que gastar además del precio.' },
+      { t: 'Mete esos datos en Patilla Uno como un PC nuevo y mira qué sale en «Qué mejorar primero» y en Windows 11. Es lo que tendrías que gastar además del precio.' },
       { t: 'Ya delante, enciéndelo tú desde apagado. Cuenta cuánto tarda y escucha: un clic que se repite viene del disco duro.' },
       { t: 'Comprueba que lo anunciado coincide con el Administrador de tareas. Mira memoria, disco y gráfica, en ese orden.' },
       { t: 'Prueba todos los USB, el sonido, la red y las salidas de vídeo. En portátil, también teclado, cámara, bisagras y batería.' },
@@ -54,7 +54,7 @@ export const GUIAS_COMPLETA: Guia[] = [
       { t: 'Agosto: deja libre al menos una décima parte del disco de Windows.' },
       { t: 'Septiembre: actualiza el controlador de la gráfica si juegas.' },
       { t: 'Octubre: cambia la contraseña de tu correo principal si la repites en otros sitios y activa la verificación en dos pasos.' },
-      { t: 'Noviembre: revisa tu ficha en PC a Punto antes de las ofertas. Compra lo que está en tu plan, no lo que está rebajado.' },
+      { t: 'Noviembre: revisa tu ficha en Patilla Uno antes de las ofertas. Compra lo que está en tu plan, no lo que está rebajado.' },
       { t: 'Diciembre: guarda un informe en PDF. El año que viene podrás comparar.' },
     ],
     resultado: 'Doce ratos cortos en vez de un fin de semana entero cuando algo falla.',

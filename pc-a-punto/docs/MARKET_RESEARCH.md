@@ -44,9 +44,9 @@ Encontradas el 30 de diciembre de 2026, al buscar nombres. **La primera versión
 | [MiPCPuede](https://mipcpuede.com/) | Si te va un juego y qué pieza mejorar | Gratis | No |
 | [RIP Tweaks](https://riptweaks.com/es/extras/pc-analysis) | Informe con qué arreglar y qué mejorar | 2,49 € | Sí |
 
-**La más parecida es MAI Setup.** Coincide en casi todo lo que PC a Punto da gratis: ficha guardada en el navegador, sin cuenta, y distinguir lo comprobado de lo probable. Su dominio es de agosto de 2026, así que también está empezando. No encontré datos de su público.
+**La más parecida es MAI Setup.** Coincide en casi todo lo que Patilla Uno da gratis: ficha guardada en el navegador, sin cuenta, y distinguir lo comprobado de lo probable. Su dominio es de agosto de 2026, así que también está empezando. No encontré datos de su público.
 
-Qué tiene PC a Punto que no vi en las páginas que leí de MAI Setup:
+Qué tiene Patilla Uno que no vi en las páginas que leí de MAI Setup:
 
 - Leer la placa y los discos **sin instalar nada**, con el archivo que guarda Windows.
 - Llevar varios equipos, con tareas, historial y ficha de venta (versión completa).
@@ -64,7 +64,7 @@ Qué tiene PC a Punto que no vi en las páginas que leí de MAI Setup:
 | Driver Easy | desde 29,95 $/año | Actualizar controladores |
 | Avast Driver Updater | 43,99 $/año | Actualizar controladores |
 
-Prueban que hay gente que paga por quitarse el problema de encima. También que se paga por *hacerlo*, no por *entenderlo*. PC a Punto no toca el sistema a propósito, así que no puede prometer lo mismo.
+Prueban que hay gente que paga por quitarse el problema de encima. También que se paga por *hacerlo*, no por *entenderlo*. Patilla Uno no toca el sistema a propósito, así que no puede prometer lo mismo.
 
 ### Aprender
 
@@ -125,14 +125,20 @@ Los enfoques 1 y 7 bajaron dos y un punto de hueco el 30 de diciembre, por la co
 
 ## El nombre
 
-**«PC a Punto» ya lo usan negocios de informática en España.** Encontré:
+**Se llama Patilla Uno**, elegido por Lex el 30 de diciembre de 2026. La patilla 1 es la que marca cómo se coloca un chip, y el logotipo ya la llevaba: es el punto dorado.
+
+**Falta mirar si está registrado como marca**, en [TMview](https://tmdn.org/tmview/) y en el localizador de la OEPM.
+
+### Por qué se dejó «PC a Punto»
+
+Ya lo usan negocios de informática en España:
 
 - Cibercenter / PcYPunto, en Navalmoral de la Mata, con el dominio pcapunto.com.
 - [Pc@punto Informática](http://pcapuntoinformatica.wordpress.com/), en Valencia.
 - PCaPunto Informática, página de Facebook.
 - [Pcapunt](https://www.servipyme.com/es/negocio/pcapunt), en Altafulla (Tarragona), con pcapunt.com y pcapunt.com.es.
 
-El riesgo de confusión es **alto**, porque es el mismo nombre y el mismo sector. No busqué en el registro oficial: hay que mirar [TMview](https://tmdn.org/tmview/) y el localizador de la OEPM antes de vender o de abrir las cuentas de redes. El nombre está en una sola línea del código y se cambia en todas partes a la vez.
+El riesgo de confusión era **alto**: mismo nombre y mismo sector.
 
 ### Alternativas comprobadas el 30 de diciembre de 2026
 

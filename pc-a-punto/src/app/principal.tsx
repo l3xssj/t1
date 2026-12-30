@@ -18,7 +18,7 @@ const NAV: [string, string, string][] = [['', 'Mi PC', 'pc'], ['diagnostico', 'D
 
 function Ajustes() {
   const [error, setError] = useState('');
-  const abrir = async (f?: File) => { if (!f) return; setError(''); try { const d = sanear(JSON.parse(await f.text())); if (!d) throw 0; const antes = datos.value; if (!COMPLETA) d.pcs = d.pcs.filter((p) => p.id === d.activo); datos.value = d; avisar('Copia recuperada.', () => (datos.value = antes)); } catch { setError('Ese archivo no es una copia de PC a Punto o está dañado.'); } };
+  const abrir = async (f?: File) => { if (!f) return; setError(''); try { const d = sanear(JSON.parse(await f.text())); if (!d) throw 0; const antes = datos.value; if (!COMPLETA) d.pcs = d.pcs.filter((p) => p.id === d.activo); datos.value = d; avisar('Copia recuperada.', () => (datos.value = antes)); } catch { setError('Ese archivo no es una copia de Patilla Uno o está dañado.'); } };
   return <><Titulo sub="Todo se guarda en este navegador. Si borras sus datos, se pierde: guarda una copia de vez en cuando.">Copia y ajustes</Titulo>
     <VariosPc />
     <section class="bloque"><h2>Nombre de este PC</h2><Texto etiqueta="Nombre" valor={pc.value.nombre} poner={(v) => cambiarPc((q) => { q.nombre = v || 'Mi PC'; })} /></section>

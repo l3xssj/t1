@@ -4,7 +4,7 @@ Las fechas con condición no son promesas: dependen de lo que digan los datos.
 
 | Cuándo | Qué | Condición |
 |---|---|---|
-| Antes del 10 de enero | Nombre, cuentas en redes, web publicada | Lex |
+| Antes del 10 de enero | Nombre comprobado en TMview, cuentas en redes, web publicada | Lex |
 | 10 de enero a 8 de febrero | Un vídeo al día | Hecho: están los 30 |
 | Antes del 25 de enero | Alta fiscal decidida con el gestor; tienda en pruebas | Lex |
 | Febrero | Segundo lote de vídeos con los temas que mejor funcionen | 14 días de datos |

@@ -1,9 +1,9 @@
-PC A PUNTO, VERSIÓN COMPLETA
+PATILLA UNO, VERSIÓN COMPLETA
 Tu PC, explicado sin complicaciones.
 
 EMPEZAR
 1. Guarda la carpeta en un sitio fijo, por ejemplo en Documentos.
-2. Haz doble clic en PC-a-Punto.html. Se abre en tu navegador.
+2. Haz doble clic en Patilla-Uno.html. Se abre en tu navegador.
 3. Pulsa "Leer un archivo de Windows" o "Escribirlo a mano".
 
 No hace falta internet ni crear una cuenta. Funciona en Chrome, Edge, Firefox

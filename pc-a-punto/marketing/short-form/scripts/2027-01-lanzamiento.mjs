@@ -370,11 +370,11 @@ export const GUIONES = [
   },
   {
     id: 'PCA-029', fecha: '2027-02-07', cat: 'H', titulo: '¿Qué mejoro primero en mi PC?', portada: '¿Qué mejoro primero?', fuentes: [], enlace: 'app/#/mejorar',
-    resumen: 'Escribes tus piezas y PC a Punto te ordena qué mirar primero. Lo gratis va delante y, si falta un dato, te lo dice.',
+    resumen: 'Escribes tus piezas y Patilla Uno te ordena qué mirar primero. Lo gratis va delante y, si falta un dato, te lo dice.',
     gancho: 'Te lo ordena según tu equipo, y lo gratis va delante', tags: ['PCgaming', 'hardware', 'Windows11'], comentario: '¿Qué te ha salido el primero de la lista?', app: 1,
     escenas: [
       { tipo: 'gancho', t: '¿Qué mejoro primero en mi PC?', dib: 'mapa', p: { zonas: { 0: 'gpu' } }, di: '¿Qué mejoro *primero* en mi PC? Vamos a verlo con un ejemplo.' },
-      { tipo: 'app', t: 'Primero, tus piezas', img: 'mipc', cam: [[0, 0], [2, .42]], di: 'Esto es *PC a Punto*. Escribes tus piezas o ^abres el archivo que guarda DxDiag, y te hace ^el mapa.' },
+      { tipo: 'app', t: 'Primero, tus piezas', img: 'mipc', cam: [[0, 0], [2, .42]], di: 'Esto es *Patilla Uno*. Escribes tus piezas o ^abres el archivo que guarda DxDiag, y te hace ^el mapa.' },
       { tipo: 'app', t: 'Lo gratis va delante', img: 'mejorar', cam: [[0, 0], [2, .45]], di: 'En Mejorar salen los consejos ^*por orden*. Lo que es gratis va ^delante.' },
       { tipo: 'app', t: '¿Me vale un SSD?', img: 'compatible', cam: [[0, 0], [1, .5]], di: '¿Y si quieres un SSD? Te dice si es ^compatible. Y si le falta un dato, *también lo dice*.' },
       { tipo: 'aviso', t: 'No vende piezas', x: 'Muchas veces responde: no compres nada', di: 'No vende piezas ni cobra comisión. Por eso muchas veces ^responde: *no compres nada todavía*.' },
@@ -382,12 +382,12 @@ export const GUIONES = [
     ],
   },
   {
-    id: 'PCA-030', fecha: '2027-02-08', cat: 'H', titulo: 'PC a Punto: entiende tu PC gratis', portada: 'Entiende tu PC, gratis', fuentes: [], enlace: 'app/',
+    id: 'PCA-030', fecha: '2027-02-08', cat: 'H', titulo: 'Patilla Uno: mira qué lleva tu PC, gratis', portada: 'Mira qué lleva tu PC, gratis', fuentes: [], enlace: 'app/',
     resumen: 'El mapa de tu PC, un diagnóstico paso a paso, catorce guías, un glosario y un informe en PDF. Lo que escribes se queda en tu navegador.',
     gancho: 'Sin cuenta y sin instalar nada', tags: ['PCgaming', 'Windows11', 'hardware'], comentario: '¿Qué le añadirías?', app: 1,
     escenas: [
-      { tipo: 'gancho', t: 'Entiende tu PC, gratis', dib: 'mapa', p: { zonas: { 0: 'cpu' } }, di: 'Una aplicación *gratis* para entender tu PC. Sin cuenta y sin instalar nada.' },
-      { tipo: 'app', t: 'El mapa de tu PC', img: 'mipc', cam: [[0, 0], [1, .42]], di: 'Este es el mapa de tu PC. Lo que falta por saber sale ^*a trazos*, y te enseña a averiguarlo.' },
+      { tipo: 'gancho', t: 'Mira qué lleva tu PC, gratis', dib: 'mapa', p: { zonas: { 0: 'cpu' } }, di: 'Una aplicación *gratis* que te dice qué lleva tu PC y qué le pasa. Sin instalar nada.' },
+      { tipo: 'app', t: 'El mapa de tu PC', img: 'mipc', cam: [[0, 0], [1, .42]], di: 'Se llama *Patilla Uno*. Te hace un mapa del PC, y lo que falta por saber sale ^*a trazos*.' },
       { tipo: 'app', t: '¿Va lento?', img: 'diagnostico', cam: [[0, 0], [1, .3], [2, .6]], di: '¿Va lento? Respondes a unas preguntas y te ^ordena las causas, con *cómo comprobar* ^cada una.' },
       { tipo: 'app', t: 'Guías paso a paso', img: 'guias', cam: [[0, 0], [1, .4]], di: 'Tiene ^*catorce guías* paso a paso y un glosario para las siglas raras.' },
       { tipo: 'app', t: 'Y un informe', img: 'informe', cam: [[0, 0], [1, .35]], di: 'Y saca un ^*informe en PDF* para mandárselo a quien te ayude.' },

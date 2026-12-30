@@ -2,7 +2,7 @@
 
 | Qué está parado | Por qué | Quién lo desbloquea | Mientras tanto |
 |---|---|---|---|
-| Nombre definitivo | Lo usan otros negocios de informática. No he consultado el registro oficial | Lex, [paso 2](docs/MIS_TAREAS.md) | Se cambia en una línea |
+| Abrir cuentas con el nombre | Falta mirar «Patilla Uno» en el registro de marcas, que rechaza las consultas automáticas | Lex, [paso 2](docs/MIS_TAREAS.md) | Ya está puesto en todo |
 | Publicar la web | Hace falta tu permiso y dónde | Lex, paso 6 | Construida y probada en local |
 | Vender | Alta fiscal, datos legales y tienda | Lex y gestor, pasos 3 y 7 | El botón de compra no aparece |
 | Publicar vídeos | Son tus cuentas | Lex, pasos 4 y 5 | Los 30 listos para subir |

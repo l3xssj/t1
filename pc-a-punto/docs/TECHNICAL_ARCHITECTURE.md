@@ -20,8 +20,8 @@ marketing/short-form/   Sistema de vídeo
 | Salida | Qué es |
 |---|---|
 | `dist/web/` | La web y la aplicación gratis (en `app/`), listas para subir |
-| `dist/producto/PC-a-Punto.html` | La versión completa en un solo archivo que funciona sin conexión |
-| `dist/producto/PC-a-Punto.zip` | Lo que descarga quien compra |
+| `dist/producto/Patilla-Uno.html` | La versión completa en un solo archivo que funciona sin conexión |
+| `dist/producto/Patilla-Uno.zip` | Lo que descarga quien compra |
 
 ## Piezas
 

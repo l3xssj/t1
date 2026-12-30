@@ -5,7 +5,7 @@ import { datosVacios, hoy, pcVacio, planVacio, sanear } from '../nucleo/tipos.ts
 
 declare const __COMPLETA__: boolean;
 export const COMPLETA = __COMPLETA__;
-const CLAVE = 'pc-a-punto';
+const CLAVE = 'patilla-uno';
 
 export const datos = signal<Datos>(datosVacios());
 export const cargado = signal(false);
@@ -54,7 +54,7 @@ export async function iniciar() {
     }, 250);
   });
 }
-export function exportarCopia() { bajar(`pc-a-punto-${hoy()}.json`, JSON.stringify(datos.value, null, 1), 'application/json'); }
+export function exportarCopia() { bajar(`patilla-uno-${hoy()}.json`, JSON.stringify(datos.value, null, 1), 'application/json'); }
 export function bajar(nombre: string, texto: string, tipo = 'text/plain') {
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([texto], { type: tipo + ';charset=utf-8' })); a.download = nombre; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }

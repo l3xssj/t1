@@ -19,7 +19,7 @@ export const GUIAS: Guia[] = [
       { t: 'Pulsa a la vez **Ctrl**, **Mayús** y **Esc**. Se abre el Administrador de tareas.' },
       { t: 'Entra en **Rendimiento**. A la izquierda aparecen CPU, Memoria, Disco y GPU. Pulsa cada uno y apunta el nombre que sale arriba a la derecha.', w10: 'Si solo ves una lista pequeña, pulsa primero **Más detalles**.' },
       { t: 'Para la placa base, abre el menú Inicio, escribe **msinfo32** y pulsa Intro. Busca **Fabricante de placa base** y **Producto de placa base**.' },
-      { t: 'Para tenerlo todo en un archivo, escribe **dxdiag** en Inicio y pulsa **Guardar toda la información**. PC a Punto puede leer ese archivo y rellenar tu ficha.' },
+      { t: 'Para tenerlo todo en un archivo, escribe **dxdiag** en Inicio y pulsa **Guardar toda la información**. Patilla Uno puede leer ese archivo y rellenar tu ficha.' },
     ],
     resultado: 'Tienes apuntado el procesador, la gráfica, los GB de memoria, los discos y la placa.',
     siNo: 'La fuente, la caja y el disipador no aparecen en Windows porque no se comunican con él. Míralos en la factura o en la etiqueta de la pieza, con el equipo apagado y desenchufado.',

@@ -1,9 +1,9 @@
 {
-  "name": "pc-a-punto",
+  "name": "patilla-uno",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "PC a Punto: tu PC, explicado sin complicaciones.",
+  "description": "Patilla Uno: tu PC, explicado sin complicaciones.",
   "scripts": {
     "dev": "vite",
     "tipos": "tsc --noEmit",

@@ -4,7 +4,7 @@ export const FAQ: { grupo: string; q: [string, string][] }[] = [
   { grupo: 'Usarla', q: [
     ['¿Tengo que instalar algo?', 'No. La versión gratuita se abre en el navegador. Si quieres tenerla como una aplicación, tu navegador te dejará instalarla desde el menú. La completa es un archivo que se abre con doble clic.'],
     ['¿Funciona en el móvil?', 'Sí. Va bien para mirar una guía mientras tienes el PC abierto. Para leer el archivo de Windows es más cómodo el propio PC.'],
-    ['¿Cómo relleno mi ficha sin saber qué tengo?', 'Escribe dxdiag en el menú Inicio, espera a que termine y pulsa «Guardar toda la información». En PC a Punto pulsa «Leer un archivo de Windows» y elige ese archivo. Verás lo que ha encontrado antes de guardar nada.'],
+    ['¿Cómo relleno mi ficha sin saber qué tengo?', 'Escribe dxdiag en el menú Inicio, espera a que termine y pulsa «Guardar toda la información». En Patilla Uno pulsa «Leer un archivo de Windows» y elige ese archivo. Verás lo que ha encontrado antes de guardar nada.'],
     ['¿Por qué no sale mi fuente de alimentación?', 'Porque Windows no puede verla. La fuente, la caja y el disipador no se comunican con el sistema. Están en la factura o en la etiqueta de la pieza.'],
     ['¿Sirve para Mac o Linux?', 'El glosario y la ficha sí. Las guías y los diagnósticos están escritos para Windows 10 y 11.'],
   ] },

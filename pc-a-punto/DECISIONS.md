@@ -21,5 +21,5 @@ Tomadas sin preguntar, como pediste. Todas se pueden cambiar.
 | 15 | Ventanas de Windows dibujadas y avisadas | No confunden ni usan material de Microsoft | Capturas |
 | 16 | 28 vídeos útiles y 2 sobre la aplicación, al final | Primero se da, luego se pide | Promoción desde el primer día |
 | 17 | Uso de los comentarios sin promesas («te digo…») | Tienes 4–8 horas a la semana | Ofrecer diagnóstico uno a uno |
-| 18 | Nombre provisional en una sola línea | El riesgo de confusión es alto | Dar el nombre por bueno |
+| 18 | Llamarlo **Patilla Uno** (lo eligió Lex) | Nadie lo usa, según lo que pude mirar, y ya estaba en el logotipo | PC a Punto, que usan otros negocios de informática |
 | 19 | No tocar Cuadrantia ni Roofyear | Son otros negocios | Publicar dentro de su web sin permiso |

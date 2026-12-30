@@ -1,6 +1,6 @@
 # Publicar
 
-**Nada está publicado.** Hace falta tu permiso y decidir el nombre.
+**Nada está publicado.** Hace falta tu permiso y que compruebes el nombre en el registro de marcas.
 
 ## Dónde
 
@@ -40,7 +40,7 @@ Solo cuando el gestor te haya dicho que sí. En `config.json`:
 - `venta.enlace`: la dirección del producto en Payhip.
 - `venta.activa`: `true`.
 
-Si falta algo, la construcción se detiene y dice qué es. Después, sube a Payhip `dist/producto/PC-a-Punto.zip`, ponlo a 14,90 € con IVA incluido y haz **una compra de prueba con el cupón del 100 %** antes de anunciarlo.
+Si falta algo, la construcción se detiene y dice qué es. Después, sube a Payhip `dist/producto/Patilla-Uno.zip`, ponlo a 14,90 € con IVA incluido y haz **una compra de prueba con el cupón del 100 %** antes de anunciarlo.
 
 ## Volver atrás
 

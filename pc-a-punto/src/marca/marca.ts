@@ -1,5 +1,5 @@
-/** Nombre provisional: se cambia aquí y se vuelve a construir todo (app, web y vídeos). */
-export const MARCA = { nombre: 'PC a Punto', eslogan: 'Tu PC, explicado sin complicaciones.', precio: 14.9 } as const;
+/** El nombre se cambia aquí y se vuelve a construir todo (app, web y vídeos). */
+export const MARCA = { nombre: 'Patilla Uno', eslogan: 'Tu PC, explicado sin complicaciones.', precio: 14.9 } as const;
 
 export const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 
