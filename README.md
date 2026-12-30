@@ -4,12 +4,12 @@ Una aplicación gratis, en español, que te dice qué lleva tu PC, qué le pasa 
 
 **Web:** https://l3xssj.github.io/patilla-uno/
 
-Todo el proyecto está en la carpeta [pc-a-punto](pc-a-punto/README.md), que conserva su nombre antiguo.
+La aplicación, la web y los documentos están en [pc-a-punto](pc-a-punto/README.md), que conserva su nombre antiguo. Los vídeos para TikTok, en [TIKTOK_PROYECTO](TIKTOK_PROYECTO/LEEME.md).
 
 | Quiero… | Abre |
 |---|---|
 | Saber qué me toca hacer | [Mis tareas](pc-a-punto/docs/MIS_TAREAS.md) |
-| Ver los 30 vídeos | [Portadas](pc-a-punto/marketing/short-form/covers/hoja.jpg) y [carpetas](pc-a-punto/marketing/short-form/videos) |
-| Ver cuándo se publica cada uno | [Calendario](pc-a-punto/marketing/short-form/calendar/2027-01-lanzamiento.md) |
+| Ver los 30 vídeos | [Vídeos](TIKTOK_PROYECTO/EXPORTACIONES), [portadas](TIKTOK_PROYECTO/PORTADAS) y [textos](TIKTOK_PROYECTO/PUBLICACION) |
+| Ver cuándo se publica cada uno | [Calendario](TIKTOK_PROYECTO/PUBLICACION/CALENDARIO.csv) |
 | Entender cómo está hecho | [Arquitectura](pc-a-punto/docs/TECHNICAL_ARCHITECTURE.md) |
 | Seguir con Claude Code | [Próxima sesión](pc-a-punto/NEXT_SESSION.md) |

@@ -9,7 +9,7 @@
 | 3. Página de venta | Publicada, con la venta apagada |
 | 4. Sistema comercial | Preparado, con la venta apagada |
 | 5. Sistema de vídeo | Hecho |
-| 6. Primeros 30 vídeos | Hechos, pero la voz se va a cambiar |
+| 6. Primeros 30 vídeos | Rehechos para TikTok con la voz que eligió Lex, en [TIKTOK_PROYECTO](../TIKTOK_PROYECTO/LEEME.md) |
 | 7. Pruebas | Hechas; abajo están los resultados |
 | 8. Calendario | Del 10 de enero al 8 de febrero de 2027 |
 | 9. Medición | Hojas y plantilla vacías, a la espera de datos reales |

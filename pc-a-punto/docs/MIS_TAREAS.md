@@ -2,13 +2,12 @@
 
 Por orden. Lo primero desbloquea lo demás. Todo cuesta 0 €, salvo lo que diga el gestor.
 
-## 1. Elige la voz nueva (30 minutos para probar)
+## 1. Mira los vídeos y confirma la voz (45 minutos)
 
-La voz actual no te gusta, así que los vídeos se quedan parados hasta cambiarla.
+Los 30 vídeos están rehechos con los audios que me pasaste. Están en [TIKTOK_PROYECTO](../../TIKTOK_PROYECTO/LEEME.md).
 
-1. Abre [los guiones](../marketing/short-form/voiceovers/GUIONES.md). Arriba dice cómo pasarme los audios y qué herramientas permiten uso comercial gratis.
-2. Haz solo el `PCA-001` y pásamelo. Te devuelvo el vídeo con esa voz.
-3. Si te convence, haz los otros 29.
+1. Míralos en el móvil, en el orden de los números. Si algo no te convence, dime el número y el segundo.
+2. Comprueba que la herramienta con la que hiciste los audios **permite usarlos en contenido comercial** con tu plan. Yo no puedo verlo desde los archivos.
 
 ## 2. Comprueba el nombre (10 minutos, antes de abrir ninguna cuenta)
 
@@ -32,10 +31,10 @@ Las preguntas están escritas en [LEGAL_CHECKLIST.md](LEGAL_CHECKLIST.md#1-hacie
 
 ## 5. Programa los vídeos (1–2 horas)
 
-Los pasos y los límites de cada red están en [EDITORIAL_CALENDAR.md](EDITORIAL_CALENDAR.md). Dos cosas que no puedes olvidar:
+El orden, las fechas, la descripción y los hashtags de cada vídeo están en [FICHAS.md](../../TIKTOK_PROYECTO/PUBLICACION/FICHAS.md), listos para copiar. Los límites de cada red, en [EDITORIAL_CALENDAR.md](EDITORIAL_CALENDAR.md). Dos cosas que no puedes olvidar:
 
 - En Instagram, activa la **etiqueta de IA** en cada vídeo. La voz es sintética y, sin la etiqueta, Instagram deja de recomendarlos.
-- No publiques el 29 ni el 30 hasta que la web esté en marcha.
+- Los vídeos 13 y 30 invitan a entrar en la web. Pon antes el enlace en el perfil (paso 6).
 
 ## 6. Pon el enlace en los perfiles (2 minutos)
 
