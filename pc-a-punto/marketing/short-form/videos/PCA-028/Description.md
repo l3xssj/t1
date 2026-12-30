@@ -6,7 +6,7 @@ Publicar: sábado 06/02/2027, 19:30.
 
 Cinco comprobaciones delante del vendedor. Pide verlo encendido y caliente, comprueba que las piezas coinciden con el anuncio, juega diez minutos y que el dueño quite su cuenta.
 
-#segundamano #PCgaming #Wallapop #informatica #PCaPunto
+#segundamano #PCgaming #Wallapop #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Pide verlo encendido y caliente, comprueba que las piezas coinciden con el anunc
 
 Voz sintética y gráficos propios.
 
-#segundamano #PCgaming #Wallapop #informatica #PCaPunto
+#segundamano #PCgaming #Wallapop #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -34,7 +34,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#segundamano #PCgaming #Wallapop #informatica #PCaPunto
+#segundamano #PCgaming #Wallapop #informatica #PatillaUno
 
 ## Comentario fijado
 

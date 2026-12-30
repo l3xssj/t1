@@ -1,6 +1,6 @@
 {
   "id": "PCA-030",
-  "titulo": "PC a Punto: entiende tu PC gratis",
+  "titulo": "Patilla Uno: mira qué lleva tu PC, gratis",
   "categoria": "La aplicación",
   "lote": "2027-01-lanzamiento",
   "publicar": "2027-02-08",
@@ -12,20 +12,20 @@
     "youtube": null
   },
   "requisito": "Antes hay que publicar la web: el vídeo dice que el enlace está en el perfil",
-  "duracion": 26.47,
+  "duracion": 26.62,
   "ancho": 1080,
   "alto": 1920,
   "fps": 30,
   "video": "H.264",
   "audio": "AAC",
-  "bytes": 8862753,
-  "sha256": "6c2b41fab558f51a233f97a228f8a92f75f577181b41d3b3d2e60e8e44519a2d",
+  "bytes": 8779784,
+  "sha256": "ead77bcd7a7e8bba991ccbd014c1febf31dad530dd2b86f58359e895d2b50ed3",
   "etiquetas": [
     "#PCgaming",
     "#Windows11",
     "#hardware",
     "#informatica",
-    "#PCaPunto"
+    "#PatillaUno"
   ],
   "enlace": "app/",
   "fuentes": [],

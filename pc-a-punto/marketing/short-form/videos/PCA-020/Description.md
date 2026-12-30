@@ -6,7 +6,7 @@ Publicar: viernes 29/01/2027, 19:30.
 
 Los buenos son gratis y están en dos sitios. Windows Update pone la mayoría y la gráfica se descarga de NVIDIA, AMD o Intel. No hace falta pagar un programa que los actualice.
 
-#Windows11 #drivers #trucosPC #informatica #PCaPunto
+#Windows11 #drivers #trucosPC #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Windows Update pone la mayoría y la gráfica se descarga de NVIDIA, AMD o Intel
 
 Voz sintética y gráficos propios.
 
-#Windows11 #drivers #trucosPC #informatica #PCaPunto
+#Windows11 #drivers #trucosPC #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -35,7 +35,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#Windows11 #drivers #trucosPC #informatica #PCaPunto
+#Windows11 #drivers #trucosPC #informatica #PatillaUno
 
 ## Comentario fijado
 

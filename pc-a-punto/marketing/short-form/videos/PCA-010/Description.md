@@ -6,7 +6,7 @@ Publicar: martes 19/01/2027, 19:30.
 
 Quedan parches gratis en Europa, pero hay que apuntarse. Microsoft mantiene los parches de seguridad de Windows 10 para particulares hasta el 12 de octubre de 2027. En el Espacio Económico Europeo no cuestan dinero, pero hay que inscribirse.
 
-#Windows10 #Windows11 #seguridad #informatica #PCaPunto
+#Windows10 #Windows11 #seguridad #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Microsoft mantiene los parches de seguridad de Windows 10 para particulares hast
 
 Voz sintética y gráficos propios.
 
-#Windows10 #Windows11 #seguridad #informatica #PCaPunto
+#Windows10 #Windows11 #seguridad #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -33,7 +33,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#Windows10 #Windows11 #seguridad #informatica #PCaPunto
+#Windows10 #Windows11 #seguridad #informatica #PatillaUno
 
 ## Comentario fijado
 

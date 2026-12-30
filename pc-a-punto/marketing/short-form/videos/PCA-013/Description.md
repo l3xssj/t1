@@ -6,7 +6,7 @@ Publicar: viernes 22/01/2027, 19:30.
 
 Si tienes 200 FPS y 60 Hz, ves 60 imágenes. Los FPS son las imágenes que prepara la gráfica. Los hercios, las que puede enseñar el monitor. Siempre ves el número más bajo de los dos.
 
-#FPS #monitor #PCgaming #informatica #PCaPunto
+#FPS #monitor #PCgaming #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Los FPS son las imágenes que prepara la gráfica. Los hercios, las que puede en
 
 Voz sintética y gráficos propios.
 
-#FPS #monitor #PCgaming #informatica #PCaPunto
+#FPS #monitor #PCgaming #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -34,7 +34,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#FPS #monitor #PCgaming #informatica #PCaPunto
+#FPS #monitor #PCgaming #informatica #PatillaUno
 
 ## Comentario fijado
 

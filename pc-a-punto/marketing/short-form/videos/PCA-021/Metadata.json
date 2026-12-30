@@ -18,14 +18,14 @@
   "fps": 30,
   "video": "H.264",
   "audio": "AAC",
-  "bytes": 4532899,
-  "sha256": "ba8ebf08e94b15346678785913b3a00f17618626f05287343ad8702a56196df6",
+  "bytes": 4533469,
+  "sha256": "a1e57e1ef2d0f15f90592388fec017f05dc62b1a7b26b87c49efddde42e01cbf",
   "etiquetas": [
     "#VRAM",
     "#PCgaming",
     "#GPU",
     "#informatica",
-    "#PCaPunto"
+    "#PatillaUno"
   ],
   "enlace": "problemas/pocos-fps.html",
   "fuentes": [

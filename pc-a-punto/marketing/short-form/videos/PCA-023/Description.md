@@ -6,7 +6,7 @@ Publicar: lunes 01/02/2027, 19:30.
 
 Y por qué no es lo mismo que generar fotogramas. El escalado dibuja a menos resolución y reconstruye la imagen. Generar fotogramas es otra cosa: se ve más fluido, pero no responde antes.
 
-#DLSS #FSR #PCgaming #informatica #PCaPunto
+#DLSS #FSR #PCgaming #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ El escalado dibuja a menos resolución y reconstruye la imagen. Generar fotogram
 
 Voz sintética y gráficos propios.
 
-#DLSS #FSR #PCgaming #informatica #PCaPunto
+#DLSS #FSR #PCgaming #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -35,7 +35,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#DLSS #FSR #PCgaming #informatica #PCaPunto
+#DLSS #FSR #PCgaming #informatica #PatillaUno
 
 ## Comentario fijado
 

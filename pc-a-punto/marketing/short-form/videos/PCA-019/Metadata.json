@@ -18,14 +18,14 @@
   "fps": 30,
   "video": "H.264",
   "audio": "AAC",
-  "bytes": 4686198,
-  "sha256": "b04c2a58c7df7117bc5c3d8a8cfffcc1f1c95fb4c8b1ab5de3b128d4472d09b2",
+  "bytes": 4683799,
+  "sha256": "3b35fb7f8d8350806d71c1432527cf59bf541d72febd48cf015cddf6950c06b0",
   "etiquetas": [
     "#placabase",
     "#hardware",
     "#montarPC",
     "#informatica",
-    "#PCaPunto"
+    "#PatillaUno"
   ],
   "enlace": "guias/identificar-placa.html",
   "fuentes": [

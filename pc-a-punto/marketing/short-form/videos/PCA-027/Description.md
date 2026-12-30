@@ -6,7 +6,7 @@ Publicar: viernes 05/02/2027, 19:30.
 
 La regla 3-2-1 en medio minuto. Tres copias, en dos soportes distintos y una fuera de casa. Desenchufa el disco externo al acabar y abre algún archivo para probar la copia.
 
-#copiadeseguridad #Windows11 #ciberseguridad #informatica #PCaPunto
+#copiadeseguridad #Windows11 #ciberseguridad #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Tres copias, en dos soportes distintos y una fuera de casa. Desenchufa el disco 
 
 Voz sintética y gráficos propios.
 
-#copiadeseguridad #Windows11 #ciberseguridad #informatica #PCaPunto
+#copiadeseguridad #Windows11 #ciberseguridad #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -34,7 +34,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#copiadeseguridad #Windows11 #ciberseguridad #informatica #PCaPunto
+#copiadeseguridad #Windows11 #ciberseguridad #informatica #PatillaUno
 
 ## Comentario fijado
 

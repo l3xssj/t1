@@ -6,7 +6,7 @@ Publicar: domingo 10/01/2027, 19:30.
 
 Sin abrir el PC y en quince segundos. El Administrador de tareas te dice si cada disco es SSD o HDD y su modelo exacto. Con el modelo, la web del fabricante te confirma si es SATA o NVMe.
 
-#SSD #Windows11 #hardware #informatica #PCaPunto
+#SSD #Windows11 #hardware #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ El Administrador de tareas te dice si cada disco es SSD o HDD y su modelo exacto
 
 Voz sintética y gráficos propios.
 
-#SSD #Windows11 #hardware #informatica #PCaPunto
+#SSD #Windows11 #hardware #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -34,7 +34,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#SSD #Windows11 #hardware #informatica #PCaPunto
+#SSD #Windows11 #hardware #informatica #PatillaUno
 
 ## Comentario fijado
 

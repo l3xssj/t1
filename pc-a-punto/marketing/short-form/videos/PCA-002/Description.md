@@ -6,7 +6,7 @@ Publicar: lunes 11/01/2027, 19:30.
 
 La respuesta suele estar en tres columnas. Abre el Administrador de tareas justo cuando vaya lento y mira CPU, memoria y disco. La que esté al límite te dice por dónde empezar, antes de gastar nada.
 
-#PClento #Windows11 #trucosPC #informatica #PCaPunto
+#PClento #Windows11 #trucosPC #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Abre el Administrador de tareas justo cuando vaya lento y mira CPU, memoria y di
 
 Voz sintética y gráficos propios.
 
-#PClento #Windows11 #trucosPC #informatica #PCaPunto
+#PClento #Windows11 #trucosPC #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -34,7 +34,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#PClento #Windows11 #trucosPC #informatica #PCaPunto
+#PClento #Windows11 #trucosPC #informatica #PatillaUno
 
 ## Comentario fijado
 

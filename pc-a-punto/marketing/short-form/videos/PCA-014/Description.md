@@ -6,7 +6,7 @@ Publicar: sábado 23/01/2027, 19:30.
 
 El captcha falso que roba contraseñas. Un captcha de verdad nunca te pide abrir Ejecutar ni pegar nada. Si una web te lo pide, ciérrala: es una estafa para instalar un programa que roba contraseñas.
 
-#ciberseguridad #estafa #Windows11 #informatica #PCaPunto
+#ciberseguridad #estafa #Windows11 #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Un captcha de verdad nunca te pide abrir Ejecutar ni pegar nada. Si una web te l
 
 Voz sintética y gráficos propios.
 
-#ciberseguridad #estafa #Windows11 #informatica #PCaPunto
+#ciberseguridad #estafa #Windows11 #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -33,7 +33,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#ciberseguridad #estafa #Windows11 #informatica #PCaPunto
+#ciberseguridad #estafa #Windows11 #informatica #PatillaUno
 
 ## Comentario fijado
 

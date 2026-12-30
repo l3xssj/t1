@@ -32,5 +32,5 @@ Un vídeo al día, a las 19:30. La hora es un punto de partida para probar, no u
 | jueves | 04/02/2027 | [PCA-026](../videos/PCA-026/) | Dos módulos de RAM rinden más que uno | Hardware | 28,1 |
 | viernes | 05/02/2027 | [PCA-027](../videos/PCA-027/) | Si tu disco muere hoy, ¿qué pierdes? | Solución de problemas | 24,5 |
 | sábado | 06/02/2027 | [PCA-028](../videos/PCA-028/) | PC de segunda mano: haz esto antes de pagar | Antes de comprar | 25,6 |
-| domingo | 07/02/2027 | [PCA-029](../videos/PCA-029/) | ¿Qué mejoro primero en mi PC? (necesita la web publicada) | La aplicación | 29,1 |
-| lunes | 08/02/2027 | [PCA-030](../videos/PCA-030/) | PC a Punto: entiende tu PC gratis (necesita la web publicada) | La aplicación | 26,5 |
+| domingo | 07/02/2027 | [PCA-029](../videos/PCA-029/) | ¿Qué mejoro primero en mi PC? (necesita la web publicada) | La aplicación | 28,5 |
+| lunes | 08/02/2027 | [PCA-030](../videos/PCA-030/) | Patilla Uno: mira qué lleva tu PC, gratis (necesita la web publicada) | La aplicación | 26,6 |

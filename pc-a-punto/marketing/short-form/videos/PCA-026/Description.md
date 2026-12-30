@@ -6,7 +6,7 @@ Publicar: jueves 04/02/2027, 19:30.
 
 Si están en las ranuras correctas. Con dos módulos en las ranuras correctas, la memoria usa dos canales. Con cuatro ranuras suelen ser la segunda y la cuarta. Confírmalo en tu manual.
 
-#RAM #dualchannel #montarPC #informatica #PCaPunto
+#RAM #dualchannel #montarPC #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Con dos módulos en las ranuras correctas, la memoria usa dos canales. Con cuatr
 
 Voz sintética y gráficos propios.
 
-#RAM #dualchannel #montarPC #informatica #PCaPunto
+#RAM #dualchannel #montarPC #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -35,7 +35,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#RAM #dualchannel #montarPC #informatica #PCaPunto
+#RAM #dualchannel #montarPC #informatica #PatillaUno
 
 ## Comentario fijado
 

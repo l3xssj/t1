@@ -256,16 +256,16 @@ Y que el dueño quite su cuenta de Microsoft y te lo dé restablecido.
 ## PCA-029. ¿Qué mejoro primero en mi PC?
 
 ¿Qué mejoro primero en mi PC? Vamos a verlo con un ejemplo.
-Esto es PC a Punto. Escribes tus piezas o abres el archivo que guarda DxDiag, y te hace el mapa.
+Esto es Patilla Uno. Escribes tus piezas o abres el archivo que guarda DxDiag, y te hace el mapa.
 En Mejorar salen los consejos por orden. Lo que es gratis va delante.
 ¿Y si quieres un SSD? Te dice si es compatible. Y si le falta un dato, también lo dice.
 No vende piezas ni cobra comisión. Por eso muchas veces responde: no compres nada todavía.
 Es gratis y se abre en el navegador. Tienes el enlace en el perfil.
 
-## PCA-030. PC a Punto: entiende tu PC gratis
+## PCA-030. Patilla Uno: mira qué lleva tu PC, gratis
 
-Una aplicación gratis para entender tu PC. Sin cuenta y sin instalar nada.
-Este es el mapa de tu PC. Lo que falta por saber sale a trazos, y te enseña a averiguarlo.
+Una aplicación gratis que te dice qué lleva tu PC y qué le pasa. Sin instalar nada.
+Se llama Patilla Uno. Te hace un mapa del PC, y lo que falta por saber sale a trazos.
 ¿Va lento? Respondes a unas preguntas y te ordena las causas, con cómo comprobar cada una.
 Tiene catorce guías paso a paso y un glosario para las siglas raras.
 Y saca un informe en PDF para mandárselo a quien te ayude.

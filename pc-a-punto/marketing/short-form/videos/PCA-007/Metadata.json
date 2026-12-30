@@ -18,14 +18,14 @@
   "fps": 30,
   "video": "H.264",
   "audio": "AAC",
-  "bytes": 4359238,
-  "sha256": "50f375c0fb09062f1a9ac7393e97fdfe1a57388b5a860b368fcdc61adc227b04",
+  "bytes": 4356987,
+  "sha256": "bf18761a4bb9a7aa7cb72610d86901823cf3a079b15180a9f04473acbdbd9131",
   "etiquetas": [
     "#Windows11",
     "#TPM",
     "#BIOS",
     "#informatica",
-    "#PCaPunto"
+    "#PatillaUno"
   ],
   "enlace": "guias/tpm.html",
   "fuentes": [

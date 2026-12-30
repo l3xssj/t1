@@ -6,7 +6,7 @@ Publicar: sábado 30/01/2027, 19:30.
 
 Baja una sola opción antes de cambiar de gráfica. Cuando la memoria de la gráfica se llena, el juego pega tirones. Mira la memoria de GPU dedicada y baja las texturas un punto.
 
-#VRAM #PCgaming #GPU #informatica #PCaPunto
+#VRAM #PCgaming #GPU #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Cuando la memoria de la gráfica se llena, el juego pega tirones. Mira la memori
 
 Voz sintética y gráficos propios.
 
-#VRAM #PCgaming #GPU #informatica #PCaPunto
+#VRAM #PCgaming #GPU #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -34,7 +34,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#VRAM #PCgaming #GPU #informatica #PCaPunto
+#VRAM #PCgaming #GPU #informatica #PatillaUno
 
 ## Comentario fijado
 

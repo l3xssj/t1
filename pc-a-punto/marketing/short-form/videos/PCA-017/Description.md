@@ -6,7 +6,7 @@ Publicar: martes 26/01/2027, 19:30.
 
 Windows te dice qué puedes borrar. Recomendaciones de limpieza te enseña qué puedes borrar y cuánto ocupa. Mira dentro de Descargas antes de marcarla y no toques a mano las carpetas de Windows.
 
-#Windows11 #trucosPC #almacenamiento #informatica #PCaPunto
+#Windows11 #trucosPC #almacenamiento #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Recomendaciones de limpieza te enseña qué puedes borrar y cuánto ocupa. Mira 
 
 Voz sintética y gráficos propios.
 
-#Windows11 #trucosPC #almacenamiento #informatica #PCaPunto
+#Windows11 #trucosPC #almacenamiento #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -34,7 +34,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#Windows11 #trucosPC #almacenamiento #informatica #PCaPunto
+#Windows11 #trucosPC #almacenamiento #informatica #PatillaUno
 
 ## Comentario fijado
 

@@ -6,7 +6,7 @@ Publicar: jueves 14/01/2027, 19:30.
 
 No lo preguntes: mídelo con lo que usas tú. Abre lo que usas a la vez y mira cuánta memoria se ocupa. Si te quedas por debajo del 80 %, más RAM no te va a dar velocidad.
 
-#RAM #16GB #PCgaming #informatica #PCaPunto
+#RAM #16GB #PCgaming #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Abre lo que usas a la vez y mira cuánta memoria se ocupa. Si te quedas por deba
 
 Voz sintética y gráficos propios.
 
-#RAM #16GB #PCgaming #informatica #PCaPunto
+#RAM #16GB #PCgaming #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -34,7 +34,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#RAM #16GB #PCgaming #informatica #PCaPunto
+#RAM #16GB #PCgaming #informatica #PatillaUno
 
 ## Comentario fijado
 

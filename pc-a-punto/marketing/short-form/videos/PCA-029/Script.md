@@ -1,6 +1,6 @@
 # PCA-029. ¿Qué mejoro primero en mi PC?
 
-Categoría: La aplicación. Duración: 29,1 s. Se edita en `scripts/2027-01-lanzamiento.mjs`.
+Categoría: La aplicación. Duración: 28,5 s. Se edita en `scripts/2027-01-lanzamiento.mjs`.
 
 ## Escena 1 (0,0 s)
 
@@ -12,27 +12,27 @@ Categoría: La aplicación. Duración: 29,1 s. Se edita en `scripts/2027-01-lanz
 
 **En pantalla:** Primero, tus piezas
 
-**Voz:** Esto es PC a Punto. Escribes tus piezas o abres el archivo que guarda DxDiag, y te hace el mapa.
+**Voz:** Esto es Patilla Uno. Escribes tus piezas o abres el archivo que guarda DxDiag, y te hace el mapa.
 
-## Escena 3 (9,7 s)
+## Escena 3 (9,3 s)
 
 **En pantalla:** Lo gratis va delante
 
 **Voz:** En Mejorar salen los consejos por orden. Lo que es gratis va delante.
 
-## Escena 4 (13,8 s)
+## Escena 4 (13,4 s)
 
 **En pantalla:** ¿Me vale un SSD?
 
 **Voz:** ¿Y si quieres un SSD? Te dice si es compatible. Y si le falta un dato, también lo dice.
 
-## Escena 5 (19,0 s)
+## Escena 5 (18,5 s)
 
 **En pantalla:** No vende piezas. Muchas veces responde: no compres nada
 
 **Voz:** No vende piezas ni cobra comisión. Por eso muchas veces responde: no compres nada todavía.
 
-## Escena 6 (24,3 s)
+## Escena 6 (23,7 s)
 
 **En pantalla:** Gratis, en el navegador. Enlace en el perfil
 

@@ -6,7 +6,7 @@ Publicar: domingo 24/01/2027, 19:30.
 
 Con una herramienta que ya tienes en Windows. DxDiag viene con Windows y guarda en un archivo de texto tu procesador, tu memoria, tu placa y tu gráfica. Borra el nombre del equipo antes de compartirlo.
 
-#Windows11 #hardware #trucosPC #informatica #PCaPunto
+#Windows11 #hardware #trucosPC #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Consejo: borra el nombre del equipo antes de compartir el archivo.
 
 Voz sintética y gráficos propios.
 
-#Windows11 #hardware #trucosPC #informatica #PCaPunto
+#Windows11 #hardware #trucosPC #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -34,7 +34,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#Windows11 #hardware #trucosPC #informatica #PCaPunto
+#Windows11 #hardware #trucosPC #informatica #PatillaUno
 
 ## Comentario fijado
 

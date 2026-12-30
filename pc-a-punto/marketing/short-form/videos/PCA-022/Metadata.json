@@ -18,14 +18,14 @@
   "fps": 30,
   "video": "H.264",
   "audio": "AAC",
-  "bytes": 3825918,
-  "sha256": "095e82f240b452467e841c96df31aac3d6c1752eb82b5e4c41d38cbd723448e2",
+  "bytes": 3826538,
+  "sha256": "1baab917e2aee3ff1a51aed7d8bbccf0a9ca5971515a1f2378b20836a9931817",
   "etiquetas": [
     "#stuttering",
     "#FPS",
     "#PCgaming",
     "#informatica",
-    "#PCaPunto"
+    "#PatillaUno"
   ],
   "enlace": "problemas/pocos-fps.html",
   "fuentes": [

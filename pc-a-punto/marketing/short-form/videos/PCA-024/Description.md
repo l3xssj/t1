@@ -6,7 +6,7 @@ Publicar: martes 02/02/2027, 19:30.
 
 Largo, vatios y conectores. Mide el hueco de la caja, mira los vatios de tu fuente y cuenta los conectores que pide la gráfica. Y nunca uses cables de otra fuente.
 
-#GPU #montarPC #PCgaming #informatica #PCaPunto
+#GPU #montarPC #PCgaming #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Mide el hueco de la caja, mira los vatios de tu fuente y cuenta los conectores q
 
 Voz sintética y gráficos propios.
 
-#GPU #montarPC #PCgaming #informatica #PCaPunto
+#GPU #montarPC #PCgaming #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -34,7 +34,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#GPU #montarPC #PCgaming #informatica #PCaPunto
+#GPU #montarPC #PCgaming #informatica #PatillaUno
 
 ## Comentario fijado
 

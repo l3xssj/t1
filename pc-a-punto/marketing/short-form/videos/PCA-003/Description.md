@@ -6,7 +6,7 @@ Publicar: martes 12/01/2027, 19:30.
 
 Tres cosas que están en el manual de tu placa. Mira en el manual de tu placa si queda una ranura M.2 libre, si admite NVMe, SATA o las dos cosas, y qué puertos SATA se apagan al usarla.
 
-#SSD #NVMe #montarPC #informatica #PCaPunto
+#SSD #NVMe #montarPC #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Mira en el manual de tu placa si queda una ranura M.2 libre, si admite NVMe, SAT
 
 Voz sintética y gráficos propios.
 
-#SSD #NVMe #montarPC #informatica #PCaPunto
+#SSD #NVMe #montarPC #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -34,7 +34,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#SSD #NVMe #montarPC #informatica #PCaPunto
+#SSD #NVMe #montarPC #informatica #PatillaUno
 
 ## Comentario fijado
 

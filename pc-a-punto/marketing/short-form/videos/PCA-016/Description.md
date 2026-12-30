@@ -6,7 +6,7 @@ Publicar: lunes 25/01/2027, 19:30.
 
 Tres palabras que venden muchas gráficas. Que la gráfica trabaje casi al 100 % es normal. Si está a medias y tienes pocos FPS, baja la resolución: si los FPS no suben, no es la gráfica.
 
-#PCgaming #GPU #FPS #informatica #PCaPunto
+#PCgaming #GPU #FPS #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Que la gráfica trabaje casi al 100 % es normal. Si está a medias y tienes poco
 
 Voz sintética y gráficos propios.
 
-#PCgaming #GPU #FPS #informatica #PCaPunto
+#PCgaming #GPU #FPS #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -34,7 +34,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#PCgaming #GPU #FPS #informatica #PCaPunto
+#PCgaming #GPU #FPS #informatica #PatillaUno
 
 ## Comentario fijado
 

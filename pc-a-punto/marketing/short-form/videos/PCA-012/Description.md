@@ -6,7 +6,7 @@ Publicar: jueves 21/01/2027, 19:30.
 
 Ni aunque quieras: no entra. La muesca está en otro sitio y cada placa admite un solo tipo. Mira la velocidad en el Administrador de tareas para saber cuál tienes.
 
-#RAM #DDR5 #montarPC #informatica #PCaPunto
+#RAM #DDR5 #montarPC #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ La muesca está en otro sitio y cada placa admite un solo tipo. Mira la velocida
 
 Voz sintética y gráficos propios.
 
-#RAM #DDR5 #montarPC #informatica #PCaPunto
+#RAM #DDR5 #montarPC #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -34,7 +34,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#RAM #DDR5 #montarPC #informatica #PCaPunto
+#RAM #DDR5 #montarPC #informatica #PatillaUno
 
 ## Comentario fijado
 

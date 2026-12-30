@@ -18,14 +18,14 @@
   "fps": 30,
   "video": "H.264",
   "audio": "AAC",
-  "bytes": 3872877,
-  "sha256": "9992dbc9e2078888416b629717da866fe87f129c5351db4ca3cb04d72c041a45",
+  "bytes": 3868114,
+  "sha256": "882cd79dfbd2fe35e21b9d38628cf0f5f720ed473f9f79b4c3a69d8d85721427",
   "etiquetas": [
     "#Windows10",
     "#Windows11",
     "#seguridad",
     "#informatica",
-    "#PCaPunto"
+    "#PatillaUno"
   ],
   "enlace": "guias/windows-10-parches.html",
   "fuentes": [

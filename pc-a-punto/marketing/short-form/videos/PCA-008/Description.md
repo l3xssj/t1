@@ -6,7 +6,7 @@ Publicar: domingo 17/01/2027, 19:30.
 
 Windows no siempre pone los hercios que compraste. En Configuración, Sistema, Pantalla, Pantalla avanzada eliges la frecuencia. Si no sale la tuya, revisa el cable y dónde lo has conectado.
 
-#monitor #144Hz #PCgaming #informatica #PCaPunto
+#monitor #144Hz #PCgaming #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Sé sincero: ¿lo tenías a 60?
 
 Voz sintética y gráficos propios.
 
-#monitor #144Hz #PCgaming #informatica #PCaPunto
+#monitor #144Hz #PCgaming #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -33,7 +33,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#monitor #144Hz #PCgaming #informatica #PCaPunto
+#monitor #144Hz #PCgaming #informatica #PatillaUno
 
 ## Comentario fijado
 

@@ -18,14 +18,14 @@
   "fps": 30,
   "video": "H.264",
   "audio": "AAC",
-  "bytes": 3482728,
-  "sha256": "f70fe9b648dc2d6ff859af018b8c13f353d04dfaa6cbad6069643358b2741399",
+  "bytes": 3482656,
+  "sha256": "23fc268900b2565962539b99674638a1dc9f754a31e694ca2f33c9b308606ba6",
   "etiquetas": [
     "#NVMe",
     "#M2",
     "#SSD",
     "#informatica",
-    "#PCaPunto"
+    "#PatillaUno"
   ],
   "enlace": "guias/que-ssd-es-compatible.html",
   "fuentes": [

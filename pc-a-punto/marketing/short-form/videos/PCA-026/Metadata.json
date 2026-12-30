@@ -18,14 +18,14 @@
   "fps": 30,
   "video": "H.264",
   "audio": "AAC",
-  "bytes": 4649440,
-  "sha256": "a69e114ac8ba3d30947c97e38575c3b179a487933bfcd416e7859f8aede592ca",
+  "bytes": 4647490,
+  "sha256": "3a495d0f5931685f2b42cfe8050266b9c7cad79847b54722df2280502107035e",
   "etiquetas": [
     "#RAM",
     "#dualchannel",
     "#montarPC",
     "#informatica",
-    "#PCaPunto"
+    "#PatillaUno"
   ],
   "enlace": "guias/comprobar-ram.html",
   "fuentes": [

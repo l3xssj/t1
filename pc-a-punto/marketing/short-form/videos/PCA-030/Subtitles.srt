@@ -1,67 +1,67 @@
 1
-00:00:00,112 --> 00:00:01,226
-Una aplicación gratis
+00:00:00,111 --> 00:00:01,713
+Una aplicación gratis que te dice
 
 2
-00:00:01,226 --> 00:00:02,604
-para entender tu PC.
+00:00:01,713 --> 00:00:03,493
+qué lleva tu PC y qué le pasa.
 
 3
-00:00:02,604 --> 00:00:04,651
-Sin cuenta y sin instalar nada.
+00:00:03,493 --> 00:00:04,847
+Sin instalar nada.
 
 4
-00:00:04,651 --> 00:00:06,504
-Este es el mapa de tu PC.
+00:00:04,847 --> 00:00:06,237
+Se llama Patilla Uno.
 
 5
-00:00:06,504 --> 00:00:08,361
-Lo que falta por saber sale a trazos,
+00:00:06,237 --> 00:00:07,640
+Te hace un mapa del PC,
 
 6
-00:00:08,361 --> 00:00:09,905
-y te enseña a averiguarlo.
+00:00:07,640 --> 00:00:10,011
+y lo que falta por saber sale a trazos.
 
 7
-00:00:09,905 --> 00:00:10,721
+00:00:10,011 --> 00:00:10,844
 ¿Va lento?
 
 8
-00:00:10,721 --> 00:00:12,107
+00:00:10,844 --> 00:00:12,265
 Respondes a unas preguntas
 
 9
-00:00:12,107 --> 00:00:13,314
+00:00:12,265 --> 00:00:13,437
 y te ordena las causas,
 
 10
-00:00:13,314 --> 00:00:15,209
+00:00:13,437 --> 00:00:15,335
 con cómo comprobar cada una.
 
 11
-00:00:15,209 --> 00:00:16,811
+00:00:15,335 --> 00:00:16,957
 Tiene catorce guías paso a paso
 
 12
-00:00:16,811 --> 00:00:19,113
+00:00:16,957 --> 00:00:19,179
 y un glosario para las siglas raras.
 
 13
-00:00:19,113 --> 00:00:20,355
+00:00:19,179 --> 00:00:20,445
 Y saca un informe en PDF
 
 14
-00:00:20,355 --> 00:00:22,098
+00:00:20,445 --> 00:00:22,225
 para mandárselo a quien te ayude.
 
 15
-00:00:22,098 --> 00:00:23,004
+00:00:22,225 --> 00:00:23,119
 Lo que escribes se queda
 
 16
-00:00:23,004 --> 00:00:23,989
+00:00:23,119 --> 00:00:24,088
 en tu navegador.
 
 17
-00:00:23,989 --> 00:00:25,962
+00:00:24,088 --> 00:00:26,119
 Tienes el enlace en el perfil.

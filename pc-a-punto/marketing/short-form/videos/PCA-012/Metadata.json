@@ -18,14 +18,14 @@
   "fps": 30,
   "video": "H.264",
   "audio": "AAC",
-  "bytes": 4611914,
-  "sha256": "9b8217536779748f8f7e4967b6240c9aa1a98f789061d9fb89321b1a3cfddffe",
+  "bytes": 4611498,
+  "sha256": "e14864eb886803ae2a7c6c38e81ca658eaf8c6a9decf5d4c7de99a0770568392",
   "etiquetas": [
     "#RAM",
     "#DDR5",
     "#montarPC",
     "#informatica",
-    "#PCaPunto"
+    "#PatillaUno"
   ],
   "enlace": "guias/comprobar-ram.html",
   "fuentes": [

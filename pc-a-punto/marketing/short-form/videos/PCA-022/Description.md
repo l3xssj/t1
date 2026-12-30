@@ -6,7 +6,7 @@ Publicar: domingo 31/01/2027, 19:30.
 
 El contador enseña la media, no los parones. El contador enseña la media. Una sola imagen que tarda mucho más que las demás ya se nota. Prueba estas cuatro cosas, en orden.
 
-#stuttering #FPS #PCgaming #informatica #PCaPunto
+#stuttering #FPS #PCgaming #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ El contador enseña la media. Una sola imagen que tarda mucho más que las demá
 
 Voz sintética y gráficos propios.
 
-#stuttering #FPS #PCgaming #informatica #PCaPunto
+#stuttering #FPS #PCgaming #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -35,7 +35,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#stuttering #FPS #PCgaming #informatica #PCaPunto
+#stuttering #FPS #PCgaming #informatica #PatillaUno
 
 ## Comentario fijado
 

@@ -1,5 +1,5 @@
-Una aplicación gratis para entender tu PC. Sin cuenta y sin instalar nada.
-Este es el mapa de tu PC. Lo que falta por saber sale a trazos, y te enseña a averiguarlo.
+Una aplicación gratis que te dice qué lleva tu PC y qué le pasa. Sin instalar nada.
+Se llama Patilla Uno. Te hace un mapa del PC, y lo que falta por saber sale a trazos.
 ¿Va lento? Respondes a unas preguntas y te ordena las causas, con cómo comprobar cada una.
 Tiene catorce guías paso a paso y un glosario para las siglas raras.
 Y saca un informe en PDF para mandárselo a quien te ayude.

@@ -18,14 +18,14 @@
   "fps": 30,
   "video": "H.264",
   "audio": "AAC",
-  "bytes": 4089408,
-  "sha256": "4b9f748548ac6ef052002a1961f5b2c512eeb6377e43a97e189b5dc91f0cfa5f",
+  "bytes": 4088175,
+  "sha256": "28ab813516a7df072d5b77e0a8caf5ba2a201b75a808221a6de863b5f8cc38bd",
   "etiquetas": [
     "#SSD",
     "#HDD",
     "#hardware",
     "#informatica",
-    "#PCaPunto"
+    "#PatillaUno"
   ],
   "enlace": "guias/diferencia-ssd-y-hdd.html",
   "fuentes": [

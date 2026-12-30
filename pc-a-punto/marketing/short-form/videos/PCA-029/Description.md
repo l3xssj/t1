@@ -4,21 +4,21 @@ Publicar: domingo 07/02/2027, 19:30. **Antes hay que publicar la web: el vídeo 
 
 ## TikTok
 
-Te lo ordena según tu equipo, y lo gratis va delante. Escribes tus piezas y PC a Punto te ordena qué mirar primero. Lo gratis va delante y, si falta un dato, te lo dice.
+Te lo ordena según tu equipo, y lo gratis va delante. Escribes tus piezas y Patilla Uno te ordena qué mirar primero. Lo gratis va delante y, si falta un dato, te lo dice.
 
-#PCgaming #hardware #Windows11 #informatica #PCaPunto
+#PCgaming #hardware #Windows11 #informatica #PatillaUno
 
 ## Instagram Reels
 
 Te lo ordena según tu equipo, y lo gratis va delante.
 
-Escribes tus piezas y PC a Punto te ordena qué mirar primero. Lo gratis va delante y, si falta un dato, te lo dice.
+Escribes tus piezas y Patilla Uno te ordena qué mirar primero. Lo gratis va delante y, si falta un dato, te lo dice.
 
 ¿Qué te ha salido el primero de la lista?
 
 Voz sintética y gráficos propios.
 
-#PCgaming #hardware #Windows11 #informatica #PCaPunto
+#PCgaming #hardware #Windows11 #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -26,11 +26,11 @@ Voz sintética y gráficos propios.
 
 Título: ¿Qué mejoro primero en mi PC?
 
-Te lo ordena según tu equipo, y lo gratis va delante. Escribes tus piezas y PC a Punto te ordena qué mirar primero. Lo gratis va delante y, si falta un dato, te lo dice.
+Te lo ordena según tu equipo, y lo gratis va delante. Escribes tus piezas y Patilla Uno te ordena qué mirar primero. Lo gratis va delante y, si falta un dato, te lo dice.
 
 Voz sintética y gráficos propios.
 
-#PCgaming #hardware #Windows11 #informatica #PCaPunto
+#PCgaming #hardware #Windows11 #informatica #PatillaUno
 
 ## Comentario fijado
 

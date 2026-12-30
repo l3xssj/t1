@@ -6,7 +6,7 @@ Publicar: lunes 18/01/2027, 19:30.
 
 Casi seguro que no está roto. Un disco nuevo viene sin preparar y el Explorador no lo enseña. Se prepara en Administración de discos. Si ya tenía archivos, no sigas: se borrarían.
 
-#SSD #Windows11 #montarPC #informatica #PCaPunto
+#SSD #Windows11 #montarPC #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Un disco nuevo viene sin preparar y el Explorador no lo enseña. Se prepara en A
 
 Voz sintética y gráficos propios.
 
-#SSD #Windows11 #montarPC #informatica #PCaPunto
+#SSD #Windows11 #montarPC #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -33,7 +33,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#SSD #Windows11 #montarPC #informatica #PCaPunto
+#SSD #Windows11 #montarPC #informatica #PatillaUno
 
 ## Comentario fijado
 

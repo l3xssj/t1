@@ -6,7 +6,7 @@ Publicar: sábado 16/01/2027, 19:30.
 
 Puede que lo tengas y esté apagado. Con tpm.msc ves si tienes TPM 2.0. Si no aparece, puede estar apagado en la BIOS con otro nombre: PTT en Intel y fTPM en AMD.
 
-#Windows11 #TPM #BIOS #informatica #PCaPunto
+#Windows11 #TPM #BIOS #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ Con tpm.msc ves si tienes TPM 2.0. Si no aparece, puede estar apagado en la BIOS
 
 Voz sintética y gráficos propios.
 
-#Windows11 #TPM #BIOS #informatica #PCaPunto
+#Windows11 #TPM #BIOS #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -35,7 +35,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#Windows11 #TPM #BIOS #informatica #PCaPunto
+#Windows11 #TPM #BIOS #informatica #PatillaUno
 
 ## Comentario fijado
 

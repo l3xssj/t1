@@ -12,20 +12,20 @@
     "youtube": null
   },
   "requisito": "Antes hay que publicar la web: el vídeo dice que el enlace está en el perfil",
-  "duracion": 29.09,
+  "duracion": 28.55,
   "ancho": 1080,
   "alto": 1920,
   "fps": 30,
   "video": "H.264",
   "audio": "AAC",
-  "bytes": 8388160,
-  "sha256": "47fee8cc5bee731ae8253cc0bc991c58e8b07193c4cd424a52f3eff0804d30d2",
+  "bytes": 8353730,
+  "sha256": "ed1f2eec9091b472ea7736c003d20f6e5c59bda899a1508925f67ff90f917da2",
   "etiquetas": [
     "#PCgaming",
     "#hardware",
     "#Windows11",
     "#informatica",
-    "#PCaPunto"
+    "#PatillaUno"
   ],
   "enlace": "app/#/mejorar",
   "fuentes": [],

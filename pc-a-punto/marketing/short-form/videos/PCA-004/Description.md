@@ -6,7 +6,7 @@ Publicar: miércoles 13/01/2027, 19:30.
 
 La forma es una cosa y el idioma, otra. M.2 es la forma de la pieza. SATA y NVMe son dos maneras de hablar con el PC, y tu ranura tiene que entender la del disco que compres.
 
-#NVMe #M2 #SSD #informatica #PCaPunto
+#NVMe #M2 #SSD #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ M.2 es la forma de la pieza. SATA y NVMe son dos maneras de hablar con el PC, y 
 
 Voz sintética y gráficos propios.
 
-#NVMe #M2 #SSD #informatica #PCaPunto
+#NVMe #M2 #SSD #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -34,7 +34,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#NVMe #M2 #SSD #informatica #PCaPunto
+#NVMe #M2 #SSD #informatica #PatillaUno
 
 ## Comentario fijado
 

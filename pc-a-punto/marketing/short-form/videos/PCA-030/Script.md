@@ -1,26 +1,26 @@
-# PCA-030. PC a Punto: entiende tu PC gratis
+# PCA-030. Patilla Uno: mira qué lleva tu PC, gratis
 
-Categoría: La aplicación. Duración: 26,5 s. Se edita en `scripts/2027-01-lanzamiento.mjs`.
+Categoría: La aplicación. Duración: 26,6 s. Se edita en `scripts/2027-01-lanzamiento.mjs`.
 
 ## Escena 1 (0,0 s)
 
-**En pantalla:** Entiende tu PC, gratis
+**En pantalla:** Mira qué lleva tu PC, gratis
 
-**Voz:** Una aplicación gratis para entender tu PC. Sin cuenta y sin instalar nada.
+**Voz:** Una aplicación gratis que te dice qué lleva tu PC y qué le pasa. Sin instalar nada.
 
-## Escena 2 (4,5 s)
+## Escena 2 (4,7 s)
 
 **En pantalla:** El mapa de tu PC
 
-**Voz:** Este es el mapa de tu PC. Lo que falta por saber sale a trazos, y te enseña a averiguarlo.
+**Voz:** Se llama Patilla Uno. Te hace un mapa del PC, y lo que falta por saber sale a trazos.
 
-## Escena 3 (9,8 s)
+## Escena 3 (9,9 s)
 
 **En pantalla:** ¿Va lento?
 
 **Voz:** ¿Va lento? Respondes a unas preguntas y te ordena las causas, con cómo comprobar cada una.
 
-## Escena 4 (15,1 s)
+## Escena 4 (15,2 s)
 
 **En pantalla:** Guías paso a paso
 
@@ -32,7 +32,7 @@ Categoría: La aplicación. Duración: 26,5 s. Se edita en `scripts/2027-01-lanz
 
 **Voz:** Y saca un informe en PDF para mandárselo a quien te ayude.
 
-## Escena 6 (22,0 s)
+## Escena 6 (22,1 s)
 
 **En pantalla:** Lo que escribes se queda en tu navegador. Enlace en el perfil
 

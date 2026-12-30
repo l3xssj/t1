@@ -6,7 +6,7 @@ Publicar: viernes 15/01/2027, 19:30.
 
 Se quita en dos minutos y no se desinstala nada. En Aplicaciones de inicio ves qué se abre solo al encender. Deshabilita lo que no necesites: no se borra nada y puedes volver atrás.
 
-#Windows11 #PClento #trucosPC #informatica #PCaPunto
+#Windows11 #PClento #trucosPC #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ En Aplicaciones de inicio ves qué se abre solo al encender. Deshabilita lo que 
 
 Voz sintética y gráficos propios.
 
-#Windows11 #PClento #trucosPC #informatica #PCaPunto
+#Windows11 #PClento #trucosPC #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -34,7 +34,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#Windows11 #PClento #trucosPC #informatica #PCaPunto
+#Windows11 #PClento #trucosPC #informatica #PatillaUno
 
 ## Comentario fijado
 

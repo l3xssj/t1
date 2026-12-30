@@ -148,6 +148,6 @@
 
 - La propia aplicación, edición gratuita. Las pantallas son capturas reales con el PC de ejemplo.
 
-## PCA-030. PC a Punto: entiende tu PC gratis
+## PCA-030. Patilla Uno: mira qué lleva tu PC, gratis
 
 - La propia aplicación, edición gratuita. Las pantallas son capturas reales con el PC de ejemplo.

@@ -6,7 +6,7 @@ Publicar: jueves 28/01/2027, 19:30.
 
 De ella depende lo que puedes ampliar. En msinfo32 salen el fabricante y el modelo de tu placa. Con eso encuentras el manual, y en el manual está lo que puedes ampliar.
 
-#placabase #hardware #montarPC #informatica #PCaPunto
+#placabase #hardware #montarPC #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,7 +18,7 @@ En msinfo32 salen el fabricante y el modelo de tu placa. Con eso encuentras el m
 
 Voz sintética y gráficos propios.
 
-#placabase #hardware #montarPC #informatica #PCaPunto
+#placabase #hardware #montarPC #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
@@ -33,7 +33,7 @@ Fuentes consultadas:
 
 Voz sintética y gráficos propios.
 
-#placabase #hardware #montarPC #informatica #PCaPunto
+#placabase #hardware #montarPC #informatica #PatillaUno
 
 ## Comentario fijado
 

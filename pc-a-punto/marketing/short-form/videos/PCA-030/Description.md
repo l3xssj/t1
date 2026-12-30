@@ -1,4 +1,4 @@
-# PCA-030. PC a Punto: entiende tu PC gratis
+# PCA-030. Patilla Uno: mira qué lleva tu PC, gratis
 
 Publicar: lunes 08/02/2027, 19:30. **Antes hay que publicar la web: el vídeo dice que el enlace está en el perfil.**
 
@@ -6,7 +6,7 @@ Publicar: lunes 08/02/2027, 19:30. **Antes hay que publicar la web: el vídeo di
 
 Sin cuenta y sin instalar nada. El mapa de tu PC, un diagnóstico paso a paso, catorce guías, un glosario y un informe en PDF. Lo que escribes se queda en tu navegador.
 
-#PCgaming #Windows11 #hardware #informatica #PCaPunto
+#PCgaming #Windows11 #hardware #informatica #PatillaUno
 
 ## Instagram Reels
 
@@ -18,19 +18,19 @@ El mapa de tu PC, un diagnóstico paso a paso, catorce guías, un glosario y un 
 
 Voz sintética y gráficos propios.
 
-#PCgaming #Windows11 #hardware #informatica #PCaPunto
+#PCgaming #Windows11 #hardware #informatica #PatillaUno
 
 (Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
 
 ## YouTube Shorts
 
-Título: PC a Punto: entiende tu PC gratis
+Título: Patilla Uno: mira qué lleva tu PC, gratis
 
 Sin cuenta y sin instalar nada. El mapa de tu PC, un diagnóstico paso a paso, catorce guías, un glosario y un informe en PDF. Lo que escribes se queda en tu navegador.
 
 Voz sintética y gráficos propios.
 
-#PCgaming #Windows11 #hardware #informatica #PCaPunto
+#PCgaming #Windows11 #hardware #informatica #PatillaUno
 
 ## Comentario fijado
 
