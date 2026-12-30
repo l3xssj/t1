@@ -9,13 +9,13 @@ Se revisa el MP4 terminado, no el de trabajo: que se decodifique entero, formato
 | Vídeo | Segundos | MB | Volumen (LUFS) | Voz entendida | Desfase típico | Resultado |
 |---|---|---|---|---|---|---|
 | PCA-001 | 24,0 | 4,8 | -15,1 | 97 % | 0,08 s | Correcto |
-| PCA-002 | 27,5 | 4,6 | -15,4 | 94 % | 0,05 s | Correcto |
+| PCA-002 | 27,5 | 4,5 | -15,4 | 94 % | 0,05 s | Correcto |
 | PCA-003 | 28,7 | 3,8 | -15,6 | 95 % | 0,10 s | Correcto |
 | PCA-004 | 28,5 | 3,5 | -15,4 | 92 % | 0,07 s | Correcto |
 | PCA-005 | 29,4 | 4,7 | -15,8 | 90 % | 0,02 s | Correcto |
 | PCA-006 | 25,5 | 4,9 | -15,6 | 90 % | 0,07 s | Correcto |
 | PCA-007 | 27,9 | 4,4 | -15,7 | 95 % | 0,05 s | Correcto |
-| PCA-008 | 26,8 | 3,8 | -15,9 | 88 % | 0,09 s | Correcto |
+| PCA-008 | 26,8 | 3,9 | -15,9 | 88 % | 0,09 s | Correcto |
 | PCA-009 | 29,1 | 4,8 | -15,3 | 97 % | 0,07 s | Correcto |
 | PCA-010 | 27,9 | 3,9 | -15,6 | 99 % | 0,07 s | Correcto |
 | PCA-011 | 27,2 | 4,1 | -15,2 | 97 % | 0,08 s | Correcto |
@@ -36,8 +36,8 @@ Se revisa el MP4 terminado, no el de trabajo: que se decodifique entero, formato
 | PCA-026 | 28,1 | 4,6 | -15,7 | 89 % | 0,07 s | Correcto |
 | PCA-027 | 24,5 | 3,1 | -15,9 | 93 % | 0,08 s | Correcto |
 | PCA-028 | 25,6 | 3,9 | -15,9 | 93 % | 0,04 s | Correcto |
-| PCA-029 | 29,1 | 8,4 | -15,6 | 90 % | 0,05 s | Correcto |
-| PCA-030 | 26,5 | 8,9 | -15,7 | 90 % | 0,09 s | Correcto |
+| PCA-029 | 28,6 | 8,4 | -15,6 | 95 % | 0,04 s | Correcto |
+| PCA-030 | 26,6 | 8,8 | -15,7 | 86 % | 0,10 s | Correcto |
 
 Además se miraron fotogramas de todas las escenas de los 30 vídeos y se pasó un corrector ortográfico en español a guiones, rótulos y descripciones.
 

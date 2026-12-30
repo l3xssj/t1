@@ -24,7 +24,8 @@
 | Navegador (Chromium): aplicación gratis y completa | 36 de 36 |
 | Web: páginas, enlaces y ancho de móvil pequeño | 37 páginas sin errores, 647 enlaces internos correctos |
 | Revisión técnica de los 30 MP4 terminados | 30 de 30 ([detalle](marketing/short-form/reports/2027-01-revision-tecnica.md)) |
-| Fotogramas de los 30 MP4 terminados | Vistos 4 por vídeo; antes, uno de cada escena |
+| Fotogramas de los 30 MP4 terminados | Vistos uno por vídeo y todas las portadas con el nombre nuevo; antes, uno de cada escena |
+| Nombre anterior | No queda en la aplicación, la web, los textos ni los vídeos |
 | Ortografía en español de guiones, rótulos y documentos | Sin faltas |
 
 ### Fallos encontrados y corregidos
