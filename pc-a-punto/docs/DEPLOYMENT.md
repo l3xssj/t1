@@ -49,6 +49,6 @@ Cada publicación es un cambio en Git. Para deshacer, vuelve a subir la versión
 ## Cambiar el nombre
 
 1. `src/marca/marca.ts`, en `MARCA.nombre`.
-2. `producto/LEEME.txt` y `producto/LICENCIA.txt`.
+2. Buscar el nombre viejo en `src/`, `sitio/`, `producto/`, `herramientas/`, `pruebas/` y los documentos, y cambiarlo. También el nombre de los archivos `Patilla-Uno`.
 3. Los guiones 29 y 30, donde la voz dice el nombre. El rótulo de los vídeos cambia solo.
 4. Construir y volver a generar los vídeos: unos 10 minutos de máquina. **Hazlo antes de publicar el primero.**

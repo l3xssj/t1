@@ -17,6 +17,7 @@ He pasado los 30 vídeos por un programa que transcribe audio. La mayor parte de
 | PCA-011 | 20 | **tires, sirve** | «tides si ir ver» |
 | PCA-018 | 19 | **heredado** | «de dado» |
 | PCA-024 | 9 | **vatios** | «batidos» |
-| PCA-030 | 3 | **sin cuenta** | «50» |
+| PCA-030 | 12 | **causas** | «cosas» |
+| PCA-030 | 17 | **siglas** | «islas» |
 
 Los seis primeros son los importantes, porque están en la primera frase. Si alguno te suena mal, dime el vídeo y la palabra: se cambia en el guion o en `voiceovers/pronunciacion.json` y se vuelve a generar.
