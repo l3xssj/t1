@@ -2,7 +2,7 @@
 
 Una aplicación que te dice **qué lleva tu PC, qué le pasa y qué te conviene hacer**, con palabras normales. Gratis para la duda de hoy; 14,90 € la versión completa.
 
-**Estado a 30 de diciembre de 2026:** la aplicación, la web y los 30 vídeos están hechos y probados. **Nada está publicado ni a la venta.** Antes se llamaba «PC a Punto»; la carpeta conserva ese nombre.
+**Estado a 30 de diciembre de 2026:** la aplicación, la web y los 30 vídeos están hechos y probados. La web está subida al repositorio público [patilla-uno](https://github.com/l3xssj/patilla-uno); **falta activar GitHub Pages** para que abra en https://l3xssj.github.io/patilla-uno/. **Los vídeos no están publicados y no hay nada a la venta.** Antes se llamaba «PC a Punto»; la carpeta conserva ese nombre.
 
 | Quiero… | Abre |
 |---|---|

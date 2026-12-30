@@ -6,7 +6,7 @@ Abre este repositorio y copia la frase que toque:
 
 > Lee `pc-a-punto/NEXT_SESSION.md` y sigue con la primera tarea pendiente de `pc-a-punto/TASKS.md`.
 
-> Publica Patilla Uno en un repositorio nuevo llamado patilla-uno y añade los enlaces a los textos de los vídeos.
+> Ya he activado GitHub Pages en patilla-uno. Comprueba que la web funciona.
 
 > Estos son los datos de mis vídeos: ___. ¿Qué cambiamos? Prepara el lote de febrero.
 
@@ -17,7 +17,7 @@ Abre este repositorio y copia la frase que toque:
 | Parte | Estado |
 |---|---|
 | Aplicación gratis y completa | Hecha y probada |
-| Web | Hecha, sin publicar |
+| Web | Subida a `l3xssj/patilla-uno`. Falta activar GitHub Pages |
 | Venta | Preparada y apagada |
 | 30 vídeos | Hechos y revisados, sin publicar |
 | Documentos | Hechos |

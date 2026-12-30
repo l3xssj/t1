@@ -6,6 +6,8 @@ Publicar: domingo 07/02/2027, 19:30. **Antes hay que publicar la web: el vídeo 
 
 Te lo ordena según tu equipo, y lo gratis va delante. Escribes tus piezas y Patilla Uno te ordena qué mirar primero. Lo gratis va delante y, si falta un dato, te lo dice.
 
+Enlace en el perfil.
+
 #PCgaming #hardware #Windows11 #informatica #PatillaUno
 
 ## Instagram Reels
@@ -15,6 +17,8 @@ Te lo ordena según tu equipo, y lo gratis va delante.
 Escribes tus piezas y Patilla Uno te ordena qué mirar primero. Lo gratis va delante y, si falta un dato, te lo dice.
 
 ¿Qué te ha salido el primero de la lista?
+
+Enlace en el perfil.
 
 Voz sintética y gráficos propios.
 
@@ -27,6 +31,8 @@ Voz sintética y gráficos propios.
 Título: ¿Qué mejoro primero en mi PC?
 
 Te lo ordena según tu equipo, y lo gratis va delante. Escribes tus piezas y Patilla Uno te ordena qué mirar primero. Lo gratis va delante y, si falta un dato, te lo dice.
+
+Guía paso a paso: https://l3xssj.github.io/patilla-uno/app/#/mejorar
 
 Voz sintética y gráficos propios.
 

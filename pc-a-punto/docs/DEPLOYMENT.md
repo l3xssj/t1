@@ -1,14 +1,14 @@
 # Publicar
 
-**Nada está publicado.** Hace falta tu permiso y que compruebes el nombre en el registro de marcas.
+La web está en el repositorio público [l3xssj/patilla-uno](https://github.com/l3xssj/patilla-uno), rama `main`, desde el 30 de diciembre de 2026. **Falta un paso tuyo:** en [Settings → Pages](https://github.com/l3xssj/patilla-uno/settings/pages), elige *Deploy from a branch*, rama `main`, carpeta `/ (root)` y pulsa *Save*. Un par de minutos después abre en https://l3xssj.github.io/patilla-uno/.
 
 ## Dónde
 
-Opción recomendada: un repositorio público nuevo solo para esta web, con GitHub Pages. Cuesta 0 € y deja el código en privado. Otra opción es una carpeta dentro de `cuadrantia`, como Roofyear, pero mezcla tres negocios bajo la misma dirección.
+Un repositorio público solo para esta web, con GitHub Pages. Cuesta 0 € y deja el código en privado.
 
-## Pasos
+## Pasos para publicar un cambio
 
-1. Escribe la dirección final en `config.json`, en `web`. Sin barra al final.
+1. La dirección está en `config.json`, en `web`. Sin barra al final.
 2. Construye y comprueba:
 
 ```bash
@@ -19,8 +19,8 @@ npm ci
 npm run comprobar
 ```
 
-3. Sube **solo** el contenido de `dist/web/`. No subas `dist/producto/`: es lo que se vende.
-4. En GitHub: Settings → Pages → rama `main`, carpeta raíz.
+3. Copia **solo** el contenido de `dist/web/` a `patilla-uno` y súbelo a `main`. Conserva allí `README.md` y `.nojekyll`. No subas `dist/producto/`: es lo que se vende.
+4. Espera un par de minutos.
 5. Abre la dirección y prueba la portada, la aplicación, una guía y el móvil.
 6. Regenera los textos de los vídeos para que incluyan los enlaces, desde `marketing/short-form/`:
 

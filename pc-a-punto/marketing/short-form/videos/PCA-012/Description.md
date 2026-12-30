@@ -6,6 +6,8 @@ Publicar: jueves 21/01/2027, 19:30.
 
 Ni aunque quieras: no entra. La muesca está en otro sitio y cada placa admite un solo tipo. Mira la velocidad en el Administrador de tareas para saber cuál tienes.
 
+Guía completa en el enlace del perfil.
+
 #RAM #DDR5 #montarPC #informatica #PatillaUno
 
 ## Instagram Reels
@@ -15,6 +17,8 @@ Ni aunque quieras: no entra.
 La muesca está en otro sitio y cada placa admite un solo tipo. Mira la velocidad en el Administrador de tareas para saber cuál tienes.
 
 ¿DDR4 o DDR5? Mira la velocidad y ponla aquí.
+
+Guía completa en el enlace del perfil.
 
 Voz sintética y gráficos propios.
 
@@ -27,6 +31,8 @@ Voz sintética y gráficos propios.
 Título: DDR4 y DDR5 no se pueden mezclar
 
 Ni aunque quieras: no entra. La muesca está en otro sitio y cada placa admite un solo tipo. Mira la velocidad en el Administrador de tareas para saber cuál tienes.
+
+Guía paso a paso: https://l3xssj.github.io/patilla-uno/guias/comprobar-ram.html?utm_source=youtube&utm_medium=short&utm_campaign=pca-012
 
 Fuentes consultadas:
 - Kingston: DDR4 y DDR5: diferencias y compatibilidad

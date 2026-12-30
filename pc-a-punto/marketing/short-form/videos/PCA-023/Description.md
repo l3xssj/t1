@@ -6,6 +6,8 @@ Publicar: lunes 01/02/2027, 19:30.
 
 Y por qué no es lo mismo que generar fotogramas. El escalado dibuja a menos resolución y reconstruye la imagen. Generar fotogramas es otra cosa: se ve más fluido, pero no responde antes.
 
+Guía completa en el enlace del perfil.
+
 #DLSS #FSR #PCgaming #informatica #PatillaUno
 
 ## Instagram Reels
@@ -15,6 +17,8 @@ Y por qué no es lo mismo que generar fotogramas.
 El escalado dibuja a menos resolución y reconstruye la imagen. Generar fotogramas es otra cosa: se ve más fluido, pero no responde antes.
 
 ¿Juegas en Calidad, Equilibrado o Rendimiento?
+
+Guía completa en el enlace del perfil.
 
 Voz sintética y gráficos propios.
 
@@ -27,6 +31,8 @@ Voz sintética y gráficos propios.
 Título: DLSS y FSR: más FPS casi sin perder imagen
 
 Y por qué no es lo mismo que generar fotogramas. El escalado dibuja a menos resolución y reconstruye la imagen. Generar fotogramas es otra cosa: se ve más fluido, pero no responde antes.
+
+Guía paso a paso: https://l3xssj.github.io/patilla-uno/glosario.html#dlss
 
 Fuentes consultadas:
 - NVIDIA: Tecnología DLSS y gráficas compatibles

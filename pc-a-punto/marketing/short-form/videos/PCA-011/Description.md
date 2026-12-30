@@ -6,6 +6,8 @@ Publicar: miércoles 20/01/2027, 19:30.
 
 Dentro hay una aguja corriendo de un lado a otro. Un disco duro busca cada archivo con una aguja que se mueve. Un SSD va directo al dato. Por eso cambia tanto el arranque.
 
+Guía completa en el enlace del perfil.
+
 #SSD #HDD #hardware #informatica #PatillaUno
 
 ## Instagram Reels
@@ -15,6 +17,8 @@ Dentro hay una aguja corriendo de un lado a otro.
 Un disco duro busca cada archivo con una aguja que se mueve. Un SSD va directo al dato. Por eso cambia tanto el arranque.
 
 ¿Tu PC sigue arrancando desde un disco duro?
+
+Guía completa en el enlace del perfil.
 
 Voz sintética y gráficos propios.
 
@@ -27,6 +31,8 @@ Voz sintética y gráficos propios.
 Título: Por esto tu PC viejo tarda tanto en encender
 
 Dentro hay una aguja corriendo de un lado a otro. Un disco duro busca cada archivo con una aguja que se mueve. Un SSD va directo al dato. Por eso cambia tanto el arranque.
+
+Guía paso a paso: https://l3xssj.github.io/patilla-uno/guias/diferencia-ssd-y-hdd.html?utm_source=youtube&utm_medium=short&utm_campaign=pca-011
 
 Fuentes consultadas:
 - Microsoft: Sugerencias para mejorar el rendimiento del PC

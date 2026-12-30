@@ -6,6 +6,8 @@ Publicar: jueves 04/02/2027, 19:30.
 
 Si están en las ranuras correctas. Con dos módulos en las ranuras correctas, la memoria usa dos canales. Con cuatro ranuras suelen ser la segunda y la cuarta. Confírmalo en tu manual.
 
+Guía completa en el enlace del perfil.
+
 #RAM #dualchannel #montarPC #informatica #PatillaUno
 
 ## Instagram Reels
@@ -15,6 +17,8 @@ Si están en las ranuras correctas.
 Con dos módulos en las ranuras correctas, la memoria usa dos canales. Con cuatro ranuras suelen ser la segunda y la cuarta. Confírmalo en tu manual.
 
 ¿Cuántas ranuras tienes usadas, y de cuántas?
+
+Guía completa en el enlace del perfil.
 
 Voz sintética y gráficos propios.
 
@@ -27,6 +31,8 @@ Voz sintética y gráficos propios.
 Título: Dos módulos de RAM rinden más que uno
 
 Si están en las ranuras correctas. Con dos módulos en las ranuras correctas, la memoria usa dos canales. Con cuatro ranuras suelen ser la segunda y la cuarta. Confírmalo en tu manual.
+
+Guía paso a paso: https://l3xssj.github.io/patilla-uno/guias/comprobar-ram.html?utm_source=youtube&utm_medium=short&utm_campaign=pca-026
 
 Fuentes consultadas:
 - Kingston: Reglas de ocupación de memorias DDR4 y DDR5

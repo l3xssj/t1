@@ -11,14 +11,15 @@
 - [x] 30 vídeos con voz, subtítulos, portada, textos y fuentes
 - [x] Calendario, hojas de datos e informe semanal
 - [x] Documentación
+- [x] Web subida a su repositorio y enlaces en los textos de los vídeos
 
 ## Te toca a ti
 
-En orden y paso a paso en [docs/MIS_TAREAS.md](docs/MIS_TAREAS.md): escuchar tres vídeos, comprobar el nombre, gestor, cuentas, programar, permiso para la web y tienda.
+En orden y paso a paso en [docs/MIS_TAREAS.md](docs/MIS_TAREAS.md): escuchar tres vídeos, comprobar el nombre, gestor, cuentas, programar, activar la web y tienda.
 
 ## Siguiente trabajo para Claude Code
 
-- [ ] Publicar la web cuando des permiso y añadir los enlaces a los textos
+- [ ] Comprobar la web publicada cuando actives GitHub Pages
 - [ ] Activar la venta cuando tengas gestor, tienda y datos
 - [ ] Probar el lector con archivos reales de otros PC
 - [ ] Lote de febrero, con datos de los primeros 14 días
