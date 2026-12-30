@@ -1,6 +1,6 @@
 # Publicar
 
-La web está en el repositorio público [l3xssj/patilla-uno](https://github.com/l3xssj/patilla-uno), rama `main`, desde el 30 de diciembre de 2026. **Falta un paso tuyo:** en [Settings → Pages](https://github.com/l3xssj/patilla-uno/settings/pages), elige *Deploy from a branch*, rama `main`, carpeta `/ (root)` y pulsa *Save*. Un par de minutos después abre en https://l3xssj.github.io/patilla-uno/.
+**Publicada el 30 de diciembre de 2026 en https://l3xssj.github.io/patilla-uno/**, desde el repositorio público [l3xssj/patilla-uno](https://github.com/l3xssj/patilla-uno). Hay dos ramas iguales, `main` y `gh-pages`: la segunda se creó para que GitHub encendiera Pages.
 
 ## Dónde
 
@@ -19,7 +19,7 @@ npm ci
 npm run comprobar
 ```
 
-3. Copia **solo** el contenido de `dist/web/` a `patilla-uno` y súbelo a `main`. Conserva allí `README.md` y `.nojekyll`. No subas `dist/producto/`: es lo que se vende.
+3. Copia **solo** el contenido de `dist/web/` a `patilla-uno` y súbelo a `main` y a `gh-pages`, siempre a las dos. Conserva allí `README.md` y `.nojekyll`. No subas `dist/producto/`: es lo que se vende.
 4. Espera un par de minutos.
 5. Abre la dirección y prueba la portada, la aplicación, una guía y el móvil.
 6. Regenera los textos de los vídeos para que incluyan los enlaces, desde `marketing/short-form/`:

@@ -1,0 +1,67 @@
+1
+00:00:00,030 --> 00:00:02,181
+¿Qué mejoro primero en mi PC?
+
+2
+00:00:02,442 --> 00:00:04,253
+Vamos a verlo con un ejemplo.
+
+3
+00:00:04,355 --> 00:00:06,106
+Esto es Patilla Uno.
+
+4
+00:00:06,156 --> 00:00:07,667
+Escribes tus piezas o abres
+
+5
+00:00:07,677 --> 00:00:09,667
+el archivo que guarda DxDiag,
+
+6
+00:00:09,677 --> 00:00:11,008
+y te hace el mapa.
+
+7
+00:00:11,138 --> 00:00:13,809
+En Mejorar salen los consejos por orden.
+
+8
+00:00:13,819 --> 00:00:15,830
+Lo que es gratis va delante.
+
+9
+00:00:15,920 --> 00:00:17,846
+¿Y si quieres un SSD?
+
+10
+00:00:17,856 --> 00:00:19,587
+Te dice si es compatible.
+
+11
+00:00:19,597 --> 00:00:20,747
+Y si le falta un dato,
+
+12
+00:00:20,757 --> 00:00:22,048
+también lo dice.
+
+13
+00:00:22,118 --> 00:00:24,429
+No vende piezas ni cobra comisión.
+
+14
+00:00:24,539 --> 00:00:26,450
+Por eso muchas veces responde:
+
+15
+00:00:26,460 --> 00:00:28,330
+no compres nada todavía.
+
+16
+00:00:28,401 --> 00:00:30,712
+Es gratis y se abre en el navegador.
+
+17
+00:00:30,722 --> 00:00:32,592
+Tienes el enlace en el perfil.

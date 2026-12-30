@@ -1,0 +1,67 @@
+1
+00:00:00,050 --> 00:00:01,781
+Una aplicación gratis que te dice
+
+2
+00:00:01,791 --> 00:00:04,203
+qué lleva tu PC y qué le pasa.
+
+3
+00:00:04,213 --> 00:00:05,603
+Sin instalar nada.
+
+4
+00:00:05,734 --> 00:00:07,485
+Se llama Patilla Uno.
+
+5
+00:00:07,495 --> 00:00:08,926
+Te hace un mapa del PC,
+
+6
+00:00:08,936 --> 00:00:11,327
+y lo que falta por saber sale a trazos.
+
+7
+00:00:11,438 --> 00:00:12,268
+¿Va lento?
+
+8
+00:00:12,336 --> 00:00:13,627
+Respondes a unas preguntas
+
+9
+00:00:13,637 --> 00:00:14,988
+y te ordena las causas,
+
+10
+00:00:14,998 --> 00:00:16,889
+con cómo comprobar cada una.
+
+11
+00:00:16,899 --> 00:00:18,891
+Tiene catorce guías paso a paso
+
+12
+00:00:18,901 --> 00:00:21,192
+y un glosario para las siglas raras.
+
+13
+00:00:21,202 --> 00:00:22,793
+Y saca un informe en PDF
+
+14
+00:00:22,803 --> 00:00:24,634
+para mandárselo a quien te ayude.
+
+15
+00:00:24,664 --> 00:00:25,915
+Lo que escribes se queda
+
+16
+00:00:25,925 --> 00:00:27,016
+en tu navegador.
+
+17
+00:00:27,026 --> 00:00:28,957
+Tienes el enlace en el perfil.

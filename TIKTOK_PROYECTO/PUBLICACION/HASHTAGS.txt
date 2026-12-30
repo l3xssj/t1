@@ -1,0 +1,92 @@
+ETIQUETAS DE CADA VÍDEO
+=======================
+
+VÍDEO 01 · Tu PC tarda por esto
+#PClento #Windows11 #TrucosPC #ArranqueRapido #AdministradorDeTareas
+
+VÍDEO 02 · ¿Te pide pegar esto? Ciérrala
+#Ciberseguridad #Estafas #CaptchaFalso #Windows11 #Contraseñas
+
+VÍDEO 03 · ¿PC lento? Mira tres columnas
+#PClento #Windows11 #AdministradorDeTareas #TrucosPC #OrdenadorLento
+
+VÍDEO 04 · ¿144 Hz? Igual vas a 60
+#Monitor144Hz #PCgaming #SetupGaming #Windows11 #DisplayPort
+
+VÍDEO 05 · ¿Qué SSD tienes?
+#SSD #Windows11 #AdministradorDeTareas #AmpliarPC #PCgaming
+
+VÍDEO 06 · ¿Disco lleno? No borres al azar
+#DiscoLleno #Windows11 #LiberarEspacio #TrucosPC #PClento
+
+VÍDEO 07 · ¿PC usado? Antes de pagar
+#SegundaMano #PCgaming #Wallapop #PCbarato #TarjetaGrafica
+
+VÍDEO 08 · Windows 10: apunta esta fecha
+#Windows10 #WindowsUpdate #Ciberseguridad #Windows11 #TrucosPC
+
+VÍDEO 09 · ¿Tirones? Mira la VRAM
+#VRAM #PCgaming #TarjetaGrafica #Tirones #FPS
+
+VÍDEO 10 · ¿16 GB de RAM bastan?
+#RAM #16GB #PCgaming #AmpliarPC #Windows11
+
+VÍDEO 11 · No pagues por controladores
+#Controladores #Drivers #Windows11 #WindowsUpdate #TrucosPC
+
+VÍDEO 12 · Por qué tu PC viejo tarda tanto
+#SSD #DiscoDuro #PClento #AmpliarPC #Hardware
+
+VÍDEO 13 · Qué lleva tu PC, gratis
+#PatillaUno #PCgaming #Hardware #PClento #Windows11
+
+VÍDEO 14 · ¿Windows 11 dice que no?
+#Windows11 #TPM #BIOS #fTPM #TrucosPC
+
+VÍDEO 15 · Cuello de botella: la prueba
+#CuelloDeBotella #PCgaming #TarjetaGrafica #FPS #Procesador
+
+VÍDEO 16 · 200 FPS en 60 Hz, ¿sirve?
+#FPS #MonitorGaming #PCgaming #60Hz #TarjetaGrafica
+
+VÍDEO 17 · No compres otro disco sin mirar esto
+#SSD #NVMe #M2 #MontarPC #PlacaBase
+
+VÍDEO 18 · 120 FPS y va a saltos
+#Stuttering #FPS #PCgaming #VRAM #Gaming
+
+VÍDEO 19 · Tu PC en un archivo
+#DxDiag #Windows11 #TrucosPC #Hardware #PCgaming
+
+VÍDEO 20 · Más FPS casi sin perder imagen
+#DLSS #FSR #XeSS #PCgaming #FPS
+
+VÍDEO 21 · Disco nuevo y no aparece
+#SSD #DiscoDuro #Windows11 #MontarPC #TrucosPC
+
+VÍDEO 22 · ¿Qué placa base tienes?
+#PlacaBase #MontarPC #AmpliarPC #Windows11 #Hardware
+
+VÍDEO 23 · El juego no abre sin esto
+#ArranqueSeguro #SecureBoot #PCgaming #BIOS #Windows11
+
+VÍDEO 24 · M.2 no significa rápido
+#NVMe #M2 #SSD #MontarPC #Hardware
+
+VÍDEO 25 · Tres medidas antes de comprar gráfica
+#TarjetaGrafica #MontarPC #FuenteDeAlimentacion #PCgaming #GPU
+
+VÍDEO 26 · ¿Uno de 16 o dos de 8?
+#DobleCanal #RAM #MontarPC #PCgaming #PlacaBase
+
+VÍDEO 27 · DDR4 y DDR5 no se mezclan
+#DDR5 #DDR4 #RAM #MontarPC #PlacaBase
+
+VÍDEO 28 · ¿Este error al actualizar?
+#0x80070070 #WindowsUpdate #Windows11 #ErrorWindows #TrucosPC
+
+VÍDEO 29 · Si tu disco muere hoy…
+#CopiaDeSeguridad #Backup #Ciberseguridad #DiscoDuro #TrucosPC
+
+VÍDEO 30 · ¿Qué mejoro primero?
+#PatillaUno #AmpliarPC #PCgaming #Hardware #Windows11

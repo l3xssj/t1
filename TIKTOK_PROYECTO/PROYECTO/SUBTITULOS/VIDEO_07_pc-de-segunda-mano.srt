@@ -1,0 +1,63 @@
+1
+00:00:00,114 --> 00:00:02,265
+¿Vas a ver un PC de segunda mano?
+
+2
+00:00:02,289 --> 00:00:04,059
+Haz esto antes de pagar.
+
+3
+00:00:04,144 --> 00:00:05,715
+Pide que te lo enseñen encendido
+
+4
+00:00:05,725 --> 00:00:07,135
+y con un rato en marcha,
+
+5
+00:00:07,145 --> 00:00:08,676
+y que puedas probarlo tú.
+
+6
+00:00:08,778 --> 00:00:10,728
+Abre el Administrador de tareas:
+
+7
+00:00:10,738 --> 00:00:11,528
+procesador,
+
+8
+00:00:11,538 --> 00:00:13,048
+memoria y gráfica tienen
+
+9
+00:00:13,058 --> 00:00:14,950
+que coincidir con el anuncio.
+
+10
+00:00:14,990 --> 00:00:17,001
+Ponle un juego diez minutos.
+
+11
+00:00:17,051 --> 00:00:18,621
+Escucha los ventiladores y mira
+
+12
+00:00:18,631 --> 00:00:21,062
+si hay cortes o manchas en la imagen.
+
+13
+00:00:21,112 --> 00:00:22,482
+Y que el dueño quite su cuenta
+
+14
+00:00:22,492 --> 00:00:24,943
+de Microsoft y te lo dé restablecido.
+
+15
+00:00:25,564 --> 00:00:26,895
+¿No te deja probarlo?
+
+16
+00:00:26,956 --> 00:00:28,546
+Ya tienes tu respuesta.

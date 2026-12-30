@@ -7,7 +7,7 @@
 - Nombres alternativos comprobados.
 - Guiones preparados para cambiar la voz.
 - Roofyear sale del repositorio, que pasa a ser público.
-- Web subida a `l3xssj/patilla-uno` y enlaces añadidos a los textos de los 30 vídeos.
+- **Web publicada** en `l3xssj/patilla-uno` y enlaces añadidos a los textos de los 30 vídeos.
 - **El proyecto pasa a llamarse Patilla Uno** en la aplicación, la web, los documentos y los 30 vídeos.
 - El vídeo 30 cambia de título y de gancho, porque se parecía al lema de otra herramienta.
 

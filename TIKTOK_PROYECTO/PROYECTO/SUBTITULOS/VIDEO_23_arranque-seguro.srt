@@ -1,0 +1,71 @@
+1
+00:00:00,010 --> 00:00:02,101
+Hay juegos que ya no abren si no tienes
+
+2
+00:00:02,111 --> 00:00:03,881
+activado el arranque seguro.
+
+3
+00:00:03,975 --> 00:00:04,946
+Al encender,
+
+4
+00:00:04,956 --> 00:00:06,526
+comprueba que lo que se carga
+
+5
+00:00:06,536 --> 00:00:09,547
+está firmado y que nadie lo ha cambiado.
+
+6
+00:00:09,577 --> 00:00:11,508
+Para mirarlo, abre Inicio,
+
+7
+00:00:11,518 --> 00:00:15,689
+escribe msinfo32 y pulsa Intro.
+
+8
+00:00:15,779 --> 00:00:18,209
+Busca Estado de arranque seguro.
+
+9
+00:00:18,220 --> 00:00:20,210
+Si pone activado, listo.
+
+10
+00:00:20,220 --> 00:00:20,890
+Si no,
+
+11
+00:00:20,900 --> 00:00:22,671
+mira Modo de BIOS.
+
+12
+00:00:22,741 --> 00:00:24,111
+Si pone UEFI,
+
+13
+00:00:24,121 --> 00:00:26,032
+sigue la guía de tu fabricante.
+
+14
+00:00:26,082 --> 00:00:27,492
+Si pone Heredado,
+
+15
+00:00:27,502 --> 00:00:28,373
+no lo actives,
+
+16
+00:00:28,383 --> 00:00:30,813
+porque Windows podría no arrancar.
+
+17
+00:00:30,883 --> 00:00:32,647
+Mirar no rompe nada.
+
+18
+00:00:32,657 --> 00:00:34,648
+Cambiarlo sin saber, sí.

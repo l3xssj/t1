@@ -1,0 +1,273 @@
+DESCRIPCIONES PARA TIKTOK
+=========================
+
+Copia y pega el texto entero de cada vídeo. Las etiquetas ya van al final (TikTok admite cinco).
+Los vídeos están numerados en el orden recomendado para publicar.
+
+VÍDEO 01 · VIDEO_01_tu-pc-tarda-en-arrancar.mp4
+Portada: Tu PC tarda por esto
+
+Se quita gratis y no se desinstala nada. Administrador de tareas, Aplicaciones de inicio y mira la columna Impacto. Eso sí, deja el antivirus, el sonido y lo de la marca de tu portátil. Cronometra antes y después, y cuéntame cuánto has ganado.
+
+#PClento #Windows11 #TrucosPC #ArranqueRapido #AdministradorDeTareas
+
+------------------------------------------------------------
+
+VÍDEO 02 · VIDEO_02_captcha-falso.mp4
+Portada: ¿Te pide pegar esto? Ciérrala
+
+Un captcha de verdad nunca sale del navegador. Si una web te hace abrir Ejecutar y pegar algo, ciérrala: así se instala un programa que roba contraseñas. Mándaselo a esa persona que hace clic en todo.
+
+#Ciberseguridad #Estafas #CaptchaFalso #Windows11 #Contraseñas
+
+------------------------------------------------------------
+
+VÍDEO 03 · VIDEO_03_pc-lento-tres-columnas.mp4
+Portada: ¿PC lento? Mira tres columnas
+
+Antes de gastar nada, abre el Administrador de tareas justo cuando vaya lento y mira CPU, memoria y disco. La que esté al límite te dice por dónde empezar. ¿Cuál tienes tú más alta?
+
+#PClento #Windows11 #AdministradorDeTareas #TrucosPC #OrdenadorLento
+
+------------------------------------------------------------
+
+VÍDEO 04 · VIDEO_04_monitor-144-a-60.mp4
+Portada: ¿144 Hz? Igual vas a 60
+
+Windows no siempre pone solo los hercios que compraste. Clic derecho en el escritorio, Configuración de pantalla, Pantalla avanzada. ¿No aparece la tuya? Mira dónde va enchufado el cable. ¿A cuántos estabas?
+
+#Monitor144Hz #PCgaming #SetupGaming #Windows11 #DisplayPort
+
+------------------------------------------------------------
+
+VÍDEO 05 · VIDEO_05_que-ssd-tienes.mp4
+Portada: ¿Qué SSD tienes?
+
+Quince segundos y sin abrir el PC. Pulsa Control, Mayúsculas y Escape, entra en Rendimiento y haz clic en tu disco: arriba a la derecha sale el modelo exacto. Guárdate el vídeo para cuando quieras ampliar. ¿Qué te ha salido, SSD o HDD?
+
+#SSD #Windows11 #AdministradorDeTareas #AmpliarPC #PCgaming
+
+------------------------------------------------------------
+
+VÍDEO 06 · VIDEO_06_disco-lleno.mp4
+Portada: ¿Disco lleno? No borres al azar
+
+Windows te enseña qué puedes borrar y cuánto ocupa: Configuración, Sistema, Almacenamiento, Recomendaciones de limpieza. Mira dentro de Descargas antes de marcarla. ¿Cuánto has liberado?
+
+#DiscoLleno #Windows11 #LiberarEspacio #TrucosPC #PClento
+
+------------------------------------------------------------
+
+VÍDEO 07 · VIDEO_07_pc-de-segunda-mano.mp4
+Portada: ¿PC usado? Antes de pagar
+
+Que te lo enseñen encendido, que las piezas coincidan con el anuncio y diez minutos de juego. Y que el dueño quite su cuenta de Microsoft. Guárdalo para el día que vayas a verlo.
+
+#SegundaMano #PCgaming #Wallapop #PCbarato #TarjetaGrafica
+
+------------------------------------------------------------
+
+VÍDEO 08 · VIDEO_08_windows-10-fecha.mp4
+Portada: Windows 10: apunta esta fecha
+
+Hay parches de seguridad para particulares hasta el 12 de octubre de 2027. En España es gratis, pero hay que apuntarse en Windows Update. Mándaselo a quien siga con Windows 10.
+
+#Windows10 #WindowsUpdate #Ciberseguridad #Windows11 #TrucosPC
+
+------------------------------------------------------------
+
+VÍDEO 09 · VIDEO_09_tirones-vram.mp4
+Portada: ¿Tirones? Mira la VRAM
+
+Si la memoria de la gráfica se llena, el juego pega tirones. Míralo mientras juegas y baja texturas un punto o dos: muchas veces ni lo notas. Pruébalo antes de cambiar de gráfica. ¿Con qué juego te pasa?
+
+#VRAM #PCgaming #TarjetaGrafica #Tirones #FPS
+
+------------------------------------------------------------
+
+VÍDEO 10 · VIDEO_10_16-gigas-de-ram.mp4
+Portada: ¿16 GB de RAM bastan?
+
+No lo preguntes: mídelo. Abre lo que usas siempre a la vez y mira en el Administrador de tareas cuánta memoria está en uso. Si no la llenas, tener el doble no te hace ir más rápido. ¿En qué tanto por ciento estás tú?
+
+#RAM #16GB #PCgaming #AmpliarPC #Windows11
+
+------------------------------------------------------------
+
+VÍDEO 11 · VIDEO_11_no-pagues-por-controladores.mp4
+Portada: No pagues por controladores
+
+La mayoría los pone Windows Update. El de la gráfica, de NVIDIA, AMD o Intel. El del portátil, de su marca. Y si todo funciona, no hace falta tocar nada.
+
+#Controladores #Drivers #Windows11 #WindowsUpdate #TrucosPC
+
+------------------------------------------------------------
+
+VÍDEO 12 · VIDEO_12_por-que-tarda-tu-pc-viejo.mp4
+Portada: Por qué tu PC viejo tarda tanto
+
+Dentro de un disco duro hay una aguja buscando cada archivo. En un SSD nada se mueve. En un PC que todavía usa disco duro, es el cambio que más se nota. ¿El tuyo es SSD o disco duro?
+
+#SSD #DiscoDuro #PClento #AmpliarPC #Hardware
+
+------------------------------------------------------------
+
+VÍDEO 13 · VIDEO_13_que-lleva-tu-pc.mp4
+Portada: Qué lleva tu PC, gratis
+
+Patilla Uno te hace un mapa del PC, te ayuda a buscar por qué va lento y saca un informe en PDF. Sin instalar nada, y lo que escribes se queda en tu navegador. Enlace en el perfil.
+
+#PatillaUno #PCgaming #Hardware #PClento #Windows11
+
+------------------------------------------------------------
+
+VÍDEO 14 · VIDEO_14_windows-11-tpm.mp4
+Portada: ¿Windows 11 dice que no?
+
+Puede que solo falte activar una cosa. Escribe tpm.msc en Inicio y mira si sale la versión 2.0. Si no lo encuentra, muchas veces está, pero apagado en la BIOS: PTT en Intel y fTPM en AMD. Antes de tocar nada, copia de seguridad.
+
+#Windows11 #TPM #BIOS #fTPM #TrucosPC
+
+------------------------------------------------------------
+
+VÍDEO 15 · VIDEO_15_cuello-de-botella.mp4
+Portada: Cuello de botella: la prueba
+
+Que la gráfica vaya casi al cien es lo normal. La prueba: baja la resolución y mira los FPS. Si no suben, no compres una gráfica. Dos minutos antes de gastarte trescientos euros.
+
+#CuelloDeBotella #PCgaming #TarjetaGrafica #FPS #Procesador
+
+------------------------------------------------------------
+
+VÍDEO 16 · VIDEO_16_fps-y-hercios.mp4
+Portada: 200 FPS en 60 Hz, ¿sirve?
+
+Los FPS son las imágenes que prepara la gráfica. Los hercios, las que enseña el monitor. Mira cuál de los dos se queda corto: ese es el que hay que cambiar. ¿Cuál es el tuyo?
+
+#FPS #MonitorGaming #PCgaming #60Hz #TarjetaGrafica
+
+------------------------------------------------------------
+
+VÍDEO 17 · VIDEO_17_antes-de-comprar-otro-disco.mp4
+Portada: No compres otro disco sin mirar esto
+
+Tres cosas que mirar en el manual de tu placa: si queda una ranura M.2 libre, si admite NVMe o SATA, y qué puertos se apagan al usarla. Cinco minutos que te ahorran una devolución.
+
+#SSD #NVMe #M2 #MontarPC #PlacaBase
+
+------------------------------------------------------------
+
+VÍDEO 18 · VIDEO_18_120-fps-a-saltos.mp4
+Portada: 120 FPS y va a saltos
+
+El contador enseña la media, y una sola imagen que tarde mucho más ya se nota. Cuatro cosas que probar, en orden. Mejor noventa estables que ciento veinte con parones.
+
+#Stuttering #FPS #PCgaming #VRAM #Gaming
+
+------------------------------------------------------------
+
+VÍDEO 19 · VIDEO_19_ficha-de-tu-pc.mp4
+Portada: Tu PC en un archivo
+
+Escribe dxdiag en Inicio y tendrás el procesador, la memoria, la placa y la gráfica, sin instalar nada. Antes de mandarlo a un foro, borra el nombre del equipo. Guárdalo para cuando te lo pidan.
+
+#DxDiag #Windows11 #TrucosPC #Hardware #PCgaming
+
+------------------------------------------------------------
+
+VÍDEO 20 · VIDEO_20_dlss-y-fsr.mp4
+Portada: Más FPS casi sin perder imagen
+
+DLSS, FSR y XeSS dibujan a menos resolución y reconstruyen la imagen. Empieza por Calidad. Y no lo confundas con generar fotogramas, que es otra cosa. ¿Lo usas o lo tienes apagado?
+
+#DLSS #FSR #XeSS #PCgaming #FPS
+
+------------------------------------------------------------
+
+VÍDEO 21 · VIDEO_21_disco-nuevo-no-aparece.mp4
+Portada: Disco nuevo y no aparece
+
+Lo más probable es que no esté roto: viene vacío y sin preparar. Se prepara en Administración de discos. Ojo: si ya tenía archivos, para, porque esto los borra.
+
+#SSD #DiscoDuro #Windows11 #MontarPC #TrucosPC
+
+------------------------------------------------------------
+
+VÍDEO 22 · VIDEO_22_que-placa-base-tienes.mp4
+Portada: ¿Qué placa base tienes?
+
+De ella depende qué procesador, qué memoria y qué discos puedes poner. Escribe msinfo32 en Inicio y apunta dos cosas: fabricante y producto. Con eso encuentras el manual. ¿Cuál es la tuya?
+
+#PlacaBase #MontarPC #AmpliarPC #Windows11 #Hardware
+
+------------------------------------------------------------
+
+VÍDEO 23 · VIDEO_23_arranque-seguro.mp4
+Portada: El juego no abre sin esto
+
+Algunos juegos piden el arranque seguro. Se mira con msinfo32 y mirar no rompe nada. Si en Modo de BIOS pone Heredado, no lo actives: Windows podría no arrancar.
+
+#ArranqueSeguro #SecureBoot #PCgaming #BIOS #Windows11
+
+------------------------------------------------------------
+
+VÍDEO 24 · VIDEO_24_m2-no-significa-rapido.mp4
+Portada: M.2 no significa rápido
+
+M.2 es la forma. SATA y NVMe son el idioma. Si tu ranura no habla el del disco que compras, no funciona, aunque entre. Mira primero el idioma y después la velocidad.
+
+#NVMe #M2 #SSD #MontarPC #Hardware
+
+------------------------------------------------------------
+
+VÍDEO 25 · VIDEO_25_tres-medidas-grafica.mp4
+Portada: Tres medidas antes de comprar gráfica
+
+El largo, la fuente y los conectores. Mide, apunta y compra una sola vez. Y nunca uses cables de otra fuente, aunque encajen.
+
+#TarjetaGrafica #MontarPC #FuenteDeAlimentacion #PCgaming #GPU
+
+------------------------------------------------------------
+
+VÍDEO 26 · VIDEO_26_dos-modulos-de-ram.mp4
+Portada: ¿Uno de 16 o dos de 8?
+
+Dos módulos suelen rendir más que uno, si están en las ranuras correctas. Se llama doble canal. Si ya los tienes y están mal puestos, moverlos es gratis. Confírmalo en el manual de tu placa.
+
+#DobleCanal #RAM #MontarPC #PCgaming #PlacaBase
+
+------------------------------------------------------------
+
+VÍDEO 27 · VIDEO_27_ddr4-y-ddr5.mp4
+Portada: DDR4 y DDR5 no se mezclan
+
+Ni aunque quieras: la muesca está en otro sitio y no entra. Quien decide es tu placa base. Mira la velocidad en el Administrador de tareas para saber cuál tienes.
+
+#DDR5 #DDR4 #RAM #MontarPC #PlacaBase
+
+------------------------------------------------------------
+
+VÍDEO 28 · VIDEO_28_error-al-actualizar.mp4
+Portada: ¿Este error al actualizar?
+
+El 0x80070070 dice que no hay espacio en el disco. Libera al menos 20 GB en la unidad de Windows y vuelve a intentarlo. ¿Te sale otro código? Búscalo en la web de Microsoft.
+
+#0x80070070 #WindowsUpdate #Windows11 #ErrorWindows #TrucosPC
+
+------------------------------------------------------------
+
+VÍDEO 29 · VIDEO_29_si-tu-disco-muere-hoy.mp4
+Portada: Si tu disco muere hoy…
+
+Tres copias, en dos soportes distintos, y una fuera de casa. Y abre algún archivo desde la copia: una que no has probado no es una copia. Empieza por las fotos. ¿De cuándo es tu última copia?
+
+#CopiaDeSeguridad #Backup #Ciberseguridad #DiscoDuro #TrucosPC
+
+------------------------------------------------------------
+
+VÍDEO 30 · VIDEO_30_que-mejoro-primero.mp4
+Portada: ¿Qué mejoro primero?
+
+Escribes tus piezas y Patilla Uno te ordena qué mirar primero. Lo gratis va delante y, si le falta un dato, te lo dice. No vende piezas. Gratis y en el navegador: enlace en el perfil.
+
+#PatillaUno #AmpliarPC #PCgaming #Hardware #Windows11

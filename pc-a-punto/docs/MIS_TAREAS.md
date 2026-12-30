@@ -2,13 +2,18 @@
 
 Por orden. Lo primero desbloquea lo demás. Todo cuesta 0 €, salvo lo que diga el gestor.
 
-## 1. Elige la voz nueva (30 minutos para probar)
+## 1. Elige la voz nueva (15 minutos)
 
-La voz actual no te gusta, así que los vídeos se quedan parados hasta cambiarla.
+Los 30 vídeos están montados en [TIKTOK_PROYECTO](../../TIKTOK_PROYECTO/LEEME.md), pero **no los publiques todavía**. Los audios se hicieron con el plan gratuito de ElevenLabs y [ese plan no permite el uso comercial](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform). Pagar después no arregla los audios ya hechos.
 
-1. Abre [los guiones](../marketing/short-form/voiceovers/GUIONES.md). Arriba dice cómo pasarme los audios y qué herramientas permiten uso comercial gratis.
-2. Haz solo el `PCA-001` y pásamelo. Te devuelvo el vídeo con esa voz.
-3. Si te convence, haz los otros 29.
+La imagen, los textos y las portadas valen. Solo cambia la voz, y los vídeos se ajustan a ella. Elige una opción:
+
+1. **Una voz libre hecha en el proyecto (0 €).** Escucha las [muestras](../../TIKTOK_PROYECTO/MUESTRAS_DE_VOZ/LEEME.md) y dime cuál te gusta. No tienes que hacer nada más.
+2. **TTSMaker (0 €).** Creas tú los 30 audios. Sus [condiciones](https://ttsmaker.com/terms-of-service) permiten el uso comercial. Los textos están en [GUIONES.md](../marketing/short-form/voiceovers/GUIONES.md). Haz primero uno y pásamelo.
+3. **Tu propia voz (0 €).** Grábate con el móvil en una habitación sin eco, con los mismos textos.
+4. **ElevenLabs de pago.** Es la única forma de conservar la misma voz. El plan más barato con uso comercial cuesta [6 $ al mes](https://elevenlabs.io/pricing), y hay que crear los audios otra vez con ese plan activo.
+
+Mientras tanto, mira los vídeos en el móvil. Si algo de la imagen no te convence, dime el número y el segundo.
 
 ## 2. Comprueba el nombre (10 minutos, antes de abrir ninguna cuenta)
 
@@ -32,20 +37,14 @@ Las preguntas están escritas en [LEGAL_CHECKLIST.md](LEGAL_CHECKLIST.md#1-hacie
 
 ## 5. Programa los vídeos (1–2 horas)
 
-Los pasos y los límites de cada red están en [EDITORIAL_CALENDAR.md](EDITORIAL_CALENDAR.md). Dos cosas que no puedes olvidar:
+El orden, las fechas, la descripción y los hashtags de cada vídeo están en [FICHAS.md](../../TIKTOK_PROYECTO/PUBLICACION/FICHAS.md), listos para copiar. Los límites de cada red, en [EDITORIAL_CALENDAR.md](EDITORIAL_CALENDAR.md). Dos cosas que no puedes olvidar:
 
 - En Instagram, activa la **etiqueta de IA** en cada vídeo. La voz es sintética y, sin la etiqueta, Instagram deja de recomendarlos.
-- No publiques el 29 ni el 30 hasta que la web esté en marcha.
+- Los vídeos 13 y 30 invitan a entrar en la web. Pon antes el enlace en el perfil (paso 6).
 
-## 6. Activa la web (1 minuto)
+## 6. Pon el enlace en los perfiles (2 minutos)
 
-Los archivos ya están subidos. Falta encender GitHub Pages:
-
-1. Entra en [Settings → Pages](https://github.com/l3xssj/patilla-uno/settings/pages).
-2. En *Source*, deja **Deploy from a branch**.
-3. En *Branch*, elige **main** y **/ (root)**. Pulsa **Save**.
-4. Espera un par de minutos y abre [la web](https://l3xssj.github.io/patilla-uno/).
-5. Pon esa dirección como enlace del perfil en TikTok, Instagram y YouTube.
+La web ya está publicada. Pon `https://l3xssj.github.io/patilla-uno/` como enlace del perfil en TikTok, Instagram y YouTube.
 
 ## 7. Abre la tienda (30 minutos, después del gestor)
 
