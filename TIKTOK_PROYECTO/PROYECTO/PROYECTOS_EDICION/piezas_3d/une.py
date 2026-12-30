@@ -1,7 +1,8 @@
-"""Junta la pieza con su sombra y crea los fotogramas intermedios (flujo óptico). Uso: une.py pieza [pieza…]"""
+"""Junta la pieza con su sombra y crea los fotogramas intermedios (flujo óptico). Uso: une.py pieza [pieza…]
+   Lee RECURSOS/3d_fotogramas y escribe en RECURSOS/3d (se cambian con las variables FOTOGRAMAS y SEC)"""
 import sys, glob, os, cv2, numpy as np
 from concurrent.futures import ThreadPoolExecutor
-cv2.setNumThreads(1); F = '/home/user/estudio/3d/final/'; O = os.environ.get('SEC', '/home/user/estudio/sec/'); K = dict(hdd=2, m2encaja=3, vuelo=3, ranuras=3, tpm=4, gpulargo=4); K_ = 3
+cv2.setNumThreads(1); RE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../RECURSOS/'); F = os.environ.get('FOTOGRAMAS', RE + '3d_fotogramas/'); O = os.environ.get('SEC', RE + '3d/'); K = dict(hdd=2, m2encaja=3, vuelo=3, ranuras=3, tpm=4, gpulargo=4); K_ = 3
 def lee(f): a = cv2.imread(f, cv2.IMREAD_UNCHANGED).astype(np.float32) / 255; a = a if a.shape[2] == 4 else np.dstack([a, np.ones(a.shape[:2], np.float32)]); a[..., :3] *= a[..., 3:]; return a
 def flujos(a, b):
     """Movimiento entre dos fotogramas. Primero el giro de la pieza entera (homografía) y después lo que queda, que ya es muy poco:
