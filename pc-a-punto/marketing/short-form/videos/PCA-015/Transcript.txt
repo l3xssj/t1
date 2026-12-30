@@ -1,0 +1,6 @@
+Toda la ficha de tu PC en un archivo, y sin instalar nada.
+Abre Inicio, escribe dxdiag y pulsa Intro.
+Espera a que termine la barra. En Sistema tienes el procesador, la memoria y la placa.
+Y en Pantalla, la tarjeta gráfica.
+Abajo, pulsa Guardar toda la información y te crea un archivo de texto.
+Antes de mandarlo a un foro, borra el nombre del equipo. Lo demás no te identifica a simple vista.

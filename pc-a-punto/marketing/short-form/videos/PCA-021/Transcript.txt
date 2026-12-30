@@ -1,0 +1,6 @@
+Tu juego va bien y de repente pega tirones. Mira esto.
+La VRAM es la memoria propia de la gráfica. Ahí guarda sobre todo las texturas.
+Cuando se llena, tiene que ir a buscar cosas a la memoria del PC, que está más lejos. Y ahí llega el parón.
+Míralo mientras juegas: Administrador de tareas, GPU, memoria de GPU dedicada.
+¿Está al límite? Baja texturas un punto o dos. Es lo que más llena, y muchas veces ni lo notas.
+Prueba eso antes de cambiar de gráfica.

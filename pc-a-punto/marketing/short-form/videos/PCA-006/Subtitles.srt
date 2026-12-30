@@ -1,0 +1,63 @@
+1
+00:00:00,115 --> 00:00:00,858
+Esto es lo que hace
+
+2
+00:00:00,858 --> 00:00:02,505
+que tu PC tarde en arrancar.
+
+3
+00:00:02,505 --> 00:00:03,914
+Y se quita gratis.
+
+4
+00:00:03,914 --> 00:00:05,586
+Abre el Administrador de tareas
+
+5
+00:00:05,586 --> 00:00:07,709
+y entra en Aplicaciones de inicio.
+
+6
+00:00:07,709 --> 00:00:08,638
+Todo lo de esta lista
+
+7
+00:00:08,638 --> 00:00:10,061
+se abre solo al encender.
+
+8
+00:00:10,061 --> 00:00:10,845
+Mira la columna
+
+9
+00:00:10,845 --> 00:00:13,136
+impacto y busca los que ponen alto.
+
+10
+00:00:13,136 --> 00:00:14,538
+¿La tienda de juegos?
+
+11
+00:00:14,538 --> 00:00:15,468
+¿La música?
+
+12
+00:00:15,468 --> 00:00:17,297
+Clic derecho y Deshabilitar.
+
+13
+00:00:17,297 --> 00:00:18,705
+No se desinstala nada.
+
+14
+00:00:18,705 --> 00:00:21,027
+Eso sí, deja el antivirus, el sonido
+
+15
+00:00:21,027 --> 00:00:22,974
+y lo de la marca de tu portátil.
+
+16
+00:00:22,974 --> 00:00:25,013
+Reinicia, cronometra y compara.

@@ -1,0 +1,36 @@
+{
+  "id": "PCA-008",
+  "titulo": "Tu monitor de 144 Hz puede llevar meses a 60",
+  "categoria": "Gaming",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-01-17",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 26.77,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 3845451,
+  "sha256": "321a9003d74712a0c0ab1e510dbb0affb599c22219514ab44faa98a9a1a50f2d",
+  "etiquetas": [
+    "#monitor",
+    "#144Hz",
+    "#PCgaming",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "guias/hercios.html",
+  "fuentes": [
+    "ms-hz"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

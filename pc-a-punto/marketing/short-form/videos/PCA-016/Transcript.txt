@@ -1,0 +1,6 @@
+Cuello de botella. Tres palabras que venden muchas gráficas.
+El procesador prepara cada imagen y la gráfica la dibuja. Siempre hay uno que espera al otro.
+¿La gráfica casi al cien? Es lo normal. Baja ajustes gráficos y ganas FPS.
+¿La gráfica a medias y pocos FPS? Entonces suele mandar el procesador.
+La prueba: baja la resolución y mira los FPS. Si no suben, no compres una gráfica.
+Dos minutos de prueba, antes de gastarte trescientos euros.

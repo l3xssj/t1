@@ -1,0 +1,38 @@
+{
+  "id": "PCA-018",
+  "titulo": "Algunos juegos ya no abren sin esto",
+  "categoria": "Windows",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-01-27",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 25.82,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 4033672,
+  "sha256": "7e1bc6d0bd6fab3cc63618358439b68d785061c78f29b80b585765af3e77c7ea",
+  "etiquetas": [
+    "#PCgaming",
+    "#Windows11",
+    "#BIOS",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "guias/secure-boot.html",
+  "fuentes": [
+    "ms-seguro",
+    "ea-seguro",
+    "activision-seguro"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

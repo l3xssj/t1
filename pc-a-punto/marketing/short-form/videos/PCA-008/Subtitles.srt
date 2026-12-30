@@ -1,0 +1,71 @@
+1
+00:00:00,100 --> 00:00:02,210
+¿Monitor de 144 hercios?
+
+2
+00:00:02,210 --> 00:00:04,089
+Puede que lleve meses a sesenta.
+
+3
+00:00:04,089 --> 00:00:05,099
+A sesenta, la imagen
+
+4
+00:00:05,099 --> 00:00:06,961
+cambia sesenta veces por segundo.
+
+5
+00:00:06,961 --> 00:00:08,284
+A ciento cuarenta y cuatro,
+
+6
+00:00:08,284 --> 00:00:09,170
+más del doble.
+
+7
+00:00:09,170 --> 00:00:11,322
+Y Windows no siempre lo pone solo.
+
+8
+00:00:11,322 --> 00:00:12,886
+Clic derecho en el escritorio,
+
+9
+00:00:12,886 --> 00:00:14,361
+Configuración de pantalla,
+
+10
+00:00:14,361 --> 00:00:16,218
+y baja hasta Pantalla avanzada.
+
+11
+00:00:16,218 --> 00:00:17,612
+En frecuencia de actualización,
+
+12
+00:00:17,612 --> 00:00:18,859
+elige la más alta.
+
+13
+00:00:18,859 --> 00:00:19,691
+¿No aparece?
+
+14
+00:00:19,691 --> 00:00:20,574
+Mira que el cable vaya
+
+15
+00:00:20,574 --> 00:00:21,967
+a la tarjeta gráfica,
+
+16
+00:00:21,967 --> 00:00:23,507
+y prueba con DisplayPort.
+
+17
+00:00:23,507 --> 00:00:24,704
+Mueve el ratón.
+
+18
+00:00:24,704 --> 00:00:26,273
+Se nota a la primera.

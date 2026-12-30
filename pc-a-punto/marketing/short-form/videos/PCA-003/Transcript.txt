@@ -1,0 +1,6 @@
+No compres otro disco sin comprobar estas tres cosas.
+Primera: que tu placa tenga una ranura M.2 libre. Si ya hay un SSD puesto, puede que no quepa otro.
+Segunda: qué admite. Unas aceptan NVMe, otras SATA y otras las dos.
+Tercera: la letra pequeña. En muchas placas, al usar una ranura M.2 se apagan uno o dos puertos SATA.
+Si tenías un disco ahí, desaparece. No está roto. La placa funciona así.
+Cinco minutos de manual te ahorran una devolución.

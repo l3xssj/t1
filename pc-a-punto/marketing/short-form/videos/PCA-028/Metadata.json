@@ -1,0 +1,37 @@
+{
+  "id": "PCA-028",
+  "titulo": "PC de segunda mano: haz esto antes de pagar",
+  "categoria": "Antes de comprar",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-02-06",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 25.63,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 3869812,
+  "sha256": "a0847455dddcf34c3a4939c0c98d41e1e308957e48f4c58ecda12de173aa41e0",
+  "etiquetas": [
+    "#segundamano",
+    "#PCgaming",
+    "#Wallapop",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "guias/identificar-componentes.html",
+  "fuentes": [
+    "ms-rendimiento",
+    "ms-vender"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

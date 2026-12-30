@@ -1,0 +1,6 @@
+Esto es lo que hace que tu PC tarde en arrancar. Y se quita gratis.
+Abre el Administrador de tareas y entra en Aplicaciones de inicio.
+Todo lo de esta lista se abre solo al encender. Mira la columna impacto y busca los que ponen alto.
+¿La tienda de juegos? ¿La música? Clic derecho y Deshabilitar.
+No se desinstala nada. Eso sí, deja el antivirus, el sonido y lo de la marca de tu portátil.
+Reinicia, cronometra y compara.

@@ -1,0 +1,63 @@
+1
+00:00:00,100 --> 00:00:01,236
+Cuello de botella.
+
+2
+00:00:01,236 --> 00:00:02,385
+Tres palabras que venden
+
+3
+00:00:02,385 --> 00:00:03,599
+muchas gráficas.
+
+4
+00:00:03,599 --> 00:00:04,748
+El procesador prepara
+
+5
+00:00:04,748 --> 00:00:06,789
+cada imagen y la gráfica la dibuja.
+
+6
+00:00:06,789 --> 00:00:08,760
+Siempre hay uno que espera al otro.
+
+7
+00:00:08,760 --> 00:00:10,290
+¿La gráfica casi al cien?
+
+8
+00:00:10,290 --> 00:00:11,378
+Es lo normal.
+
+9
+00:00:11,378 --> 00:00:13,829
+Baja ajustes gráficos y ganas FPS.
+
+10
+00:00:13,829 --> 00:00:15,986
+¿La gráfica a medias y pocos FPS?
+
+11
+00:00:15,986 --> 00:00:18,151
+Entonces suele mandar el procesador.
+
+12
+00:00:18,151 --> 00:00:19,265
+La prueba: baja
+
+13
+00:00:19,265 --> 00:00:21,319
+la resolución y mira los FPS.
+
+14
+00:00:21,319 --> 00:00:23,457
+Si no suben, no compres una gráfica.
+
+15
+00:00:23,457 --> 00:00:24,642
+Dos minutos de prueba,
+
+16
+00:00:24,642 --> 00:00:27,011
+antes de gastarte trescientos euros.

@@ -1,0 +1,67 @@
+1
+00:00:00,100 --> 00:00:01,768
+¿Qué mejoro primero en mi PC?
+
+2
+00:00:01,768 --> 00:00:03,549
+Vamos a verlo con un ejemplo.
+
+3
+00:00:03,549 --> 00:00:05,201
+Esto es PC a Punto.
+
+4
+00:00:05,201 --> 00:00:06,408
+Escribes tus piezas
+
+5
+00:00:06,408 --> 00:00:08,672
+o abres el archivo que guarda DxDiag,
+
+6
+00:00:08,672 --> 00:00:09,821
+y te hace el mapa.
+
+7
+00:00:09,821 --> 00:00:12,277
+En Mejorar salen los consejos por orden.
+
+8
+00:00:12,277 --> 00:00:13,932
+Lo que es gratis va delante.
+
+9
+00:00:13,932 --> 00:00:15,466
+¿Y si quieres un SSD?
+
+10
+00:00:15,466 --> 00:00:16,980
+Te dice si es compatible.
+
+11
+00:00:16,980 --> 00:00:18,014
+Y si le falta un dato,
+
+12
+00:00:18,014 --> 00:00:19,099
+también lo dice.
+
+13
+00:00:19,099 --> 00:00:21,117
+No vende piezas ni cobra comisión.
+
+14
+00:00:21,117 --> 00:00:22,779
+Por eso muchas veces responde:
+
+15
+00:00:22,779 --> 00:00:24,421
+no compres nada todavía.
+
+16
+00:00:24,421 --> 00:00:26,590
+Es gratis y se abre en el navegador.
+
+17
+00:00:26,590 --> 00:00:28,574
+Tienes el enlace en el perfil.

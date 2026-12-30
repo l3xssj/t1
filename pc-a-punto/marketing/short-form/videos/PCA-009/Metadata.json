@@ -1,0 +1,36 @@
+{
+  "id": "PCA-009",
+  "titulo": "Has puesto un disco nuevo y no aparece",
+  "categoria": "Solución de problemas",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-01-18",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 29.09,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 4848928,
+  "sha256": "3c069072d7fc5d36ce874f19db515df0e1f20dc7438503c552fd9c6c52433b92",
+  "etiquetas": [
+    "#SSD",
+    "#Windows11",
+    "#montarPC",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "problemas/disco-no-aparece.html",
+  "fuentes": [
+    "ms-discos"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

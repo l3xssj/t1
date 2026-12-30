@@ -1,0 +1,42 @@
+------------------
+System Information
+------------------
+         Operating System: Windows 11 Home 64-bit (10.0, Build 26200) (26100.ge_release.240331-1435)
+      System Manufacturer: ASUSTeK COMPUTER INC.
+             System Model: ASUS TUF GAMING T500MV_T500MVC
+                     BIOS: T500MV.332 (type: UEFI)
+                Processor: 13th Gen Intel(R) Core(TM) i5-13420H (12 CPUs), ~2.1GHz
+                   Memory: 16384MB RAM
+      Available OS Memory: 15972MB RAM
+---------------
+Display Devices
+---------------
+           Card name: NVIDIA GeForce RTX 5060
+        Manufacturer: NVIDIA
+           Chip type: NVIDIA GeForce RTX 5060
+      Display Memory: 15880 MB
+    Dedicated Memory: 7895 MB
+       Shared Memory: 7985 MB
+        Current Mode: 1920 x 1080 (32 bit) (180Hz)
+       Monitor Model: MSI G255PF E2
+         Native Mode: 1920 x 1080(p) (60.000Hz)
+         Output Type: Displayport External
+           Card name: Intel(R) UHD Graphics
+        Manufacturer: Intel Corporation
+           Chip type: Intel(R) UHD Graphics Family
+      Display Memory: 8113 MB
+    Dedicated Memory: 128 MB
+       Shared Memory: 7985 MB
+        Current Mode: Unknown
+---------------
+Sound Devices
+---------------
+---------------
+Disk & DVD/CD-ROM Drives
+---------------
+      Drive: C:
+ Free Space: 286.6 GB
+Total Space: 950.2 GB
+File System: NTFS
+      Model: NVMe SAMSUNG MZVMA1T0HCLD-00BTW
+---------------

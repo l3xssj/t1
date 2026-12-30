@@ -1,0 +1,38 @@
+{
+  "id": "PCA-022",
+  "titulo": "120 FPS y aun así va a saltos",
+  "categoria": "Gaming",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-01-31",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 30.1,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 3825918,
+  "sha256": "095e82f240b452467e841c96df31aac3d6c1752eb82b5e4c41d38cbd723448e2",
+  "etiquetas": [
+    "#stuttering",
+    "#FPS",
+    "#PCgaming",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "problemas/pocos-fps.html",
+  "fuentes": [
+    "unity-fps",
+    "ms-sombreadores",
+    "epic-vram"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

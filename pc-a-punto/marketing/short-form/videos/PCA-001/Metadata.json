@@ -1,0 +1,37 @@
+{
+  "id": "PCA-001",
+  "titulo": "¿Qué SSD tiene tu ordenador?",
+  "categoria": "Hardware",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-01-10",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 23.95,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 4826514,
+  "sha256": "284f73ecd87ac31550fc8cf60c545399c8be72ef979ee8a7b49254b7770e2dd6",
+  "etiquetas": [
+    "#SSD",
+    "#Windows11",
+    "#hardware",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "guias/ssd-o-hdd.html",
+  "fuentes": [
+    "ms-rendimiento",
+    "ms-almacenamiento"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

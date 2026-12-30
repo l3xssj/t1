@@ -1,0 +1,38 @@
+{
+  "id": "PCA-023",
+  "titulo": "DLSS y FSR: más FPS casi sin perder imagen",
+  "categoria": "Gaming",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-02-01",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 32.95,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 3936778,
+  "sha256": "4bda1e14dab90c568caa13a02a614221f05e728183b1da8832ccac3ac8054e8f",
+  "etiquetas": [
+    "#DLSS",
+    "#FSR",
+    "#PCgaming",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "glosario.html#dlss",
+  "fuentes": [
+    "nvidia-dlss",
+    "amd-fsr",
+    "amd-fotogramas"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

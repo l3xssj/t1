@@ -1,0 +1,34 @@
+{
+  "id": "PCA-030",
+  "titulo": "PC a Punto: entiende tu PC gratis",
+  "categoria": "La aplicación",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-02-08",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": "Antes hay que publicar la web: el vídeo dice que el enlace está en el perfil",
+  "duracion": 26.47,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 8862753,
+  "sha256": "6c2b41fab558f51a233f97a228f8a92f75f577181b41d3b3d2e60e8e44519a2d",
+  "etiquetas": [
+    "#PCgaming",
+    "#Windows11",
+    "#hardware",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "app/",
+  "fuentes": [],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

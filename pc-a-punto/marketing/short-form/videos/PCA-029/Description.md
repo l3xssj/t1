@@ -1,0 +1,37 @@
+# PCA-029. ¿Qué mejoro primero en mi PC?
+
+Publicar: domingo 07/02/2027, 19:30. **Antes hay que publicar la web: el vídeo dice que el enlace está en el perfil.**
+
+## TikTok
+
+Te lo ordena según tu equipo, y lo gratis va delante. Escribes tus piezas y PC a Punto te ordena qué mirar primero. Lo gratis va delante y, si falta un dato, te lo dice.
+
+#PCgaming #hardware #Windows11 #informatica #PCaPunto
+
+## Instagram Reels
+
+Te lo ordena según tu equipo, y lo gratis va delante.
+
+Escribes tus piezas y PC a Punto te ordena qué mirar primero. Lo gratis va delante y, si falta un dato, te lo dice.
+
+¿Qué te ha salido el primero de la lista?
+
+Voz sintética y gráficos propios.
+
+#PCgaming #hardware #Windows11 #informatica #PCaPunto
+
+(Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
+
+## YouTube Shorts
+
+Título: ¿Qué mejoro primero en mi PC?
+
+Te lo ordena según tu equipo, y lo gratis va delante. Escribes tus piezas y PC a Punto te ordena qué mirar primero. Lo gratis va delante y, si falta un dato, te lo dice.
+
+Voz sintética y gráficos propios.
+
+#PCgaming #hardware #Windows11 #informatica #PCaPunto
+
+## Comentario fijado
+
+¿Qué te ha salido el primero de la lista?

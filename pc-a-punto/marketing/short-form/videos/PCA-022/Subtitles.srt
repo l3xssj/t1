@@ -1,0 +1,75 @@
+1
+00:00:00,100 --> 00:00:02,842
+120 FPS y aun así va a saltos.
+
+2
+00:00:02,842 --> 00:00:04,324
+Te explico por qué.
+
+3
+00:00:04,324 --> 00:00:06,029
+El contador enseña la media.
+
+4
+00:00:06,029 --> 00:00:06,796
+Pero si una sola
+
+5
+00:00:06,796 --> 00:00:08,549
+imagen tarda mucho más que las demás,
+
+6
+00:00:08,549 --> 00:00:09,730
+tú notas un parón.
+
+7
+00:00:09,730 --> 00:00:10,903
+Causas típicas:
+
+8
+00:00:10,903 --> 00:00:12,911
+el juego preparando sombreadores,
+
+9
+00:00:12,911 --> 00:00:13,851
+la VRAM llena,
+
+10
+00:00:13,851 --> 00:00:16,278
+programas de fondo o demasiado calor.
+
+11
+00:00:16,278 --> 00:00:17,603
+Prueba en este orden:
+
+12
+00:00:17,603 --> 00:00:19,043
+déjalo terminar de cargar,
+
+13
+00:00:19,043 --> 00:00:20,065
+cierra lo de fondo,
+
+14
+00:00:20,065 --> 00:00:21,470
+baja texturas y limita
+
+15
+00:00:21,470 --> 00:00:23,863
+los FPS un poco por debajo de tu media.
+
+16
+00:00:23,863 --> 00:00:24,966
+Mejor noventa estables
+
+17
+00:00:24,966 --> 00:00:26,768
+que ciento veinte con parones.
+
+18
+00:00:26,768 --> 00:00:28,278
+Si juegas a algo que va a saltos,
+
+19
+00:00:28,278 --> 00:00:29,614
+prueba esto hoy.

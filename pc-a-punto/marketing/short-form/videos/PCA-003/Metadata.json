@@ -1,0 +1,37 @@
+{
+  "id": "PCA-003",
+  "titulo": "No compres otro disco sin comprobar esto",
+  "categoria": "Antes de comprar",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-01-12",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 28.73,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 3827596,
+  "sha256": "145bb42e8b1340fb88dda926fe2a35b6532102e284b19612a833675b04e01871",
+  "etiquetas": [
+    "#SSD",
+    "#NVMe",
+    "#montarPC",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "guias/que-ssd-es-compatible.html",
+  "fuentes": [
+    "kingston-m2",
+    "msi-z390"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

@@ -1,0 +1,3 @@
+const m=document.querySelector('.portada .mapa'),d=document.querySelector('.dice'),t=JSON.parse(document.getElementById('piezas').textContent);
+const ver=e=>{const g=e.target.closest('[data-zona]');if(!g)return;m.querySelectorAll('.sel').forEach(x=>x.classList.remove('sel'));m.querySelectorAll('[data-zona="'+g.dataset.zona+'"]').forEach(x=>x.classList.add('sel'));const [a,b]=t[g.dataset.zona];d.replaceChildren(Object.assign(document.createElement('b'),{textContent:a}),Object.assign(document.createElement('p'),{textContent:b}))};
+m.addEventListener('click',ver);m.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();ver(e)}});

@@ -1,0 +1,63 @@
+1
+00:00:00,276 --> 00:00:02,134
+¿Sirve de algo ir a 200 FPS
+
+2
+00:00:02,134 --> 00:00:04,088
+con un monitor de sesenta hercios?
+
+3
+00:00:04,088 --> 00:00:05,574
+Los FPS son las imágenes
+
+4
+00:00:05,574 --> 00:00:06,870
+que prepara la gráfica.
+
+5
+00:00:06,870 --> 00:00:09,196
+Los hercios, las que enseña el monitor.
+
+6
+00:00:09,196 --> 00:00:10,357
+Si prepara doscientas
+
+7
+00:00:10,357 --> 00:00:12,064
+y el monitor enseña sesenta,
+
+8
+00:00:12,064 --> 00:00:13,129
+tú ves sesenta.
+
+9
+00:00:13,129 --> 00:00:14,696
+El juego responde algo antes,
+
+10
+00:00:14,696 --> 00:00:16,017
+pero no ves más.
+
+11
+00:00:16,017 --> 00:00:16,727
+Y al revés:
+
+12
+00:00:16,727 --> 00:00:18,724
+un monitor de 240 con un juego
+
+13
+00:00:18,724 --> 00:00:20,423
+a cincuenta enseña cincuenta.
+
+14
+00:00:20,423 --> 00:00:21,375
+Antes de comprar,
+
+15
+00:00:21,375 --> 00:00:23,153
+mira cuál de los dos se queda corto.
+
+16
+00:00:23,153 --> 00:00:24,988
+Ese es el que hay que cambiar.

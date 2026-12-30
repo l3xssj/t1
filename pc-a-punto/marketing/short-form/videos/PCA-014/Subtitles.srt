@@ -1,0 +1,75 @@
+1
+00:00:00,116 --> 00:00:01,254
+Si una web te pide pulsar
+
+2
+00:00:01,254 --> 00:00:03,363
+unas teclas y pegar algo, ciérrala.
+
+3
+00:00:03,363 --> 00:00:04,699
+Suele parecer un captcha:
+
+4
+00:00:04,699 --> 00:00:06,130
+«demuestra que eres humano».
+
+5
+00:00:06,130 --> 00:00:08,068
+Y te da instrucciones raras.
+
+6
+00:00:08,068 --> 00:00:09,169
+Te hace abrir Ejecutar,
+
+7
+00:00:09,169 --> 00:00:10,086
+pegar un texto que no has
+
+8
+00:00:10,086 --> 00:00:11,412
+visto y darle a Intro.
+
+9
+00:00:11,412 --> 00:00:12,189
+Y así instalas
+
+10
+00:00:12,189 --> 00:00:14,305
+tú un programa que roba contraseñas.
+
+11
+00:00:14,305 --> 00:00:15,407
+Quédate con esto:
+
+12
+00:00:15,407 --> 00:00:16,487
+un captcha de verdad
+
+13
+00:00:16,487 --> 00:00:18,249
+nunca sale del navegador.
+
+14
+00:00:18,249 --> 00:00:19,276
+¿Ya lo hiciste?
+
+15
+00:00:19,276 --> 00:00:20,542
+Desconecta internet,
+
+16
+00:00:20,542 --> 00:00:21,842
+pasa el antivirus y cambia
+
+17
+00:00:21,842 --> 00:00:24,027
+las contraseñas desde otro dispositivo.
+
+18
+00:00:24,027 --> 00:00:25,222
+Mándaselo a esa persona
+
+19
+00:00:25,222 --> 00:00:26,709
+que hace clic en todo.

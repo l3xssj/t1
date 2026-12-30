@@ -1,0 +1,6 @@
+Este ajuste te da más FPS casi sin perder imagen.
+El juego dibuja a menos resolución, y un algoritmo reconstruye la imagen grande.
+DLSS es de NVIDIA y pide una RTX. FSR es de AMD, y sus versiones 2 y 3 funcionan en casi cualquiera. XeSS es el de Intel.
+Empieza por Calidad. Rendimiento sube más los FPS, pero se ve peor.
+Y no lo confundas con generar fotogramas. Eso inventa imágenes: se ve más fluido, pero el ratón no responde antes.
+Actívalo, juega cinco minutos y decide con tus ojos.

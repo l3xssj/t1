@@ -1,0 +1,6 @@
+Si una web te pide pulsar unas teclas y pegar algo, ciérrala.
+Suele parecer un captcha: «demuestra que eres humano». Y te da instrucciones raras.
+Te hace abrir Ejecutar, pegar un texto que no has visto y darle a Intro. Y así instalas tú un programa que roba contraseñas.
+Quédate con esto: un captcha de verdad nunca sale del navegador.
+¿Ya lo hiciste? Desconecta internet, pasa el antivirus y cambia las contraseñas desde otro dispositivo.
+Mándaselo a esa persona que hace clic en todo.

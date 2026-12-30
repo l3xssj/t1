@@ -1,0 +1,6 @@
+Una aplicación gratis para entender tu PC. Sin cuenta y sin instalar nada.
+Este es el mapa de tu PC. Lo que falta por saber sale a trazos, y te enseña a averiguarlo.
+¿Va lento? Respondes a unas preguntas y te ordena las causas, con cómo comprobar cada una.
+Tiene catorce guías paso a paso y un glosario para las siglas raras.
+Y saca un informe en PDF para mandárselo a quien te ayude.
+Lo que escribes se queda en tu navegador. Tienes el enlace en el perfil.

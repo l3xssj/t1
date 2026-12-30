@@ -1,0 +1,6 @@
+¿Tienes 16 gigas de RAM y no sabes si necesitas más? No preguntes: mídelo.
+Abre lo que usas siempre: el navegador, tu juego y el chat de voz.
+En el Administrador de tareas entra en Memoria y mira cuánta está en uso.
+Por debajo del 80 %, te sobra. Entre ochenta y ochenta y cinco, vas bien. Si se queda por encima, ahí sí.
+Y ojo al precio: la memoria se ha puesto muy cara. No la compres por si acaso.
+Si no la llenas, tu PC no va a ir más rápido por tener el doble.

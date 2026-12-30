@@ -1,0 +1,63 @@
+1
+00:00:00,113 --> 00:00:02,393
+M.2 no significa rápido.
+
+2
+00:00:02,393 --> 00:00:03,345
+Y por esta confusión
+
+3
+00:00:03,345 --> 00:00:05,115
+se devuelven muchos discos.
+
+4
+00:00:05,115 --> 00:00:06,741
+M.2 es la forma:
+
+5
+00:00:06,741 --> 00:00:07,878
+una tarjeta alargada
+
+6
+00:00:07,878 --> 00:00:09,460
+que se atornilla a la placa.
+
+7
+00:00:09,460 --> 00:00:12,080
+SATA y NVMe son los idiomas que habla.
+
+8
+00:00:12,080 --> 00:00:13,781
+Por fuera, casi iguales.
+
+9
+00:00:13,781 --> 00:00:14,397
+Un SATA llega
+
+10
+00:00:14,397 --> 00:00:16,625
+a unos 550 megas por segundo.
+
+11
+00:00:16,625 --> 00:00:19,373
+Uno NVMe sencillo pasa de los 2000.
+
+12
+00:00:19,373 --> 00:00:21,042
+En el día a día se nota menos.
+
+13
+00:00:21,042 --> 00:00:22,837
+Pero si tu ranura no habla ese idioma,
+
+14
+00:00:22,837 --> 00:00:24,678
+no funciona, aunque entre.
+
+15
+00:00:24,678 --> 00:00:26,535
+Así que mira primero el idioma,
+
+16
+00:00:26,535 --> 00:00:28,068
+y después la velocidad.

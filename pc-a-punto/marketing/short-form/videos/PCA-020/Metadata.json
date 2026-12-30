@@ -1,0 +1,38 @@
+{
+  "id": "PCA-020",
+  "titulo": "No pagues por actualizar controladores",
+  "categoria": "Errores habituales",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-01-29",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 26.94,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 4822170,
+  "sha256": "0aa0d468837d7576751b2d35fb403bfcf65a4a53d68623b4406a3df6b5487776",
+  "etiquetas": [
+    "#Windows11",
+    "#drivers",
+    "#trucosPC",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "guias/controladores.html",
+  "fuentes": [
+    "ms-controladores",
+    "ms-controladores-wu",
+    "ms-dispositivos"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

@@ -1,0 +1,8 @@
+{
+  "web": "",
+  "venta": { "activa": false, "enlace": "" },
+  "titular": { "nombre": "", "nif": "", "domicilio": "", "correo": "" },
+  "analitica": { "goatcounter": "" },
+  "verificacionGoogle": "",
+  "redes": { "tiktok": "", "instagram": "", "youtube": "" }
+}

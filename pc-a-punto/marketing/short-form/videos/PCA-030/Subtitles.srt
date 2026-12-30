@@ -1,0 +1,67 @@
+1
+00:00:00,112 --> 00:00:01,226
+Una aplicación gratis
+
+2
+00:00:01,226 --> 00:00:02,604
+para entender tu PC.
+
+3
+00:00:02,604 --> 00:00:04,651
+Sin cuenta y sin instalar nada.
+
+4
+00:00:04,651 --> 00:00:06,504
+Este es el mapa de tu PC.
+
+5
+00:00:06,504 --> 00:00:08,361
+Lo que falta por saber sale a trazos,
+
+6
+00:00:08,361 --> 00:00:09,905
+y te enseña a averiguarlo.
+
+7
+00:00:09,905 --> 00:00:10,721
+¿Va lento?
+
+8
+00:00:10,721 --> 00:00:12,107
+Respondes a unas preguntas
+
+9
+00:00:12,107 --> 00:00:13,314
+y te ordena las causas,
+
+10
+00:00:13,314 --> 00:00:15,209
+con cómo comprobar cada una.
+
+11
+00:00:15,209 --> 00:00:16,811
+Tiene catorce guías paso a paso
+
+12
+00:00:16,811 --> 00:00:19,113
+y un glosario para las siglas raras.
+
+13
+00:00:19,113 --> 00:00:20,355
+Y saca un informe en PDF
+
+14
+00:00:20,355 --> 00:00:22,098
+para mandárselo a quien te ayude.
+
+15
+00:00:22,098 --> 00:00:23,004
+Lo que escribes se queda
+
+16
+00:00:23,004 --> 00:00:23,989
+en tu navegador.
+
+17
+00:00:23,989 --> 00:00:25,962
+Tienes el enlace en el perfil.

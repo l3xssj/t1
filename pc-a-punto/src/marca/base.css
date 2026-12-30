@@ -1,0 +1,46 @@
+@font-face { font-family: Archivo; src: url('@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2') format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+
+/* Los colores salen de una placa base: máscara de soldadura, contactos dorados y puertos traseros. */
+:root {
+  color-scheme: light;
+  --fondo: #f1f5f3; --hoja: #fff; --hundido: #e6eeea; --tinta: #10261f; --tinta2: #4b6058; --linea: #cfdbd5;
+  --mascara: #0e5a47; --mascara2: #0b4a3a; --oro: #d9a21b; --accion: #0e5a47; --accion2: #0b4838; --accion-tinta: #fff; --enlace: #0b5f4a;
+  --ok: #1b7040; --ok-f: #e0f2e6; --prob: #1f5fae; --prob-f: #e3edfa; --duda: #6a5000; --duda-f: #faf0d0; --mal: #a8261c; --mal-f: #fbe6e3;
+  --rosa: #e8638c; --azul: #2f6fde; --morado: #7a5bc7; --lima: #8dc63f;
+  --r1: 6px; --r2: 10px; --r3: 16px;
+}
+:root[data-tema='oscuro'] {
+  color-scheme: dark;
+  --fondo: #0a251e; --hoja: #11352b; --hundido: #0d2c24; --tinta: #eaf3ef; --tinta2: #a8c3b8; --linea: #28574a;
+  --mascara: #17755d; --mascara2: #0f5b48; --oro: #e9b53a; --accion: #e9b53a; --accion2: #f3c75c; --accion-tinta: #1d1700; --enlace: #8fd9be;
+  --ok: #8fdcab; --ok-f: #174a33; --prob: #a9cdfb; --prob-f: #1b3f5f; --duda: #f0cf77; --duda-f: #4a3d10; --mal: #ffb4aa; --mal-f: #5a231d;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { margin: 0; background: var(--fondo); color: var(--tinta); font: 400 1.0625rem/1.55 Archivo, system-ui, sans-serif; }
+h1, h2, h3 { font-stretch: 116%; font-weight: 700; line-height: 1.14; letter-spacing: -.012em; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(1.75rem, 1.35rem + 1.7vw, 2.6rem); } h2 { font-size: clamp(1.3rem, 1.15rem + .6vw, 1.65rem); } h3 { font-size: 1.1rem; font-stretch: 108%; }
+p { margin: 0; max-width: 68ch; } a { color: var(--enlace); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--oro); outline-offset: 2px; border-radius: 4px; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+/* Mapa del PC */
+.mapa { display: block; width: 100%; height: auto; font-family: Archivo, system-ui, sans-serif; }
+.mapa .pcb { fill: #0e5a47; } .mapa .pistas { fill: none; stroke: #1c7a62; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.mapa .taladro circle { fill: #0a3d30; stroke: #d9a21b; stroke-width: 3; } .mapa .oro, .mapa .marca1 { fill: #d9a21b; }
+.mapa .chipset { fill: #0a3d30; stroke: #2a8a70; stroke-width: 1.5; }
+.mapa .ranura { fill: #0a4335; stroke: #2a8a70; stroke-width: 1.5; } .mapa .toque { fill: transparent; }
+.mapa .pieza { fill: #15302a; stroke: #3f9a81; stroke-width: 1.5; } .mapa .chip { fill: #2d5147; }
+.mapa .falta .pieza { fill: transparent; stroke: #9fd3c2; stroke-dasharray: 6 5; } .mapa .falta .marca1 { opacity: .5; }
+.mapa .quizas { fill: #15302a; stroke: #9fd3c2; stroke-dasharray: 6 5; }
+.mapa .caja { fill: var(--hoja); stroke: var(--linea); stroke-width: 1.5; } .mapa .falta .caja { stroke-dasharray: 6 5; fill: transparent; stroke: var(--tinta2); }
+.mapa .det { fill: none; stroke: var(--tinta2); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; } .mapa .cables { stroke: var(--tinta2); stroke-width: 5; opacity: .5; }
+.mapa .puertos .fondo { fill: #c9d3ce; stroke: #0a3d30; stroke-width: 1.5; }
+.mapa .aro { fill: #0d221d; stroke: #3f9a81; stroke-width: 1.5; } .mapa .aspa { fill: none; stroke: #4c7568; stroke-width: 5; stroke-linecap: round; } .mapa .eje { fill: #d9a21b; }
+.mapa text { fill: #fff; } .mapa .n { font-size: 13.5px; font-stretch: 92%; opacity: .82; } .mapa .v { font-size: 16px; font-stretch: 86%; font-weight: 650; }
+.mapa [data-z=fuente] text, .mapa [data-z=discos] text, .mapa [data-z=monitor] text, .mapa [data-z=so] text { fill: var(--tinta); }
+.mapa .falta .v { font-weight: 500; opacity: .8; }
+.mapa [role=button] { cursor: pointer; outline: none; }
+.mapa [role=button]:is(:hover, :focus-visible) :is(.pieza, .caja, .chipset) { stroke: #d9a21b; stroke-width: 3; }
+.mapa .sel :is(.pieza, .caja, .chipset) { stroke: #d9a21b; stroke-width: 4; stroke-dasharray: none; } .mapa .puertos:hover .fondo, .mapa .sel .puertos .fondo, .mapa g:focus-visible .puertos .fondo { stroke: #d9a21b; stroke-width: 4; }
