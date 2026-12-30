@@ -100,7 +100,7 @@ export const VIDEOS = [
     { en: 'Son chips', m: ['directo'], capas: [D('chips')] },
     { en: 'Por eso', m: ['Windows'], capas: [P('sata', { y: 700 }), E(1, 'Windows y los juegos', 540, 350, null)] },
     { en: 'El disco viejo', m: ['copias'], capas: [P('hdd', { y: 700, u: [.5, .9] }), E(1, 'Copias', 540, 350, null)] },
-    { en: 'En un PC', capas: [LT(), P('m2encaja', { u: [.5, 1] })], clase: 'alto' },
+    { en: 'En un PC', capas: [LT({ top: 850, alto: 400 }), P('m2encaja', { u: [.5, 1] })], clase: 'alto' },
   ] },
   { id: 'PCA-012', planos: [
     { capas: [LT(), P('ddr4', { y: 980, s: .96 }), P('ddr5', { y: 1370, s: .96, u: [1, 0] })] },
@@ -230,7 +230,7 @@ export const VIDEOS = [
   { id: 'PCA-026', planos: [
     { capas: [LT(), P('modulos', { y: abajo })] },
     { en: 'Con uno', m: ['un carril', 'dos a la'], capas: [D('carriles', { n: 1 })] },
-    { en: 'Pero hay', m: ['la segunda', 'la cuarta'], capas: [P('ranuras', { clave: [[0, .04], [1, .4, .9, .6], [2, .86, .8, .5]] }), E(1, 'La segunda', 300, 330, [560, 700], { va: 2, ya: .45 }), E(2, 'La cuarta', 300, 330, [640, 700])] },
+    { en: 'Pero hay', m: ['la segunda', 'la cuarta'], capas: [P('ranuras', { clave: [[0, .04], [1, .4, .9, .6], [2, .86, .8, .5]] }), E(1, 'La segunda', 300, 330, [640, 610], { va: 2 }), E(2, 'La cuarta', 760, 265, [708, 508])] },
     { en: '¿Cuántos', m: ['Memoria', 'Ranuras usadas'], capas: [U('tareas', { sel: 'memoria', graf: 'memoria' }, { foco: [[1, '.n-memoria'], [2, '.ran', 1.6]], cursor: [[1, '.n-memoria']] })] },
     { en: 'Antes de', m: ['confírmalo', 'apaga', 'toca metal'], capas: [PI([['Confírmalo en el manual', 'manual'], ['Apaga y desenchufa', 'desenchufa'], ['Toca metal', 'metal']])] },
     { en: 'Si ya', capas: [LT(), P('modulos', { y: abajo, u: [1, .4] })] },
