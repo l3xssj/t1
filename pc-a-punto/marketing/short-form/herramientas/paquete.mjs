@@ -9,7 +9,7 @@ const DIA = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 's
 const limpio = (di) => di.replace(/\[([^|\]]+)\|[^\]]+\]/g, '$1').replace(/[*^]/g, ''), dicho = (di) => di.replace(/\[[^|\]]+\|([^\]]+)\]/g, '$1').replace(/[*^]/g, '');
 const srtT = (t) => { const m = Math.round(t * 1000); return `${String(Math.floor(m / 36e5)).padStart(2, '0')}:${String(Math.floor(m / 6e4) % 60).padStart(2, '0')}:${String(Math.floor(m / 1000) % 60).padStart(2, '0')},${String(m % 1000).padStart(3, '0')}`; };
 const csv = (l) => l.map((x) => (/[";\n]/.test(x = String(x ?? '')) ? `"${x.replaceAll('"', '""')}"` : x)).join(';'), w = (f, t) => { mkdirSync(join(f, '..'), { recursive: true }); writeFileSync(f, t.endsWith('\n') ? t : t + '\n'); };
-const ETIQ = (g) => [...g.tags, 'informatica', 'PCaPunto'].map((x) => '#' + x);
+const ETIQ = (g) => [...g.tags, 'informatica', MARCA.nombre.replace(/ /g, '')].map((x) => '#' + x);
 const VOZ = 'Voz sintética y gráficos propios.';
 const textos = (g) => {
   const app = g.app ? (WEB ? '\n\nEnlace en el perfil.' : '') : WEB ? '\n\nGuía completa en el enlace del perfil.' : '';

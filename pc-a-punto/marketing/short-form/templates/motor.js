@@ -13,6 +13,8 @@ function prepara(el, i) {
   return { el, i, s, ini: T.ini, fin, c, an, tk, aros, cur, menus: $$('[data-m]', el) };
 }
 function aplica(E, t) {
+  /* acercamiento muy lento: la imagen nunca se queda quieta */
+  if (E.fin && E.s.tipo !== 'cierre') { const z = $('.lz', E.el); if (z) z.style.transform = `scale(${(1 + .03 * L((t - E.ini) / Math.max(3, E.fin - E.ini))).toFixed(5)})`; }
   for (const { n, l, txt } of E.an) { let x = 0, y = 0, e = 1, r = 0, o = 1, usa = false;
     for (const [f, k, a, b, d, u] of l) { const q = t - E.c(k);
       if (f === 've') { const p = E.i === 0 && k == 0 ? 1 : sal(q / .32); o *= p; y += (1 - p) * 34; usa = true; }
@@ -54,7 +56,7 @@ const titulo = (s) => `<h2${s.t.length > 26 ? ' class="largo"' : ''}>${nb(s.t)}<
 function escena(s) { const f = TIPOS[s.tipo]; if (!f) throw new Error('tipo ' + s.tipo); return f(s); }
 function monta() {
   const v = document.createElement('div'); v.id = 'v'; v.className = 'c' + VIDEO.cat; document.body.append(v);
-  v.innerHTML = `<div id="fondo">${fondo(VIDEO.id)}</div><div class="marca">${LOGO}PC a Punto</div><svg class="pista" viewBox="0 0 952 26"><line x1="0" x2="952" y1="13" y2="13" stroke="var(--ln)" stroke-width="8" stroke-linecap="round"/><line id="luz" x1="0" x2="0" y1="13" y2="13" stroke="var(--oro)" stroke-width="8" stroke-linecap="round"/>${TIEMPOS.escenas.slice(1).map((e) => { const x = (952 * e.ini) / TIEMPOS.dur; return `<circle class="via" data-x="${x}" cx="${x}" cy="13" r="10" stroke="var(--oro)" stroke-width="5"/>`; }).join('')}<circle id="gota" cy="13" r="12" fill="#ffe39a"/></svg><div class="sub"></div>`;
+  v.innerHTML = `<div id="fondo">${fondo(VIDEO.id)}</div><div class="marca">${LOGO}${NOMBRE}</div><svg class="pista" viewBox="0 0 952 26"><line x1="0" x2="952" y1="13" y2="13" stroke="var(--ln)" stroke-width="8" stroke-linecap="round"/><line id="luz" x1="0" x2="0" y1="13" y2="13" stroke="var(--oro)" stroke-width="8" stroke-linecap="round"/>${TIEMPOS.escenas.slice(1).map((e) => { const x = (952 * e.ini) / TIEMPOS.dur; return `<circle class="via" data-x="${x}" cx="${x}" cy="13" r="10" stroke="var(--oro)" stroke-width="5"/>`; }).join('')}<circle id="gota" cy="13" r="12" fill="#ffe39a"/></svg><div class="sub"></div>`;
   if (MODO === 'portada') { v.classList.add('portada'); $('.pista').remove(); $('.sub').remove(); const s = { ...VIDEO.escenas[0], t: nb(VIDEO.portada) }; const d = document.createElement('div'); d.className = 'esc'; d.innerHTML = `<h2${s.t.length > 20 || /[^\s¿?:]{11}/.test(s.t) ? ' class="largo"' : ''}>${s.t}</h2><div class="lz">${DIB[s.dib](s.p ?? {})}</div>`; v.append(d); const E = { el: d, i: 0, s, ini: 0, c: (k) => (k == 0 ? 0 : 1), an: $$('[data-a]', d).map((n) => ({ n, l: n.dataset.a.split(';').map((x) => x.trim().split(':')), txt: n.textContent })), tk: $$('[data-t]', d).map((n) => ({ n, f: TICK[n.dataset.t] })), aros: [], menus: [] }; aplica(E, 2.2); $$('.corriente').forEach((c) => c.remove()); return; }
   ESC = VIDEO.escenas.map((s, i) => { const d = document.createElement('div'); d.className = `esc ${s.tipo === 'gancho' ? 'gancho' : s.tipo === 'cierre' ? 'cie' : ''}`; d.innerHTML = escena(s); v.insertBefore(d, $('.sub')); return prepara(d, i); });
   for (const E of ESC) { const lz = $('.lz', E.el), h = E.el.scrollHeight; if (h > 962) window.AVISOS.push(`escena ${E.i + 1}: contenido de ${h}px (caben 960)`); if (E.el.scrollWidth > 954 && !E.s.cursor) window.AVISOS.push(`escena ${E.i + 1}: ancho ${E.el.scrollWidth}`); }

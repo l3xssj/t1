@@ -1,5 +1,7 @@
 # Roofyear: empieza aquí
 
+> **Hay dos proyectos en este repositorio.** Este es Roofyear. El otro, **PC a Punto**, está en la carpeta [pc-a-punto](pc-a-punto/README.md).
+
 Un programa para que las comunidades pequeñas de Estados Unidos sepan cuánto ahorrar para el tejado y otras grandes reparaciones. Gratis hasta 8 componentes, 79 $ la versión completa.
 
 **Estado a 29 de diciembre de 2026: listo para vender, todavía no está a la venta.** La [web](https://l3xssj.github.io/cuadrantia/roofyear/) ya está publicada con la versión gratis. Faltan la consulta al gestor y la tienda, que tienes que abrir tú.

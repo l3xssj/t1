@@ -1,0 +1,18 @@
+# Bloqueos
+
+| Qué está parado | Por qué | Quién lo desbloquea | Mientras tanto |
+|---|---|---|---|
+| Nombre definitivo | Lo usan otros negocios de informática. No he consultado el registro oficial | Lex, [paso 2](docs/MIS_TAREAS.md) | Se cambia en una línea |
+| Publicar la web | Hace falta tu permiso y dónde | Lex, paso 6 | Construida y probada en local |
+| Vender | Alta fiscal, datos legales y tienda | Lex y gestor, pasos 3 y 7 | El botón de compra no aparece |
+| Publicar vídeos | Son tus cuentas | Lex, pasos 4 y 5 | Los 30 listos para subir |
+| Vídeos 29 y 30 | Dicen «enlace en el perfil» | Que la web esté publicada | Son los del 7 y 8 de febrero |
+| Volumen de búsquedas | Las herramientas piden cuenta o pago | Search Console, cuando haya web | No se han inventado datos |
+
+## Sin comprobar
+
+- **La voz no la ha oído una persona.** La ha entendido un reconocedor de voz.
+- **El lector de Información del sistema** solo se ha probado con muestras que preparé yo; el de DxDiag, con archivos de ejemplo de varios equipos.
+- **Safari y Firefox:** las pruebas automáticas son en Chromium.
+- **Los pasos de Windows** salen de la documentación de Microsoft. No los he repetido en un Windows real.
+- **Los límites de programación de las redes** cambian a menudo. Son de diciembre de 2026.
