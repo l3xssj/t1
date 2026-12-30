@@ -107,7 +107,7 @@ export const VIDEOS = [
     { en: 'Fíjate', m: ['muesca', 'no entra'], capas: [P('ddr4', { y: 440, u: [.46, .54] }), P('ddr5', { y: 830, u: [.46, .54] }), D('muescas', {}, { y: 640 })] },
     { en: 'Quien decide', m: ['placa base', 'un solo'], capas: [P('ranuras'), E(2, 'Un solo tipo', 640, 330, [700, 560], { c: 'oro' })] },
     { en: '¿Cuál tienes', m: ['Memoria', 'la velocidad'], capas: [U('tareas', { sel: 'memoria', graf: 'memoria' }, { foco: [[1, '.n-memoria'], [2, '.vel', 1.6]], cursor: [[1, '.n-memoria']] })] },
-    { en: 'Hasta', m: ['Hasta', 'De 4800'], capas: [P('ddr4', { y: 470, u: [.2, .5], s: .92 }), P('ddr5', { y: 830, k: 2, u: [.8, .5], s: .92 }), E(1, 'Hasta 3600', 540, 300, null), E(2, 'De 4800 para arriba', 540, 660, null)] },
+    { en: 'Hasta', m: ['Hasta', 'De 4800'], capas: [P('ddr4', { y: 470, u: [.2, .5], s: .92 }), P('ddr5', { y: 858, k: 2, u: [.8, .5], s: .92 }), E(1, 'Hasta 3600', 540, 282, null), E(2, 'De 4800 para arriba', 540, 668, null)] },
     { en: 'Y si vas', capas: [LT(), P('modulos', { y: abajo, u: [.1, .7] })] },
   ] },
   { id: 'PCA-013', planos: [
@@ -239,7 +239,7 @@ export const VIDEOS = [
     { capas: [LT(), D('copias', { rota: 1 }, { y: 1210, s: .95 })] },
     { en: 'La regla', m: ['tres copias', 'dos soportes', 'una fuera'], capas: [D('copias', { n: 1 })] },
     { en: 'En la práctica', m: ['tu PC', 'un disco', 'la nube'], capas: [PI([['Tu PC', 'pc'], ['Un disco externo', 'externo'], ['La nube', 'nube']])] },
-    { en: 'Cuando acabes', m: ['desenchufa'], capas: [P('externo', { y: 660, clave: [[0, .1], [1, 1, 1.3]] })] },
+    { en: 'Cuando acabes', m: ['desenchufa'], capas: [P('externo', { x: 505, y: 660, clave: [[0, .1], [1, 1, 1.3]] })] },
     { en: 'Un virus', m: ['cifra archivos', 'conectado'], capas: [D('cifra')] },
     { en: 'Y abre', m: ['abre dos'], capas: [D('copias', { ok: 1 })] },
     { en: 'Una copia', capas: [LC()] },

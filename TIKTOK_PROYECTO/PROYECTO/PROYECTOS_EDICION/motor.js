@@ -11,7 +11,7 @@ function animado(raiz) { return $$('[data-a]', raiz).map((n) => ({ n, l: n.datas
 function mueve(an, t, c) {
   for (const { n, l, txt } of an) { let x = 0, y = 0, e = 1, r = 0, o = 1, usa = false;
     for (const [f, k, a, b, d, u] of l) { const q = t - c(k);
-      if (f === 've') { const p = sal(q / .3); o *= p; y += (1 - p) * 30; usa = true; }
+      if (f === 've') { const p = sal((q - (+a || 0)) / .3); o *= p; y += (1 - p) * 30; usa = true; }
       else if (f === 'pop') { const p = bote(q / .34); o *= L(q / .1); e *= .55 + .45 * p; usa = true; }
       else if (f === 'va') { o *= 1 - L(q / .22); usa = true; }
       else if (f === 'on') n.classList.toggle('on', q >= 0 && (a === undefined || t < c(a)));
