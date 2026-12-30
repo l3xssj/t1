@@ -1,0 +1,37 @@
+{
+  "id": "PCA-021",
+  "titulo": "Tu juego va bien y de repente pega tirones: la VRAM",
+  "categoria": "Gaming",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-01-30",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 28.74,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 4532899,
+  "sha256": "ba8ebf08e94b15346678785913b3a00f17618626f05287343ad8702a56196df6",
+  "etiquetas": [
+    "#VRAM",
+    "#PCgaming",
+    "#GPU",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "problemas/pocos-fps.html",
+  "fuentes": [
+    "epic-vram",
+    "ms-rendimiento"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

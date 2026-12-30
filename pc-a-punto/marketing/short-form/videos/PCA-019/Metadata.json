@@ -1,0 +1,36 @@
+{
+  "id": "PCA-019",
+  "titulo": "El dato que siempre te van a pedir: tu placa base",
+  "categoria": "Hardware",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-01-28",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 26.67,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 4686198,
+  "sha256": "b04c2a58c7df7117bc5c3d8a8cfffcc1f1c95fb4c8b1ab5de3b128d4472d09b2",
+  "etiquetas": [
+    "#placabase",
+    "#hardware",
+    "#montarPC",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "guias/identificar-placa.html",
+  "fuentes": [
+    "ms-msinfo"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

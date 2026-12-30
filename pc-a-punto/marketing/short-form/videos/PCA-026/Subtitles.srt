@@ -1,0 +1,75 @@
+1
+00:00:00,113 --> 00:00:01,576
+Dos módulos de ocho gigas
+
+2
+00:00:01,576 --> 00:00:03,746
+suelen rendir más que uno de dieciséis.
+
+3
+00:00:03,746 --> 00:00:04,899
+Con uno, el procesador
+
+4
+00:00:04,899 --> 00:00:06,487
+tiene un carril hacia la memoria.
+
+5
+00:00:06,487 --> 00:00:08,131
+Con dos, usa dos a la vez.
+
+6
+00:00:08,131 --> 00:00:09,636
+Se llama doble canal.
+
+7
+00:00:09,636 --> 00:00:11,218
+Pero hay que ponerlos bien.
+
+8
+00:00:11,218 --> 00:00:12,463
+Con cuatro ranuras,
+
+9
+00:00:12,463 --> 00:00:13,682
+suele ser la segunda y la cuarta
+
+10
+00:00:13,682 --> 00:00:15,373
+contando desde el procesador.
+
+11
+00:00:15,373 --> 00:00:16,451
+¿Cuántos tienes?
+
+12
+00:00:16,451 --> 00:00:17,845
+Administrador de tareas,
+
+13
+00:00:17,845 --> 00:00:19,695
+Memoria, Ranuras usadas.
+
+14
+00:00:19,695 --> 00:00:20,554
+Antes de moverlos:
+
+15
+00:00:20,554 --> 00:00:21,738
+confírmalo en el manual,
+
+16
+00:00:21,738 --> 00:00:23,108
+apaga y desenchufa,
+
+17
+00:00:23,108 --> 00:00:24,328
+y toca metal.
+
+18
+00:00:24,379 --> 00:00:26,108
+Si ya tienes dos y están mal puestos,
+
+19
+00:00:26,108 --> 00:00:27,526
+moverlos es gratis.

@@ -1,0 +1,37 @@
+{
+  "id": "PCA-017",
+  "titulo": "¿Disco lleno? No borres carpetas al azar",
+  "categoria": "Solución de problemas",
+  "lote": "2027-01-lanzamiento",
+  "publicar": "2027-01-26",
+  "hora": "19:30",
+  "estado": "listo",
+  "publicado": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "requisito": null,
+  "duracion": 25,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC",
+  "bytes": 4519371,
+  "sha256": "7d9e156f3b3dbc8e4e8a02ad48f02336577d001ec28191e06ada52cebf09ecde",
+  "etiquetas": [
+    "#Windows11",
+    "#trucosPC",
+    "#almacenamiento",
+    "#informatica",
+    "#PCaPunto"
+  ],
+  "enlace": "guias/liberar-espacio.html",
+  "fuentes": [
+    "ms-espacio",
+    "ms-almacenamiento"
+  ],
+  "voz": "Piper es_ES-davefx-medium (CC0)",
+  "etiqueta_ia_instagram": true
+}

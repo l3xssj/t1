@@ -1,0 +1,67 @@
+1
+00:00:00,100 --> 00:00:01,087
+Tres medidas antes
+
+2
+00:00:01,087 --> 00:00:02,563
+de comprar una gráfica.
+
+3
+00:00:02,563 --> 00:00:03,782
+Una: el largo.
+
+4
+00:00:03,782 --> 00:00:04,594
+Mide el hueco dentro
+
+5
+00:00:04,594 --> 00:00:05,720
+de la caja y compáralo
+
+6
+00:00:05,720 --> 00:00:07,533
+con los milímetros de la ficha.
+
+7
+00:00:07,533 --> 00:00:08,798
+Dos: la fuente.
+
+8
+00:00:08,798 --> 00:00:09,641
+Mira los vatios
+
+9
+00:00:09,641 --> 00:00:11,209
+en su etiqueta y lo que recomienda
+
+10
+00:00:11,209 --> 00:00:12,798
+el fabricante de la gráfica.
+
+11
+00:00:12,798 --> 00:00:14,368
+Tres: los conectores.
+
+12
+00:00:14,368 --> 00:00:15,645
+Los hay de seis pines,
+
+13
+00:00:15,645 --> 00:00:17,155
+de ocho y de dieciséis.
+
+14
+00:00:17,155 --> 00:00:19,229
+Mira cuáles pide y cuáles tienes.
+
+15
+00:00:19,229 --> 00:00:21,050
+Y nunca uses cables de otra fuente,
+
+16
+00:00:21,050 --> 00:00:22,199
+aunque encajen.
+
+17
+00:00:22,199 --> 00:00:24,812
+Apunta las tres y compra una sola vez.

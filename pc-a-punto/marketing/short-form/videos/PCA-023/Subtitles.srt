@@ -1,0 +1,79 @@
+1
+00:00:00,114 --> 00:00:01,055
+Este ajuste te da
+
+2
+00:00:01,055 --> 00:00:03,331
+más FPS casi sin perder imagen.
+
+3
+00:00:03,429 --> 00:00:05,461
+El juego dibuja a menos resolución,
+
+4
+00:00:05,461 --> 00:00:06,865
+y un algoritmo reconstruye
+
+5
+00:00:06,865 --> 00:00:08,089
+la imagen grande.
+
+6
+00:00:08,089 --> 00:00:11,110
+DLSS es de NVIDIA y pide una RTX.
+
+7
+00:00:11,110 --> 00:00:12,712
+FSR es de AMD,
+
+8
+00:00:12,712 --> 00:00:13,664
+y sus versiones 2
+
+9
+00:00:13,664 --> 00:00:15,698
+y 3 funcionan en casi cualquiera.
+
+10
+00:00:15,698 --> 00:00:17,742
+XeSS es el de Intel.
+
+11
+00:00:17,742 --> 00:00:19,102
+Empieza por Calidad.
+
+12
+00:00:19,102 --> 00:00:21,180
+Rendimiento sube más los FPS,
+
+13
+00:00:21,180 --> 00:00:22,323
+pero se ve peor.
+
+14
+00:00:22,323 --> 00:00:23,078
+Y no lo confundas
+
+15
+00:00:23,078 --> 00:00:24,503
+con generar fotogramas.
+
+16
+00:00:24,503 --> 00:00:25,966
+Eso inventa imágenes:
+
+17
+00:00:25,966 --> 00:00:26,988
+se ve más fluido,
+
+18
+00:00:26,988 --> 00:00:29,200
+pero el ratón no responde antes.
+
+19
+00:00:29,200 --> 00:00:30,071
+Actívalo, juega
+
+20
+00:00:30,071 --> 00:00:32,405
+cinco minutos y decide con tus ojos.

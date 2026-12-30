@@ -1,0 +1,67 @@
+1
+00:00:00,113 --> 00:00:01,727
+El dato que siempre te van a pedir:
+
+2
+00:00:01,727 --> 00:00:03,279
+qué placa base tienes.
+
+3
+00:00:03,279 --> 00:00:04,732
+Porque decide qué procesador,
+
+4
+00:00:04,732 --> 00:00:05,870
+qué memoria y qué discos
+
+5
+00:00:05,870 --> 00:00:06,936
+le puedes poner.
+
+6
+00:00:06,936 --> 00:00:07,853
+Abre Inicio,
+
+7
+00:00:07,853 --> 00:00:10,947
+escribe msinfo32 y pulsa Intro.
+
+8
+00:00:10,947 --> 00:00:12,375
+Busca Fabricante de placa base
+
+9
+00:00:12,375 --> 00:00:13,905
+y Producto de placa base.
+
+10
+00:00:13,905 --> 00:00:15,553
+Apunta las dos cosas.
+
+11
+00:00:15,553 --> 00:00:16,483
+Con eso encuentras
+
+12
+00:00:16,483 --> 00:00:18,225
+el manual en la web de la marca:
+
+13
+00:00:18,225 --> 00:00:21,575
+memorias, ranuras M.2 y procesadores.
+
+14
+00:00:21,575 --> 00:00:22,622
+¿Es un portátil?
+
+15
+00:00:22,622 --> 00:00:23,551
+Entonces busca
+
+16
+00:00:23,551 --> 00:00:24,921
+por el modelo del portátil,
+
+17
+00:00:24,921 --> 00:00:26,164
+no por la placa.

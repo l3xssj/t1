@@ -1,0 +1,71 @@
+1
+00:00:00,100 --> 00:00:00,900
+Tu juego va bien
+
+2
+00:00:00,900 --> 00:00:02,610
+y de repente pega tirones.
+
+3
+00:00:02,610 --> 00:00:03,669
+Mira esto.
+
+4
+00:00:03,669 --> 00:00:04,946
+La VRAM es la memoria
+
+5
+00:00:04,946 --> 00:00:06,357
+propia de la gráfica.
+
+6
+00:00:06,357 --> 00:00:08,461
+Ahí guarda sobre todo las texturas.
+
+7
+00:00:08,461 --> 00:00:09,911
+Cuando se llena, tiene que ir
+
+8
+00:00:09,911 --> 00:00:11,803
+a buscar cosas a la memoria del PC,
+
+9
+00:00:11,803 --> 00:00:13,066
+que está más lejos.
+
+10
+00:00:13,066 --> 00:00:14,458
+Y ahí llega el parón.
+
+11
+00:00:14,458 --> 00:00:16,066
+Míralo mientras juegas:
+
+12
+00:00:16,066 --> 00:00:17,541
+Administrador de tareas,
+
+13
+00:00:17,541 --> 00:00:20,215
+GPU, memoria de GPU dedicada.
+
+14
+00:00:20,215 --> 00:00:21,302
+¿Está al límite?
+
+15
+00:00:21,302 --> 00:00:23,314
+Baja texturas un punto o dos.
+
+16
+00:00:23,314 --> 00:00:24,266
+Es lo que más llena,
+
+17
+00:00:24,266 --> 00:00:26,045
+y muchas veces ni lo notas.
+
+18
+00:00:26,045 --> 00:00:28,229
+Prueba eso antes de cambiar de gráfica.

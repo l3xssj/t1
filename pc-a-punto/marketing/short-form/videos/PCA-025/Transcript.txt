@@ -1,0 +1,6 @@
+Este error es bastante común cuando actualizas Windows.
+El código asusta. Traducido, dice: no hay espacio en el disco.
+Libera al menos 20 gigas en la unidad de Windows y vuelve a intentarlo.
+¿Es otro código? Reinicia, desconecta los USB que no uses y pasa el solucionador de problemas de Windows Update.
+Y busca el código en la web de Microsoft. Hay páginas que te venden un reparador para cada número.
+Casi siempre es más simple de lo que parece.

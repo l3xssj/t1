@@ -1,0 +1,63 @@
+1
+00:00:00,100 --> 00:00:01,240
+No pagues por un programa
+
+2
+00:00:01,240 --> 00:00:02,897
+que actualiza controladores.
+
+3
+00:00:02,897 --> 00:00:04,696
+Un controlador es el traductor
+
+4
+00:00:04,696 --> 00:00:07,067
+entre Windows y cada pieza de tu PC.
+
+5
+00:00:07,067 --> 00:00:09,057
+La mayoría los pone Windows Update.
+
+6
+00:00:09,057 --> 00:00:10,852
+Mira también en opciones avanzadas,
+
+7
+00:00:10,852 --> 00:00:12,521
+actualizaciones opcionales.
+
+8
+00:00:12,521 --> 00:00:13,450
+El de la gráfica,
+
+9
+00:00:13,450 --> 00:00:15,481
+siempre de NVIDIA, AMD o Intel.
+
+10
+00:00:15,481 --> 00:00:17,075
+El de un portátil, de su marca.
+
+11
+00:00:17,075 --> 00:00:18,706
+Y el resto, de tu placa.
+
+12
+00:00:18,706 --> 00:00:20,679
+¿Algo falla justo después de actualizar?
+
+13
+00:00:20,679 --> 00:00:21,666
+En el Administrador
+
+14
+00:00:21,666 --> 00:00:23,703
+de dispositivos puedes revertir.
+
+15
+00:00:23,703 --> 00:00:24,783
+Y si todo funciona,
+
+16
+00:00:24,783 --> 00:00:26,444
+no hace falta tocar nada.

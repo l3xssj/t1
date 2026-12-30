@@ -1,0 +1,41 @@
+# PCA-028. PC de segunda mano: haz esto antes de pagar
+
+Publicar: sábado 06/02/2027, 19:30.
+
+## TikTok
+
+Cinco comprobaciones delante del vendedor. Pide verlo encendido y caliente, comprueba que las piezas coinciden con el anuncio, juega diez minutos y que el dueño quite su cuenta.
+
+#segundamano #PCgaming #Wallapop #informatica #PCaPunto
+
+## Instagram Reels
+
+Cinco comprobaciones delante del vendedor.
+
+Pide verlo encendido y caliente, comprueba que las piezas coinciden con el anuncio, juega diez minutos y que el dueño quite su cuenta.
+
+¿Te han colado alguna vez un PC que no era lo que ponía?
+
+Voz sintética y gráficos propios.
+
+#segundamano #PCgaming #Wallapop #informatica #PCaPunto
+
+(Al publicar, activa la etiqueta de IA de Instagram: la voz es sintética.)
+
+## YouTube Shorts
+
+Título: PC de segunda mano: haz esto antes de pagar
+
+Cinco comprobaciones delante del vendedor. Pide verlo encendido y caliente, comprueba que las piezas coinciden con el anuncio, juega diez minutos y que el dueño quite su cuenta.
+
+Fuentes consultadas:
+- Microsoft: Sugerencias para mejorar el rendimiento del PC
+- Microsoft: Antes de reciclar, vender o regalar tu PC con Windows
+
+Voz sintética y gráficos propios.
+
+#segundamano #PCgaming #Wallapop #informatica #PCaPunto
+
+## Comentario fijado
+
+¿Te han colado alguna vez un PC que no era lo que ponía?
