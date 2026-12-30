@@ -19,6 +19,7 @@ En orden y paso a paso en [docs/MIS_TAREAS.md](docs/MIS_TAREAS.md): escuchar tre
 ## Siguiente trabajo para Claude Code
 
 - [ ] Cambiar el nombre en todo y volver a generar los vídeos, si eliges otro
+- [ ] En PCA-030, cambiar «Entiende tu PC, gratis»: se parece al lema de MAI Setup. Mejor hacerlo a la vez que el nombre
 - [ ] Publicar la web cuando des permiso y añadir los enlaces a los textos
 - [ ] Activar la venta cuando tengas gestor, tienda y datos
 - [ ] Probar el lector con archivos reales de otros PC

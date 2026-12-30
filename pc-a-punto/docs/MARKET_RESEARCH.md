@@ -7,7 +7,7 @@ Consultas hechas el **29 de diciembre de 2026**. Los precios son los que enseña
 1. La duda existe y se repite: foros en español llenos de «¿qué cambio primero?» y «¿por qué va lento?».
 2. **La gente paga poco por esta información.** Lo que paga son reparaciones, cursos y programas que «lo arreglan solos». Hay mucho gratis.
 3. Montar un PC nuevo pieza a pieza ya lo resuelven al menos diez webs gratuitas en español. Ahí no se compite.
-4. El hueco es **el PC que ya tienes**: saber qué lleva, qué le pasa y si vale la pena gastar.
+4. **Corregido el 30 de diciembre:** ayudar con el PC que ya tienes **no es un hueco libre**. Hay al menos seis herramientas en español que ya lo hacen, casi todas gratis. [Ver cuáles](#gratis-o-casi-para-el-pc-que-ya-tienes).
 5. La vía más creíble para llegar a ingresos altos es ganar público con vídeos y la aplicación gratis, vender la versión completa a quien lleva varios equipos y probar después una edición para técnicos.
 
 ## Qué pregunta la gente (hilos reales)
@@ -29,7 +29,30 @@ Demuestran que la duda existe. **No demuestran que alguien pague por resolverla.
 
 [buildlab.es](https://buildlab.es/), [pcinfo.es](https://www.pcinfo.es/) (51 reglas), [pcscan.es](https://pcscan.es/configurador-pc), [setuplabpc.com](https://setuplabpc.com/), [pcmarker.com](https://pcmarker.com/), [KAMBIG](https://www.kambig.com/simulador-armado-pc), [mineshop.eu](https://mineshop.eu/es/pc-configurator), [dtinformatica.com.ar](https://dtinformatica.com.ar/asesor), [planmypc.com](https://planmypc.com/) (54.688 productos), [aipcbuilding.com](https://aipcbuilding.com/es).
 
-Límite común: parten de una lista de piezas nuevas. Ninguna de las que miré empieza por el equipo que ya tienes sobre la mesa.
+Límite común: parten de una lista de piezas nuevas.
+
+### Gratis o casi, para el PC que ya tienes
+
+Encontradas el 30 de diciembre de 2026, al buscar nombres. **La primera versión de este estudio decía que nadie lo hacía, y era un error mío.**
+
+| Herramienta | Qué hace | Precio | Hay que instalar algo |
+|---|---|---|---|
+| [MAI Setup](https://maisetup.com/) | Ficha del PC, compatibilidad, qué mejorar con tu presupuesto, diagnóstico por síntomas, juegos y guías | Gratis | Para ver la placa y los discos, un programa sin firmar |
+| [Argilum](http://argilum.com/) | Revisa Windows y lo explica con palabras claras | No lo comprobé | Sí |
+| [MaxMyFrames](https://maxmyframes.com/es) | Qué actualizar primero y por qué | Gratis | No |
+| [RigAnalyzer](https://riganalyzer.com/es) | Nota del equipo, FPS estimados y consejos de mejora | Gratis | No |
+| [MiPCPuede](https://mipcpuede.com/) | Si te va un juego y qué pieza mejorar | Gratis | No |
+| [RIP Tweaks](https://riptweaks.com/es/extras/pc-analysis) | Informe con qué arreglar y qué mejorar | 2,49 € | Sí |
+
+**La más parecida es MAI Setup.** Coincide en casi todo lo que PC a Punto da gratis: ficha guardada en el navegador, sin cuenta, y distinguir lo comprobado de lo probable. Su dominio es de agosto de 2026, así que también está empezando. No encontré datos de su público.
+
+Qué tiene PC a Punto que no vi en las páginas que leí de MAI Setup:
+
+- Leer la placa y los discos **sin instalar nada**, con el archivo que guarda Windows.
+- Llevar varios equipos, con tareas, historial y ficha de venta (versión completa).
+- Un vídeo diario para llegar a quien no busca herramientas.
+
+**Consecuencia:** es más difícil vender la versión completa a 14,90 € a un particular que tiene opciones gratis parecidas. La edición para talleres gana peso como hipótesis y conviene preguntar antes a técnicos.
 
 ### Programas de pago que «cuidan» el PC
 
@@ -74,13 +97,13 @@ De 1 (mal) a 5 (bien). *Dolor*: se ve en foros. *Pago*: hay alguien pagando hoy 
 
 | # | Enfoque | Para quién | Cómo ingresa | Dolor | Pago | Hueco | Encaje | Total |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Entender y diagnosticar el PC que ya tienes | Principiantes | Gratis, atrae | 5 | 1 | 4 | 5 | **15** |
+| 1 | Entender y diagnosticar el PC que ya tienes | Principiantes | Gratis, atrae | 5 | 1 | 2 | 5 | 13 |
 | 2 | Llevar varios equipos y planear mejoras | Quien ayuda a familia y amigos | Pago único, 14,90 € | 3 | 3 | 4 | 5 | **15** |
 | 3 | Edición Taller: informe de entrada y de entrega | Técnicos autónomos | Pago único alto o cuota | 3 | 5 | 3 | 4 | **15** |
 | 4 | Decidir de Windows 10 a 11 | Equipos de 2015–2019 | Dentro de la app | 5 | 1 | 3 | 5 | 14 |
 | 5 | Vender tu PC con una buena ficha | Vendedores de segunda mano | Dentro de la completa | 3 | 2 | 4 | 5 | 14 |
 | 6 | Comprar de segunda mano sin sustos | Compradores | Dentro de la completa | 4 | 2 | 3 | 5 | 14 |
-| 7 | ¿Será compatible esta mejora? | Quien va a comprar una pieza | Gratis, atrae | 5 | 1 | 3 | 5 | 14 |
+| 7 | ¿Será compatible esta mejora? | Quien va a comprar una pieza | Gratis, atrae | 5 | 1 | 2 | 5 | 13 |
 | 8 | Vídeos cortos con ingresos de la plataforma | Público general | Programas de creadores | 4 | 3 | 2 | 4 | 13 |
 | 9 | Enlaces de afiliado a piezas | Quien va a comprar | Comisión | 4 | 4 | 2 | 3 | 13 |
 | 10 | PC para simulación (iRacing y OBS) | Aficionados | Guía o módulo | 3 | 3 | 4 | 3 | 13 |
@@ -96,6 +119,8 @@ De 1 (mal) a 5 (bien). *Dolor*: se ve en foros. *Pago*: hay alguien pagando hoy 
 
 El 18 exige llamadas y trabajo a mano. El 19 obliga a tocar el sistema del cliente: riesgo y desconfianza.
 
+Los enfoques 1 y 7 bajaron dos y un punto de hueco el 30 de diciembre, por la competencia de arriba.
+
 **Elegido:** 1 + 4 + 7 gratis para atraer; 2 + 5 + 6 en la versión completa; 3 como siguiente paso si hay señales.
 
 ## El nombre
@@ -109,7 +134,19 @@ El 18 exige llamadas y trabajo a mano. El 19 obliga a tocar el sistema del clien
 
 El riesgo de confusión es **alto**, porque es el mismo nombre y el mismo sector. No busqué en el registro oficial: hay que mirar [TMview](https://tmdn.org/tmview/) y el localizador de la OEPM antes de vender o de abrir las cuentas de redes. El nombre está en una sola línea del código y se cambia en todas partes a la vez.
 
-Alternativas para comprobar, sin asegurar que estén libres: **Patilla Uno** (la marca dorada del logotipo señala la patilla 1 de un chip), **Mi PC Claro**, **Ficha PC**, **PC sin Lío**.
+### Alternativas comprobadas el 30 de diciembre de 2026
+
+Miré tres cosas: si alguien lo usa en internet, si el dominio `.com` está registrado y si el nombre de canal existe en YouTube. **No pude mirar las marcas registradas**: TMview rechaza las consultas automáticas. Tampoco TikTok ni Instagram.
+
+| Nombre | ¿Alguien lo usa? | .com | YouTube | Pega |
+|---|---|---|---|---|
+| **Patilla Uno** | No encontré a nadie | Libre | Libre | No dice «PC» por sí solo |
+| **Sin Destornillador** | No encontré a nadie | Libre | Libre | Largo, y algunas guías sí piden abrir el equipo |
+| **Qué PC Tengo** | No encontré ninguna marca con ese nombre | Libre | Libre | Tan descriptivo que cuesta protegerlo |
+| **Tripas de PC** | No encontré a nadie | Libre | Libre | Suena menos serio para vender a técnicos |
+| **Ranura Libre** | No encontré a nadie | Libre | Libre | «Ranura» se presta a bromas |
+
+Descartados: **PC sin Lío** ([PC sin Líos](https://www.pcsinlios.com/) ya existe), **Entiende tu PC** (canal de YouTube ocupado y es el lema de MAI Setup), **PC por Dentro** (canal ocupado y hay una [serie casi igual](https://tusociotecnico.es/)), **Cable Suelto** (canal ocupado), **Chuleta PC** (hay una productora de contenido llamada [Chuleta](https://www.instagram.com/somoschuleta)) y **Mi PC Claro** (Claro es una marca conocida de telefonía).
 
 ## Cómo saber si funciona
 

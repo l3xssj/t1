@@ -12,7 +12,7 @@ Abre `PCA-001`, `PCA-014` y `PCA-022` con sonido. Yo he comprobado la voz con un
 
 1. Entra en [TMview](https://tmdn.org/tmview/).
 2. Busca `pc a punto` y mira si hay marcas en España o en la Unión Europea en las clases 9, 35, 37 o 42.
-3. Haz lo mismo con los nombres que te gusten. Ideas: Patilla Uno, Mi PC Claro, Ficha PC, PC sin Lío.
+3. Haz lo mismo con los nombres que te gusten. Ideas ya filtradas: Patilla Uno, Sin Destornillador, Qué PC Tengo, Tripas de PC, Ranura Libre. [Qué comprobé de cada uno](MARKET_RESEARCH.md#alternativas-comprobadas-el-30-de-diciembre-de-2026).
 4. Busca el nombre en TikTok, Instagram y YouTube.
 5. Dime cuál eliges. Yo lo cambio en la aplicación, la web y los 30 vídeos.
 

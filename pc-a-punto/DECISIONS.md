@@ -7,7 +7,7 @@ Tomadas sin preguntar, como pediste. Todas se pueden cambiar.
 | 1 | Aplicación en el navegador, sin servidor | 0 €, nada que mantener y los datos no salen del equipo | Programa de Windows: obliga a firmarlo y a que la gente se fíe de un `.exe` |
 | 2 | Leer el archivo que guarda Windows (DxDiag o Información del sistema) | Un navegador no puede ver el hardware y así la persona ve qué comparte | Pedir que peguen un comando: es lo mismo que hacen las estafas |
 | 3 | Descartar el nombre del equipo, el del usuario y los identificadores | No hacen falta | Guardar el archivo entero |
-| 4 | Empezar por el PC que ya tienes | Diez webs gratis ya montan PC nuevos | Configurador de piezas |
+| 4 | Empezar por el PC que ya tienes | Diez webs gratis ya montan PC nuevos. **Revisado el 30/12:** también hay seis herramientas parecidas para el PC que ya tienes, así que la diferencia tiene que venir de los vídeos, de no instalar nada y de la versión completa | Configurador de piezas |
 | 5 | Pago único de 14,90 € | La duda es puntual; una cuota no se justifica | Suscripción |
 | 6 | Payhip | Se encarga del IVA digital y cobra la mitad que Gumroad | Gumroad, Ko-fi, Stripe directo; Lemon Squeezy cierra |
 | 7 | La seguridad nunca se cobra | Es lo correcto y da confianza | — |

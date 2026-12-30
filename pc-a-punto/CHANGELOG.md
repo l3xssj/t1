@@ -1,5 +1,11 @@
 # Cambios
 
+## 30 de diciembre de 2026, revisión
+
+- Estudio de mercado corregido: hay competencia directa que no había visto.
+- Titular de la web cambiado, porque se parecía demasiado al de otra herramienta.
+- Nombres alternativos comprobados.
+
 ## 1.0.0 — 30 de diciembre de 2026
 
 - Aplicación gratis y versión completa.

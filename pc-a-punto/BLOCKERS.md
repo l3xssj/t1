@@ -11,6 +11,7 @@
 
 ## Sin comprobar
 
+- **Que alguien pague 14,90 €** habiendo [herramientas gratis parecidas](docs/MARKET_RESEARCH.md#gratis-o-casi-para-el-pc-que-ya-tienes). Es la duda principal del negocio.
 - **La voz no la ha oído una persona.** La ha entendido un reconocedor de voz.
 - **El lector de Información del sistema** solo se ha probado con muestras que preparé yo; el de DxDiag, con archivos de ejemplo de varios equipos.
 - **Safari y Firefox:** las pruebas automáticas son en Chromium.
