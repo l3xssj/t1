@@ -22,4 +22,5 @@ Tomadas sin preguntar, como pediste. Todas se pueden cambiar.
 | 16 | 28 vídeos útiles y 2 sobre la aplicación, al final | Primero se da, luego se pide | Promoción desde el primer día |
 | 17 | Uso de los comentarios sin promesas («te digo…») | Tienes 4–8 horas a la semana | Ofrecer diagnóstico uno a uno |
 | 18 | Llamarlo **Patilla Uno** (lo eligió Lex) | Nadie lo usa, según lo que pude mirar, y ya estaba en el logotipo | PC a Punto, que usan otros negocios de informática |
-| 19 | No tocar Cuadrantia ni Roofyear | Son otros negocios | Publicar dentro de su web sin permiso |
+| 19 | No tocar Cuadrantia | Es otro negocio | Publicar dentro de su web sin permiso |
+| 20 | `t1` es público y solo tiene Patilla Uno (lo decidió Lex) | Roofyear no se va a usar | Mantenerlo privado con los dos proyectos |

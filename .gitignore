@@ -4,4 +4,3 @@ node_modules/
 *.log
 __pycache__/
 /tmp/
-dist/.test/

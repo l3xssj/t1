@@ -4,6 +4,7 @@
 |---|---|---|---|
 | Abrir cuentas con el nombre | Falta mirar «Patilla Uno» en el registro de marcas, que rechaza las consultas automáticas | Lex, [paso 2](docs/MIS_TAREAS.md) | Ya está puesto en todo |
 | Que la web abra | Falta activar GitHub Pages en el repositorio | Lex, paso 6 | Los archivos ya están subidos |
+| Precio de la versión completa | `t1` es público, así que cualquiera puede descargarla o construirla. Hay que decidir si se regala o si sale de ahí | Lex | La venta sigue apagada |
 | Vender | Alta fiscal, datos legales y tienda | Lex y gestor, pasos 3 y 7 | El botón de compra no aparece |
 | Publicar vídeos | Son tus cuentas | Lex, pasos 4 y 5 | Los 30 listos para subir |
 | Vídeos 29 y 30 | Dicen «enlace en el perfil» | Que la web esté publicada | Son los del 7 y 8 de febrero |

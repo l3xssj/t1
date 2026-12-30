@@ -16,7 +16,7 @@ Preguntas para copiar:
 > 1. Vendo por internet una aplicación descargable de 14,90 € a particulares, sobre todo en España. ¿Cuándo tengo que presentar el 036 y darme de alta en autónomos?
 > 2. ¿Qué epígrafe del IAE corresponde? ¿Cambia si también ingreso por vídeos en TikTok, YouTube o Instagram?
 > 3. Payhip dice que se encarga del IVA digital en la UE y en el Reino Unido. ¿A quién hago la factura y con qué IVA? ¿Necesito el ROI?
-> 4. Tengo otros productos digitales (Cuadrantia, Roofyear y Ko-fi). ¿Va todo en la misma alta?
+> 4. Tengo otros productos digitales (Cuadrantia y Ko-fi). ¿Va todo en la misma alta?
 > 5. ¿Qué dirección puedo publicar para no poner la de mi casa?
 
 ### 2. Quién vende

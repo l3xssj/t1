@@ -17,7 +17,7 @@ Se llama **Patilla Uno**. No encontré a nadie que lo use, y el dominio `patilla
 
 ## 3. Habla con un gestor (una llamada o un correo)
 
-Las preguntas están escritas en [LEGAL_CHECKLIST.md](LEGAL_CHECKLIST.md#1-hacienda-y-seguridad-social-gestor). Aprovecha para preguntar también por Roofyear y por lo que ya vendes. **No actives la venta antes.**
+Las preguntas están escritas en [LEGAL_CHECKLIST.md](LEGAL_CHECKLIST.md#1-hacienda-y-seguridad-social-gestor). Aprovecha para preguntar también por lo que ya vendes. **No actives la venta antes.**
 
 ## 4. Abre las cuentas de vídeo (45 minutos)
 

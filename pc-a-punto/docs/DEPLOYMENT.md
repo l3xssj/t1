@@ -4,7 +4,7 @@ La web está en el repositorio público [l3xssj/patilla-uno](https://github.com/
 
 ## Dónde
 
-Un repositorio público solo para esta web, con GitHub Pages. Cuesta 0 € y deja el código en privado.
+Un repositorio público solo para esta web, con GitHub Pages. Cuesta 0 €. El código está aparte, en `t1`, que también es público desde el 30 de diciembre de 2026.
 
 ## Pasos para publicar un cambio
 
