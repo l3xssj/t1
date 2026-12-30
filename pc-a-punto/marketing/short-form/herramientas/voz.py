@@ -112,6 +112,8 @@ for g in G:
     for s, tipo in fx:
         y = efecto(tipo); a = int(s * SR); b = min(len(x), a + len(y)); x[a:b] += y[:b - a]
     w = wave.open(f"{salida}/{g['id']}.wav", 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype('<i2').tobytes()); w.close()
-    json.dump(dict(id=g['id'], dur=round(len(x) / SR, 3), escenas=escenas, subs=[s for l in todas for s in l], texto=' '.join(p['d'] for e in g['escenas'] for p in leer(e['di']))), open(f"{salida}/{g['id']}.json", 'w'), ensure_ascii=False)
+    subs = [s for l in todas for s in l]
+    for q, b in zip(subs, subs[1:]): q['fin'] = min(q['fin'], b['ini'])  # un subtítulo nunca pisa al siguiente
+    json.dump(dict(id=g['id'], dur=round(len(x) / SR, 3), escenas=escenas, subs=subs, texto=' '.join(p['d'] for e in g['escenas'] for p in leer(e['di']))), open(f"{salida}/{g['id']}.json", 'w'), ensure_ascii=False)
     print(g['id'], round(len(x) / SR, 1), 's', [len(e['cues']) for e in escenas])
 print('frases con reparto aproximado:', aprox)
